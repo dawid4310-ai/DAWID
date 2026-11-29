@@ -1,0 +1,36 @@
+{
+  "scope": "sanitized_public_bibliography_only",
+  "sources": [
+    {
+      "doi": "10.1155/2019/5847040",
+      "title": "Role of Resveratrol on Indoxyl Sulfate-Induced Endothelial Hyperpermeability via Aryl Hydrocarbon Receptor (AHR)/Src-Dependent Pathway",
+      "url": "https://onlinelibrary.wiley.com/doi/10.1155/2019/5847040"
+    },
+    {
+      "doi": "10.1038/s41598-024-69124-w",
+      "title": "The microbial metabolite p-cresol compromises the vascular barrier and induces endothelial cytotoxicity and inflammation in a 3D human vessel-on-a-chip",
+      "url": "https://www.nature.com/articles/s41598-024-69124-w"
+    },
+    {
+      "doi": "10.1093/ndt/gfy111",
+      "title": "Stabilization of cell-cell junctions by active vitamin D ameliorates uraemia-induced loss of human endothelial barrier function",
+      "url": "https://academic.oup.com/ndt/article/34/2/252/4990530"
+    },
+    {
+      "doi": "10.1002/jcb.23435",
+      "title": "Effects of indoxyl sulfate on adherens junctions of endothelial cells and the underlying signaling mechanism",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22213462/"
+    },
+    {
+      "doi": "10.1186/s12967-024-05654-1",
+      "title": "Indoxyl sulfate induces retinal microvascular injury via COX-2/PGE2 activation in diabetic retinopathy",
+      "url": "https://link.springer.com/article/10.1186/s12967-024-05654-1"
+    },
+    {
+      "doi": "10.3390/toxins18080334",
+      "pmid": "42646762",
+      "title": "Indoxyl Sulfate-Mediated Blood-Brain Barrier Damage in Chronic Kidney Disease",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42646762/"
+    }
+  ]
+}

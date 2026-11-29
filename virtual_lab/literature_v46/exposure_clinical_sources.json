@@ -1,0 +1,37 @@
+{
+  "scope": "sanitized_public_bibliography_only",
+  "sources": [
+    {
+      "doi": "10.1371/journal.pone.0149276",
+      "pmid": "26925780",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0149276"
+    },
+    {
+      "doi": "10.1002/bdd.1834",
+      "pmid": "23300093",
+      "title": "Albumin is the main plasma binding protein for indoxyl sulfate and p-cresyl sulfate",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23300093/"
+    },
+    {
+      "doi": "10.3390/toxins6020416",
+      "pmid": "24469432",
+      "title": "Binding Affinity and Capacity for the Uremic Toxin Indoxyl Sulfate",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3942743/"
+    },
+    {
+      "doi": "10.1021/bi901786x",
+      "pmid": "20000589",
+      "title": "The uremic toxin 3-indoxyl sulfate is a potent endogenous agonist for the human aryl hydrocarbon receptor",
+      "url": "https://www.researchgate.net/publication/40678579_The_Uremic_Toxin_3-Indoxyl_Sulfate_Is_a_Potent_Endogenous_Agonist_for_the_Human_Aryl_Hydrocarbon_Receptor"
+    },
+    {
+      "doi": "10.1021/acs.molpharmaceut.9b00681",
+      "title": "Quantitative translation of microfluidic transporter in vitro data to in vivo reveals impaired albumin-facilitated indoxyl sulfate secretion in chronic kidney disease",
+      "url": "https://research.manchester.ac.uk/files/135398700/vdMade_etal_2019_MolPharm.pdf"
+    },
+    {
+      "doi": "10.1681/asn.2017080929",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5827608/"
+    }
+  ]
+}

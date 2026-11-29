@@ -1,0 +1,40 @@
+{
+  "scope": "sanitized_public_bibliography_only",
+  "sources": [
+    {
+      "doi": "10.1038/ki.2013.133",
+      "title": "Indolic uremic solutes increase tissue factor production in endothelial cells by the aryl hydrocarbon receptor pathway",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23636172/"
+    },
+    {
+      "doi": "10.1126/scitranslmed.aam8475",
+      "title": "Targeting STUB1–tissue factor axis normalizes hyperthrombotic uremic phenotype without increasing bleeding risk",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29167396/"
+    },
+    {
+      "doi": "10.3390/ijms21072392",
+      "title": "Aryl Hydrocarbon Receptor Activation and Tissue Factor Induction by Fluid Shear Stress and Indoxyl Sulfate in Endothelial Cells",
+      "url": "https://doi.org/10.3390/ijms21072392"
+    },
+    {
+      "doi": "10.1182/blood-2016-10-744060",
+      "title": "Indoxyl sulfate induces platelet hyperactivity and contributes to chronic kidney disease-associated thrombosis in mice",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28264799/"
+    },
+    {
+      "doi": "10.1111/jth.12490",
+      "title": "Platelets from mice lacking the aryl hydrocarbon receptor exhibit defective collagen-dependent signaling",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24410994/"
+    },
+    {
+      "doi": "10.3389/fphys.2018.01623",
+      "title": "Indoxyl Sulfate Promotes Arterial Thrombosis in Rat Model via Increased Levels of Complex TF/VII, PAI-1, Platelet Activation as Well as Decreased Contents of SIRT1 and SIRT3",
+      "url": "https://www.frontiersin.org/journals/physiology/articles/10.3389/fphys.2018.01623/full"
+    },
+    {
+      "doi": "10.1186/s12882-017-0457-1",
+      "title": "Indoxyl sulfate – the uremic toxin linking hemostatic system disturbances with the prevalence of cardiovascular disease in patients with chronic kidney disease",
+      "url": "https://link.springer.com/article/10.1186/s12882-017-0457-1"
+    }
+  ]
+}

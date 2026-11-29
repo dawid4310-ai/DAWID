@@ -1,0 +1,20 @@
+{
+  "baseline_created_at_utc": "2026-11-29T19:00:12.262118+00:00",
+  "calibration_allowed": false,
+  "coverage_backlog": [],
+  "duplicate_check_scope": "project_text_identifier_export_not_live_archive",
+  "last_status": "prospective_monitor_initialized_no_network_request",
+  "max_queries": 1,
+  "max_records": 30,
+  "minimum_days": 7,
+  "next_eligible_date_local": "2026-12-02",
+  "next_window_start_utc": "2026-11-24",
+  "pending_identity_checks": [],
+  "scope": "new_Date_Entrez_EVAR_endoleak_OR_IS_endothelial_barrier_metadata_only",
+  "seen_dois": [
+    "10.1159/kbr/adjag015"
+  ],
+  "seen_pmids": [
+    "42879359"
+  ]
+}

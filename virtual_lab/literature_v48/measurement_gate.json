@@ -1,0 +1,21 @@
+{
+  "stage": "v48",
+  "kind": "requirements_for_future_public_data_not_an_experiment",
+  "question": "Post-withdrawal IS exposure versus durable cellular state underlying a later response",
+  "endpoint_scope": "cellular AHR and function; no EVAR flow or sac-growth endpoint measured",
+  "requirements": [
+    {"id": "chronology", "required": "pulse termination, each wash and replacement, actual sample times and volumes, donor/culture/replicate mapping", "status": "partially_reported"},
+    {"id": "chemical_timecourse", "required": "matched post-withdrawal medium, wash-fluid and cell-associated IS amounts/concentrations with units", "status": "not_verified_in_reviewed_scope"},
+    {"id": "exposure_fraction", "required": "free versus total medium IS, albumin and serum background, cell-associated versus intracellular free exposure distinguished", "status": "not_verified_for_memory_protocol"},
+    {"id": "assay_validity", "required": "matrix-specific recovery, quantification limit, internal standard, normalization, and detection threshold below a separately justified functional range", "status": "not_verified_for_memory_protocol"},
+    {"id": "matched_function", "required": "AHR activity and functional trajectory linked to the chemical timecourse with viability controls", "status": "later_function_reported_but_not_linked_to_chemical_timecourse"},
+    {"id": "phase_controls", "required": "separate induction, rest and second-stimulus intervention windows with target engagement and appropriate vehicle/intervention-only controls", "status": "not_fully_resolved"}
+  ],
+  "memory_only_challenge": "Residual IS in a justified active range accounts for the response and selective removal abolishes it under controlled viability and manipulation.",
+  "residual_IS_only_challenge": "Response persists when IS exposure is verified below a justified active range, under relevant controls; this alone does not exclude other ligands.",
+  "coexistence_allowed": true,
+  "quantitative_calibration_allowed_now": false,
+  "new_simulations": 0,
+  "seed": null,
+  "clinical_cause_confirmed": false
+}

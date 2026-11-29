@@ -1,0 +1,45 @@
+{
+  "scope": "sanitized_public_bibliography_only",
+  "sources": [
+    {
+      "doi": "10.1016/j.mvr.2025.104859",
+      "pmid": "40846133",
+      "title": "Key contributors to cell-free layer formation: An experimental investigation of hematocrit and shear rate gradient",
+      "url": "https://doi.org/10.1016/j.mvr.2025.104859"
+    },
+    {
+      "doi": "10.1016/j.dib.2025.112367",
+      "pmid": "41503619",
+      "title": "In vitro blood flow dataset in circular microchannels: High-speed videomicroscopy, micro-piv, and cell-free layer measurements",
+      "url": "https://doi.org/10.1016/j.dib.2025.112367"
+    },
+    {
+      "doi": "10.1038/s41598-023-49849-w",
+      "title": "Partitioning of dense RBC suspensions in single microfluidic bifurcations: role of cell deformability and bifurcation angle",
+      "url": "https://doi.org/10.1038/s41598-023-49849-w"
+    },
+    {
+      "doi": "10.1038/s41598-025-00152-w",
+      "title": "A novel red blood cell deformability biomarker is associated with hemolysis and vaso-occlusive crises in sickle cell disease",
+      "url": "https://doi.org/10.1038/s41598-025-00152-w"
+    },
+    {
+      "doi": "10.3390/s26092845",
+      "pmid": "42122567",
+      "title": "A Microfluidic Method for Simultaneous Assessment of Blood Viscosity and Red Blood Cell Aggregation During Continuous Syringe Delivery",
+      "url": "https://doi.org/10.3390/s26092845"
+    },
+    {
+      "title": "What Is Quantum Cryptography?",
+      "url": "https://www.nist.gov/cybersecurity-and-privacy/what-quantum-cryptography"
+    },
+    {
+      "title": "Quantum Computing Explained",
+      "url": "https://www.nist.gov/quantum-information-science/quantum-computing-explained"
+    },
+    {
+      "title": "Photonic Thermometry",
+      "url": "https://www.nist.gov/noac/technology/thermodynamics/photonic-thermometry"
+    }
+  ]
+}

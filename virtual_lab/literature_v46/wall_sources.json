@@ -1,0 +1,32 @@
+{
+  "scope": "sanitized_public_bibliography_only",
+  "sources": [
+    {
+      "doi": "10.1016/j.redox.2026.104256",
+      "pmid": "42289169",
+      "title": "VSMC-derived 3HAA activates AhR to drive abdominal aortic aneurysm formation via the p62–Nrf2 axis",
+      "url": "https://www.sciencedirect.com/science/article/pii/S2213231726002557"
+    },
+    {
+      "doi": "10.1152/ajpcell.00262.2020",
+      "pmid": "33406025",
+      "title": "Indoxyl sulfate impairs angiogenesis via chronic aryl hydrocarbon receptor activation",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7948007/"
+    },
+    {
+      "doi": "10.3390/toxins17050217",
+      "pmid": "40423300",
+      "url": "https://www.mdpi.com/2072-6651/17/5/217"
+    },
+    {
+      "doi": "10.1371/journal.pone.0149276",
+      "title": "Moderate Increase of Indoxyl Sulfate Promotes Monocyte Transition into Profibrotic Macrophages",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0149276"
+    },
+    {
+      "doi": "10.7150/ijms.43184",
+      "pmid": "33162798",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7645353/"
+    }
+  ]
+}

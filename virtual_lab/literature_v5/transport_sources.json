@@ -1,0 +1,30 @@
+{
+  "scope": "sanitized_public_bibliography_only",
+  "sources": [
+    {
+      "doi": "10.1017/jfm.2026.11682",
+      "title": "Taylor–Aris dispersion in shear-rate-dependent fluid flows",
+      "url": "https://www.cambridge.org/core/journals/journal-of-fluid-mechanics/article/tayloraris-dispersion-in-shearratedependent-fluid-flows/5FC24669436484B73801C9A4AB86DD04"
+    },
+    {
+      "doi": "10.1016/j.jbiomech.2010.09.004",
+      "title": "Fluid particle diffusion through high-hematocrit blood flow within a capillary tube",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20887991/"
+    },
+    {
+      "doi": "10.1016/s0378-5173(98)00128-8",
+      "title": "Evidence against molecular aggregates in concentrated solutions of X-ray contrast media",
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S0378517398001288"
+    },
+    {
+      "doi": "10.3109/00365519009091579",
+      "title": "Determination of glomerular filtration rate using iohexol clearance and capillary sampling",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2162080/"
+    },
+    {
+      "doi": "10.1161/01.res.65.2.458",
+      "title": "The behavior of sonicated albumin microbubbles within the microcirculation: a basis for their use during myocardial contrast echocardiography",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2752551/"
+    }
+  ]
+}

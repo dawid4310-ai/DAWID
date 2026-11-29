@@ -1,0 +1,63 @@
+{
+  "scope": "sanitized_public_bibliography_only",
+  "sources": [
+    {
+      "doi": "10.1016/j.jvs.2007.04.016",
+      "pmid": "17664097",
+      "title": "Spatially nonuniform sac pressure after EVAR",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17664097/"
+    },
+    {
+      "doi": "10.1016/j.jvs.2018.04.054",
+      "pmid": "30686338",
+      "title": "Occult or delayed I/III leaks after type-II treatment",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30686338/"
+    },
+    {
+      "doi": "10.23736/s0392-9590.22.04921-5",
+      "pmid": "36121171",
+      "title": "Occult findings during open conversion",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36121171/"
+    },
+    {
+      "doi": "10.1016/j.avsg.2022.06.014",
+      "pmid": "35817381",
+      "title": "Dynamic versus triphasic CTA using DSA comparison",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35817381/"
+    },
+    {
+      "doi": "10.3390/diagnostics13050829",
+      "pmid": "36899973",
+      "title": "Original dynamic-CTA case series within a review",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10001404/"
+    },
+    {
+      "doi": "10.5758/vsi.230108",
+      "pmid": "38527946",
+      "title": "Endotension treatment and outcomes",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10963898/"
+    },
+    {
+      "doi": "10.1007/s40477-026-01182-4",
+      "pmid": "42509453",
+      "title": "Prospective CEUS, DUS and CTA comparison",
+      "url": "https://link.springer.com/article/10.1007/s40477-026-01182-4"
+    },
+    {
+      "doi": "10.3390/ijms27073288",
+      "title": "Hemostatic biomarkers and early type-II endoleak",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13073863/"
+    },
+    {
+      "doi": "10.1016/j.jvs.2022.01.144",
+      "pmid": "35227797",
+      "title": "Long-term aspirin plus anticoagulation after EVAR",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35227797/"
+    },
+    {
+      "doi": "10.1016/j.jvsvi.2026.100421",
+      "title": "NOAC exposure and early postoperative endoleak",
+      "url": "https://www.sciencedirect.com/science/article/pii/S2949912726000693"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "scope": "sanitized_public_bibliography_only",
+  "sources": [
+    {
+      "doi": "10.1007/s10237-021-01537-2",
+      "title": "Continuum microhaemodynamics modelling using inverse rheology",
+      "url": "https://link.springer.com/article/10.1007/s10237-021-01537-2"
+    },
+    {
+      "doi": "10.3390/life16081382",
+      "title": "Impact of Red Blood Cell Deformability and Local Hematocrit on Microvascular Flow Resistance: Insights from In Vitro Microfluidic Measurements and Viscosity Modeling",
+      "url": "https://www.mdpi.com/2075-1729/16/8/1382"
+    },
+    {
+      "doi": "10.1103/nwsz-5d6f",
+      "title": "Modified suspension-balance model for deformable particle suspensions: Application to blood flows with cell-free layer",
+      "url": "https://journals.aps.org/prfluids/abstract/10.1103/nwsz-5d6f"
+    },
+    {
+      "doi": "10.48550/arxiv.2604.05573",
+      "title": "Haematocrit and shear rate modulate local cell-free layer thickness and platelet margination in blood flow along a sinusoidal wall",
+      "url": "https://arxiv.org/abs/2604.05573"
+    },
+    {
+      "doi": "10.1371/journal.pcbi.1012705",
+      "title": "In silico biophysics and rheology of blood and red blood cells in Gaucher Disease",
+      "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371%2Fjournal.pcbi.1012705"
+    },
+    {
+      "doi": "10.1007/s10237-026-02071-9",
+      "title": "Bridging the scales for deformable red blood cells simulation: from resolved immersed boundary to unresolved CFD–DEM",
+      "url": "https://link.springer.com/article/10.1007/s10237-026-02071-9"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "stage":"v49",
+  "kind":"future_data_requirements_not_performed_experiments",
+  "question":"IS/AHR effect on existing endothelial barrier or recovery, conditional on a controlled injury or defined mixture",
+  "requirements":[
+    {"id":"exposure","required":"matched measured free/total/cell-associated IS, albumin, serum composition, transport context, times, assay LOQ/recovery and units"},
+    {"id":"biological_units","required":"donor/culture/chip/insert/field identifiers and pairing; no anonymous rows as donors"},
+    {"id":"factorial_contrast","required":"vehicle/IS crossed with independently justified injury OR one defined mixture component; complete controls and direct interaction contrast"},
+    {"id":"AHR","required":"verified target engagement, intervention-only controls, genetic reduction and functional rescue where available; inhibitors alone do not identify all mediators"},
+    {"id":"function","required":"verified barrier maturity before exposure, baseline and recovery transport with known tracer sizes, junction organization and matched viability; electrical resistance separate from hydraulic conductance"},
+    {"id":"route","required":"specified continuous route, pressures on both sides, inflow/outflow, blood/cell transport separated from solute transport and clot organization"},
+    {"id":"EVAR_sequence","required":"exposure/mediator before first outcome, consistent imaging, leak history, stable/shrinking comparator, pressure/medication/geometry metadata"}
+  ],
+  "falsifiers":[
+    "No functionally relevant barrier/recovery change under verified exposure and target engagement with prospectively justified precision.",
+    "Effect persists despite verified effective AHR loss/reduction and appropriate intervention-only controls: challenges AHR necessity for this endpoint. Restoration of the response by specific rescue is assessed separately and can support specificity.",
+    "IS-specific removal/add-back does not account for mixture effect: challenges IS attribution.",
+    "Mediator changes but specified route/flow does not under controlled pressure and adequate sensitivity: challenges hydraulic translation."
+  ],
+  "do_not_infer":["3D causes resistance from cross-publication comparison","mixture synergy from significant versus nonsignificant arms","ns proves equivalence","dextran leakage proves blood endoleak","CYP transcripts establish AHR necessity","endothelialization always closes a channel"],
+  "quantitative_calibration_allowed_now":false,
+  "clinical_cause_confirmed":false,
+  "new_endoleak_type_established":false,
+  "v48_washout_gate_still_applies":true,
+  "reopen_only_with":"concrete new public methods/supplement/donor-mapped data resolving a listed contrast; prospective separate plan before numerical analysis",
+  "new_simulations":0,
+  "seed":null
+}

@@ -1,0 +1,50 @@
+{
+  "scope": "sanitized_public_bibliography_only",
+  "sources": [
+    {
+      "title": "Endurant II/Endurant IIs Stent Graft System: Instructions for Use",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf10/P100021S063D.pdf"
+    },
+    {
+      "title": "Endurant II Stent Graft System",
+      "url": "https://www.medtronic.com/en-us/healthcare-professionals/products/cardiovascular/aortic/aortic-stent-grafts/endurant-ii-stent-graft-system.html"
+    },
+    {
+      "title": "GORE EXCLUDER Conformable AAA Endoprosthesis: Instructions for Use",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf20/P200030S014C.pdf"
+    },
+    {
+      "title": "GORE EXCLUDER AAA Endoprosthesis: Annual Clinical Update 2021",
+      "url": "https://www.goremedical.com/sites/default/files/resources/pdf/2026-03/22688658-EN-AAA-AnnualClinicalUpdate%20FNL.pdf"
+    },
+    {
+      "title": "Zenith AAA Endovascular Graft: Summary of Safety and Effectiveness Data, P020018",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf2/P020018B.pdf"
+    },
+    {
+      "doi": "10.1016/s1078-5884(03)00341-1",
+      "title": "Influence of the textile structure on the degradation of explanted aortic endoprostheses",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/14652834/"
+    },
+    {
+      "doi": "10.1615/jlongtermeffmedimplants.2013007769",
+      "title": "Fatigue and/or failure phenomena observed in the fabric of stent-grafts explanted after adverse events",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24266446/"
+    },
+    {
+      "doi": "10.1016/j.ejvsvf.2021.07.002",
+      "title": "Degradation Phenomena on 'Homemade' Explanted Aortic Textile Endografts",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8463824/"
+    },
+    {
+      "doi": "10.1002/jbm.b.33026",
+      "title": "The development of an in vitro test method for predicting the abrasion resistance of textile and metal components of endovascular stent grafts",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24115449/"
+    },
+    {
+      "doi": "10.1016/j.avsg.2017.11.065",
+      "title": "How Compression Inside a Delivery System can Degrade the Cover of Aortic Endografts",
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S0890509618301675"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "scope": "sanitized_public_bibliography_only",
+  "sources": [
+    {
+      "doi": "10.1016/j.jvs.2019.07.101",
+      "title": "Dynamic seal at the aortic neck-endograft interface studied using a novel method of cohesive zone modeling",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0741521419323171"
+    },
+    {
+      "doi": "10.1016/j.jvssci.2021.06.001",
+      "title": "Computational analysis of endovascular aortic repair proximal seal zone preservation with endoanchors: A case study in cylindrical neck anatomy",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8489211/"
+    },
+    {
+      "doi": "10.1016/j.compbiomed.2024.108745",
+      "title": "A computational study of artery curvature and endograft oversize influence on seal zone behavior in endovascular aortic repair",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11317088/"
+    },
+    {
+      "doi": "10.1016/j.eml.2014.10.001",
+      "title": "Elastic leak of a seal",
+      "url": "https://suo.seas.harvard.edu/sites/g/files/omnuum4271/files/suo/files/335.pdf"
+    }
+  ]
+}

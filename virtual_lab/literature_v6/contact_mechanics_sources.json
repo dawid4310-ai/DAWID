@@ -1,0 +1,30 @@
+{
+  "scope": "sanitized_public_bibliography_only",
+  "sources": [
+    {
+      "doi": "10.1016/j.compbiomed.2024.108745",
+      "title": "A computational study of artery curvature and endograft oversize influence on seal zone behavior in endovascular aortic repair",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11317088/"
+    },
+    {
+      "doi": "10.1007/s10439-025-03949-y",
+      "title": "Mechanical Performance of Thoracic Aortic Stent-Grafts: An In Vitro and In Silico Study",
+      "url": "https://link.springer.com/article/10.1007/s10439-025-03949-y"
+    },
+    {
+      "doi": "10.1016/j.jvscit.2023.101195",
+      "title": "In vitro evaluation of the optimal degree of oversizing of thoracic endografts in prosthetic landing areas: a pilot study",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10366543/"
+    },
+    {
+      "doi": "10.1016/j.jmbbm.2021.104407",
+      "title": "Thoracic aortic parallel stent-graft behaviour when subjected to radial loading",
+      "url": "https://www.sciencedirect.com/science/article/pii/S1751616121000965"
+    },
+    {
+      "doi": "10.1016/j.jvs.2016.08.087",
+      "title": "Classification of gutter type in parallel stenting during endovascular aortic aneurysm repair",
+      "url": "https://ris.utwente.nl/ws/portalfiles/portal/29506113/classification.pdf"
+    }
+  ]
+}

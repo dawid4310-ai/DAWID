@@ -1,0 +1,43 @@
+{
+  "scope": "sanitized_public_bibliography_only",
+  "sources": [
+    {
+      "title": "TREO Abdominal Stent-Graft System Instructions for Use",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf19/P190015C.pdf"
+    },
+    {
+      "title": "TREO Abdominal Stent-Graft System: Summary of Safety and Effectiveness Data",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf19/P190015B.pdf"
+    },
+    {
+      "title": "Kink resistant stent-graft",
+      "url": "https://data.epo.org/publication-server/rest/v1.2/publication-dates/20131120/patents/EP1927327NWB1/document.pdf"
+    },
+    {
+      "title": "Method of Manufacturing a Stent-Graft Prosthesis With Two Layers of Expanded Polytetrafluoroethylene",
+      "url": "https://patents.google.com/patent/US20140130965A1/en"
+    },
+    {
+      "title": "Device for attaching a stent structure to AAA graft material",
+      "url": "https://data.epo.org/publication-server/rest/v1.0/publication-dates/20110615/patents/EP2095793NWB1/document.pdf"
+    },
+    {
+      "doi": "10.1016/j.procir.2024.08.045",
+      "title": "A process chain study for manufacturing nitinol stents",
+      "url": "https://www.sciencedirect.com/science/article/pii/S2212827124003998"
+    },
+    {
+      "title": "TriVascular Ovation Abdominal Stent Graft System Instructions for Use",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf12/P120006C.pdf"
+    },
+    {
+      "title": "Alto Abdominal Stent Graft System Instructions for Use",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf12/P120006S031C.pdf"
+    },
+    {
+      "doi": "10.1007/s40830-025-00576-3",
+      "title": "Impact of Polymer Coverings on the Corrosion Resistance of Nitinol",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12771529/"
+    }
+  ]
+}

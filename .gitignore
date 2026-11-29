@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.env
+.env.*
+virtual_lab/continuous_evidence/state
+virtual_lab/continuous_evidence/incoming
+.evar-state/**/*.lock
+.evar-state/service.lock
+.evar-state/state/.worker*
+.evar-state/**/.*
