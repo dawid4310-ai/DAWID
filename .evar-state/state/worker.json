@@ -1,0 +1,399 @@
+{
+  "files": {
+    "continuous_evidence/active_model.json": {
+      "sha256": "457914af370b67e65c20c038360a54df69c03ad93259eded32bf3b5ba2171d1d",
+      "stat": [
+        1795984303787196730,
+        224
+      ]
+    },
+    "continuous_evidence/hypotheses.json": {
+      "sha256": "3746000847d94540452dc2feda5bda41d012ff29accba0a878a585d665c8ee61",
+      "stat": [
+        1795984303787196730,
+        16238
+      ]
+    },
+    "literature_v2/clinical_sources.json": {
+      "sha256": "8f824b63f5e7e43974acc6efe9ab4e9029e7729802770db2117f6fc87ffb514c",
+      "stat": [
+        1795984303788478374,
+        2109
+      ]
+    },
+    "literature_v2/materials_sources.json": {
+      "sha256": "c772d1e4def718de7cf7afe94b37e63cd6a3b1d6c56268d851f520415085edaa",
+      "stat": [
+        1795984303789756321,
+        2254
+      ]
+    },
+    "literature_v3/manufacturing_sources.json": {
+      "sha256": "a4098d9a6fa12f2a6d95036a964e756b6c0c033c83b78c40da51580eab7e361f",
+      "stat": [
+        1795984303789756321,
+        1780
+      ]
+    },
+    "literature_v4/blood_models_sources.json": {
+      "sha256": "f76e3fffe291c647fafabee67e15f61fa05a35b9198b76a92c1e7906204cfa96",
+      "stat": [
+        1795984303789756321,
+        1608
+      ]
+    },
+    "literature_v4/optical_sources.json": {
+      "sha256": "ebad5b6b076f0e3373b7be3c1ee14d6ab5aef221b4033ddb4cf9e16ae99057b2",
+      "stat": [
+        1795984303789926233,
+        1853
+      ]
+    },
+    "literature_v46/exposure_clinical_sources.json": {
+      "sha256": "5c0aa4b74a4af5e6b8dadc25433fe8356afbd31608c51e1524f6d4b7d814f543",
+      "stat": [
+        1795984303789926233,
+        1532
+      ]
+    },
+    "literature_v46/hemostasis_sources.json": {
+      "sha256": "b1665825d2cea86c52f32b5827e4ffc35c7ba3d95bf4e27a46a934de5d7131de",
+      "stat": [
+        1795984303790056046,
+        1946
+      ]
+    },
+    "literature_v46/wall_sources.json": {
+      "sha256": "f126cc5cf25a485a91a9c250e2f7ec166019e4d667dcd2e034ff0207cd7f605c",
+      "stat": [
+        1795984303790056046,
+        1141
+      ]
+    },
+    "literature_v48/measurement_gate.json": {
+      "sha256": "301228afdf895630d26b6569b00b364e4da14e1c5424e086360fc6860208ccc4",
+      "stat": [
+        1795984303790056046,
+        2100
+      ]
+    },
+    "literature_v48/sources.json": {
+      "sha256": "0d093f31d4d7ce99f3782184835840eea1934c5f8ee68fccdf2a69dcf52b4a29",
+      "stat": [
+        1795984303790198918,
+        1345
+      ]
+    },
+    "literature_v49/measurement_gate.json": {
+      "sha256": "8edf253bed386a3c6760d8e6cc9317089fe9833d1be974cd18244af60c9ec61a",
+      "stat": [
+        1795984303790198918,
+        2824
+      ]
+    },
+    "literature_v49/sources.json": {
+      "sha256": "5c708f5ba29630fc81c6675b999d1dbd4c05b9ce228020ccdd4854931eaab4b3",
+      "stat": [
+        1795984303790303854,
+        1616
+      ]
+    },
+    "literature_v5/transport_sources.json": {
+      "sha256": "c4575f8f1399037024430471097813eb3fe53a6fc12cb98dd34a01fa1ce9ad16",
+      "stat": [
+        1795984303790303854,
+        1341
+      ]
+    },
+    "literature_v6/contact_mechanics_sources.json": {
+      "sha256": "f762cb3bf2998520335e69cbf8656f64000c691cdf59822d662ffa25cc06273b",
+      "stat": [
+        1795984303790303854,
+        1339
+      ]
+    },
+    "literature_v7/sources.json": {
+      "sha256": "f587004e3bf0e2f0bdac018d98c531be37b34249767b1e007c6fc76a7e578266",
+      "stat": [
+        1795984303790303854,
+        1081
+      ]
+    },
+    "literature_v8/sources.json": {
+      "sha256": "ad7856e7f27b4a3c4a06e050c9d80a50c915335761b7f55ff2877dba49244a9e",
+      "stat": [
+        1795984303790303854,
+        1299
+      ]
+    }
+  },
+  "input_errors": [],
+  "known_aliases": [
+    "doi:10.1002/bdd.1834",
+    "doi:10.1002/jbm.b.33026",
+    "doi:10.1002/jcb.23435",
+    "doi:10.1007/s10237-021-01537-2",
+    "doi:10.1007/s10237-026-02071-9",
+    "doi:10.1007/s10439-025-03949-y",
+    "doi:10.1007/s40477-026-01182-4",
+    "doi:10.1007/s40830-025-00576-3",
+    "doi:10.1016/j.avsg.2017.11.065",
+    "doi:10.1016/j.avsg.2022.06.014",
+    "doi:10.1016/j.compbiomed.2024.108745",
+    "doi:10.1016/j.dib.2025.112367",
+    "doi:10.1016/j.ejvsvf.2021.07.002",
+    "doi:10.1016/j.eml.2014.10.001",
+    "doi:10.1016/j.jbiomech.2010.09.004",
+    "doi:10.1016/j.jmbbm.2021.104407",
+    "doi:10.1016/j.jvs.2007.04.016",
+    "doi:10.1016/j.jvs.2016.08.087",
+    "doi:10.1016/j.jvs.2018.04.054",
+    "doi:10.1016/j.jvs.2019.07.101",
+    "doi:10.1016/j.jvs.2022.01.144",
+    "doi:10.1016/j.jvscit.2023.101195",
+    "doi:10.1016/j.jvssci.2021.06.001",
+    "doi:10.1016/j.jvsvi.2026.100421",
+    "doi:10.1016/j.mvr.2025.104859",
+    "doi:10.1016/j.procir.2024.08.045",
+    "doi:10.1016/j.redox.2026.104256",
+    "doi:10.1016/s0014-2999(03)01530-9",
+    "doi:10.1016/s0378-5173(98)00128-8",
+    "doi:10.1016/s1078-5884(03)00341-1",
+    "doi:10.1017/jfm.2026.11682",
+    "doi:10.1021/acs.molpharmaceut.9b00681",
+    "doi:10.1021/bi901786x",
+    "doi:10.1038/ki.2013.133",
+    "doi:10.1038/s41598-023-49849-w",
+    "doi:10.1038/s41598-024-69124-w",
+    "doi:10.1038/s41598-025-00152-w",
+    "doi:10.1093/ndt/gfy111",
+    "doi:10.1103/nwsz-5d6f",
+    "doi:10.1111/jth.12490",
+    "doi:10.1126/scitranslmed.aam8475",
+    "doi:10.1152/ajpcell.00262.2020",
+    "doi:10.1155/2019/5847040",
+    "doi:10.1161/01.res.65.2.458",
+    "doi:10.1161/circulationaha.118.034588",
+    "doi:10.1177/1526602818762399",
+    "doi:10.1177/15266028231169178",
+    "doi:10.1177/17085381241260910",
+    "doi:10.1182/blood-2016-10-744060",
+    "doi:10.1186/s12882-017-0457-1",
+    "doi:10.1186/s12967-024-05654-1",
+    "doi:10.1371/journal.pcbi.1012705",
+    "doi:10.1371/journal.pone.0149276",
+    "doi:10.1615/jlongtermeffmedimplants.2013007769",
+    "doi:10.1681/asn.2017080929",
+    "doi:10.23736/s0392-9590.22.04921-5",
+    "doi:10.3109/00365519009091579",
+    "doi:10.3389/fphys.2018.01623",
+    "doi:10.3389/fphys.2018.01623/full",
+    "doi:10.3390/diagnostics13050829",
+    "doi:10.3390/ijms21072392",
+    "doi:10.3390/ijms242015187",
+    "doi:10.3390/ijms27073288",
+    "doi:10.3390/life16081382",
+    "doi:10.3390/s26092845",
+    "doi:10.3390/toxins13100674",
+    "doi:10.3390/toxins17050217",
+    "doi:10.3390/toxins18080334",
+    "doi:10.3390/toxins6020416",
+    "doi:10.48550/arxiv.2604.05573",
+    "doi:10.5758/vsi.230108",
+    "doi:10.7150/ijms.43184",
+    "doi:10.7554/elife.87316",
+    "pmid:14652834",
+    "pmid:17664097",
+    "pmid:20000589",
+    "pmid:20887991",
+    "pmid:2162080",
+    "pmid:22213462",
+    "pmid:23300093",
+    "pmid:23636172",
+    "pmid:24115449",
+    "pmid:24266446",
+    "pmid:24410994",
+    "pmid:24469432",
+    "pmid:26925780",
+    "pmid:2752551",
+    "pmid:28264799",
+    "pmid:29167396",
+    "pmid:29544371",
+    "pmid:30586693",
+    "pmid:30686338",
+    "pmid:33162798",
+    "pmid:33406025",
+    "pmid:35227797",
+    "pmid:35817381",
+    "pmid:36121171",
+    "pmid:36899973",
+    "pmid:38527946",
+    "pmid:40423300",
+    "pmid:40846133",
+    "pmid:41503619",
+    "pmid:42122567",
+    "pmid:42289169",
+    "pmid:42509453",
+    "pmid:42646762",
+    "title:a computational study of artery curvature and endograft oversize influence on seal zone behavior in endovascular aortic repair",
+    "title:a microfluidic method for simultaneous assessment of blood viscosity and red blood cell aggregation during continuous syringe delivery",
+    "title:a novel red blood cell deformability biomarker is associated with hemolysis and vaso occlusive crises in sickle cell disease",
+    "title:a process chain study for manufacturing nitinol stents",
+    "title:abdominal aortic endograft implantation immediately induces vascular stiffness gradients that may promote adverse aortic neck dilatation results of a porcine ex vivo study",
+    "title:abdominal aortic endograft implantation immediately induces vascular stiffness gradients that may promote adverse aortic neck dilatation results porcine ex vivo",
+    "title:albumin is the main plasma binding protein for indoxyl sulfate and p cresyl sulfate",
+    "title:albumin main plasma binding protein indoxyl sulfate cresyl sulfate",
+    "title:alto abdominal stent graft system instructions for use",
+    "title:alto abdominal stent graft system instructions use",
+    "title:aryl hydrocarbon receptor activation and tissue factor induction by fluid shear stress and indoxyl sulfate in endothelial cells",
+    "title:aryl hydrocarbon receptor activation tissue factor induction fluid shear stress indoxyl sulfate endothelial cells",
+    "title:behavior sonicated albumin microbubbles within microcirculation basis their use during myocardial contrast echocardiography",
+    "title:binding affinity and capacity for the uremic toxin indoxyl sulfate",
+    "title:binding affinity capacity uremic toxin indoxyl sulfate",
+    "title:bridging scales deformable red blood cells simulation resolved immersed boundary unresolved cfd dem",
+    "title:bridging the scales for deformable red blood cells simulation from resolved immersed boundary to unresolved cfd dem",
+    "title:classification gutter type parallel stenting during endovascular aortic aneurysm repair",
+    "title:classification of gutter type in parallel stenting during endovascular aortic aneurysm repair",
+    "title:computational analysis endovascular aortic repair proximal seal zone preservation endoanchors case cylindrical neck anatomy",
+    "title:computational analysis of endovascular aortic repair proximal seal zone preservation with endoanchors a case study in cylindrical neck anatomy",
+    "title:computational artery curvature endograft oversize influence seal zone behavior endovascular aortic repair",
+    "title:continuum microhaemodynamics modelling inverse rheology",
+    "title:continuum microhaemodynamics modelling using inverse rheology",
+    "title:degradation phenomena homemade explanted aortic textile endografts",
+    "title:degradation phenomena on homemade explanted aortic textile endografts",
+    "title:determination glomerular filtration rate iohexol clearance capillary sampling",
+    "title:determination of glomerular filtration rate using iohexol clearance and capillary sampling",
+    "title:development vitro test method predicting abrasion resistance textile metal components endovascular stent grafts",
+    "title:device attaching stent structure aaa graft material",
+    "title:device for attaching a stent structure to aaa graft material",
+    "title:dynamic seal aortic neck endograft interface studied novel method cohesive zone modeling",
+    "title:dynamic seal at the aortic neck endograft interface studied using a novel method of cohesive zone modeling",
+    "title:dynamic versus triphasic cta dsa comparison",
+    "title:dynamic versus triphasic cta using dsa comparison",
+    "title:effects of indoxyl sulfate on adherens junctions of endothelial cells and the underlying signaling mechanism",
+    "title:elastic leak of a seal",
+    "title:elastic leak seal",
+    "title:endotension treatment and outcomes",
+    "title:endotension treatment outcomes",
+    "title:endurant ii endurant iis stent graft system instructions for use",
+    "title:endurant ii endurant iis stent graft system instructions use",
+    "title:endurant ii stent graft system",
+    "title:evidence against molecular aggregates concentrated solutions ray contrast media",
+    "title:evidence against molecular aggregates in concentrated solutions of x ray contrast media",
+    "title:fatigue and or failure phenomena observed in the fabric of stent grafts explanted after adverse events",
+    "title:fatigue failure phenomena observed fabric stent grafts explanted after adverse events",
+    "title:fluid particle diffusion through high hematocrit blood flow within a capillary tube",
+    "title:fluid particle diffusion through high hematocrit blood flow within capillary tube",
+    "title:gore excluder aaa endoprosthesis annual clinical update 2021",
+    "title:gore excluder conformable aaa endoprosthesis instructions for use",
+    "title:gore excluder conformable aaa endoprosthesis instructions use",
+    "title:haematocrit and shear rate modulate local cell free layer thickness and platelet margination in blood flow along a sinusoidal wall",
+    "title:haematocrit shear rate modulate local cell free layer thickness platelet margination blood flow along sinusoidal wall",
+    "title:hemostatic biomarkers and early type ii endoleak",
+    "title:hemostatic biomarkers early type ii endoleak",
+    "title:how compression inside a delivery system can degrade the cover of aortic endografts",
+    "title:how compression inside delivery system can degrade cover aortic endografts",
+    "title:impact of polymer coverings on the corrosion resistance of nitinol",
+    "title:impact of red blood cell deformability and local hematocrit on microvascular flow resistance insights from in vitro microfluidic measurements and viscosity modeling",
+    "title:impact polymer coverings corrosion resistance nitinol",
+    "title:impact red blood cell deformability local hematocrit microvascular flow resistance insights vitro microfluidic measurements viscosity modeling",
+    "title:in silico biophysics and rheology of blood and red blood cells in gaucher disease",
+    "title:in vitro blood flow dataset in circular microchannels high speed videomicroscopy micro piv and cell free layer measurements",
+    "title:in vitro evaluation of the optimal degree of oversizing of thoracic endografts in prosthetic landing areas a pilot study",
+    "title:in vitro quantification of gutter formation and chimney graft compression in chimney evar stent graft configurations using electrocardiography gated computed tomography",
+    "title:in vitro quantification of stent graft behaviour during chimney thoracic endovascular aortic repair",
+    "title:indolic uremic solutes increase tissue factor production endothelial cells aryl hydrocarbon receptor pathway",
+    "title:indolic uremic solutes increase tissue factor production in endothelial cells by the aryl hydrocarbon receptor pathway",
+    "title:indoxyl sulfate adherens junctions endothelial cells underlying signaling mechanism",
+    "title:indoxyl sulfate impairs angiogenesis via chronic aryl hydrocarbon receptor activation",
+    "title:indoxyl sulfate induces platelet hyperactivity and contributes to chronic kidney disease associated thrombosis in mice",
+    "title:indoxyl sulfate induces platelet hyperactivity contributes chronic kidney disease associated thrombosis mice",
+    "title:indoxyl sulfate induces retinal microvascular injury via cox 2 pge2 activation in diabetic retinopathy",
+    "title:indoxyl sulfate induces retinal microvascular injury via cox pge2 activation diabetic retinopathy",
+    "title:indoxyl sulfate mediated blood brain barrier damage chronic kidney disease",
+    "title:indoxyl sulfate mediated blood brain barrier damage in chronic kidney disease",
+    "title:indoxyl sulfate promotes arterial thrombosis in rat model via increased levels of complex tf vii pai 1 platelet activation as well as decreased contents of sirt1 and sirt3",
+    "title:indoxyl sulfate promotes arterial thrombosis rat model via increased levels complex tf vii pai platelet activation well decreased contents sirt1 sirt3",
+    "title:indoxyl sulfate the uremic toxin linking hemostatic system disturbances with the prevalence of cardiovascular disease in patients with chronic kidney disease",
+    "title:indoxyl sulfate uremic toxin linking hemostatic system disturbances prevalence cardiovascular disease patients chronic kidney disease",
+    "title:influence oat1 density functionality indoxyl sulfate transport human proximal tubule integrated computational vitro",
+    "title:influence of the textile structure on the degradation of explanted aortic endoprostheses",
+    "title:influence textile structure degradation explanted aortic endoprostheses",
+    "title:interactions human organic anion well cation transporters indoxyl sulfate",
+    "title:interactions of human organic anion as well as cation transporters with indoxyl sulfate",
+    "title:key contributors cell free layer formation experimental investigation hematocrit shear rate gradient",
+    "title:key contributors to cell free layer formation an experimental investigation of hematocrit and shear rate gradient",
+    "title:kink resistant stent graft",
+    "title:long term aspirin plus anticoagulation after evar",
+    "title:mechanical performance of thoracic aortic stent grafts an in vitro and in silico study",
+    "title:mechanical performance thoracic aortic stent grafts vitro silico",
+    "title:method manufacturing stent graft prosthesis two layers expanded polytetrafluoroethylene",
+    "title:method of manufacturing a stent graft prosthesis with two layers of expanded polytetrafluoroethylene",
+    "title:microbial metabolite cresol compromises vascular barrier induces endothelial cytotoxicity inflammation 3d human vessel chip",
+    "title:microfluidic method simultaneous assessment blood viscosity red blood cell aggregation during continuous syringe delivery",
+    "title:moderate increase indoxyl sulfate promotes monocyte transition into profibrotic macrophages",
+    "title:moderate increase of indoxyl sulfate promotes monocyte transition into profibrotic macrophages",
+    "title:modified suspension balance model deformable particle suspensions application blood flows cell free layer",
+    "title:modified suspension balance model for deformable particle suspensions application to blood flows with cell free layer",
+    "title:noac exposure and early postoperative endoleak",
+    "title:noac exposure early postoperative endoleak",
+    "title:novel red blood cell deformability biomarker associated hemolysis vaso occlusive crises sickle cell disease",
+    "title:occult delayed iii leaks after type ii treatment",
+    "title:occult findings during open conversion",
+    "title:occult or delayed i iii leaks after type ii treatment",
+    "title:original dynamic cta case series within a review",
+    "title:original dynamic cta case series within review",
+    "title:partitioning dense rbc suspensions single microfluidic bifurcations role cell deformability bifurcation angle",
+    "title:partitioning of dense rbc suspensions in single microfluidic bifurcations role of cell deformability and bifurcation angle",
+    "title:photonic thermometry",
+    "title:platelets from mice lacking the aryl hydrocarbon receptor exhibit defective collagen dependent signaling",
+    "title:platelets mice lacking aryl hydrocarbon receptor exhibit defective collagen dependent signaling",
+    "title:process chain manufacturing nitinol stents",
+    "title:prospective ceus dus and cta comparison",
+    "title:prospective ceus dus cta comparison",
+    "title:quantitative translation microfluidic transporter vitro data vivo reveals impaired albumin facilitated indoxyl sulfate secretion chronic kidney disease",
+    "title:quantitative translation of microfluidic transporter in vitro data to in vivo reveals impaired albumin facilitated indoxyl sulfate secretion in chronic kidney disease",
+    "title:quantum computing explained",
+    "title:role of resveratrol on indoxyl sulfate induced endothelial hyperpermeability via aryl hydrocarbon receptor ahr src dependent pathway",
+    "title:role resveratrol indoxyl sulfate induced endothelial hyperpermeability via aryl hydrocarbon receptor ahr src dependent pathway",
+    "title:silico biophysics rheology blood red blood cells gaucher disease",
+    "title:slc22a11 inserts the uremic toxins indoxyl sulfate and p cresol sulfate into the plasma membrane",
+    "title:slc22a11 inserts uremic toxins indoxyl sulfate cresol sulfate into plasma membrane",
+    "title:spatially nonuniform sac pressure after evar",
+    "title:stabilization cell cell junctions active vitamin ameliorates uraemia induced loss human endothelial barrier function",
+    "title:stabilization of cell cell junctions by active vitamin d ameliorates uraemia induced loss of human endothelial barrier function",
+    "title:targeting stub1 tissue factor axis normalizes hyperthrombotic uremic phenotype without increasing bleeding risk",
+    "title:taylor aris dispersion in shear rate dependent fluid flows",
+    "title:taylor aris dispersion shear rate dependent fluid flows",
+    "title:the behavior of sonicated albumin microbubbles within the microcirculation a basis for their use during myocardial contrast echocardiography",
+    "title:the development of an in vitro test method for predicting the abrasion resistance of textile and metal components of endovascular stent grafts",
+    "title:the influence of oat1 density and functionality on indoxyl sulfate transport in the human proximal tubule an integrated computational and in vitro study",
+    "title:the microbial metabolite p cresol compromises the vascular barrier and induces endothelial cytotoxicity and inflammation in a 3d human vessel on a chip",
+    "title:the uremic toxin 3 indoxyl sulfate is a potent endogenous agonist for the human aryl hydrocarbon receptor",
+    "title:thoracic aortic parallel stent graft behaviour when subjected radial loading",
+    "title:thoracic aortic parallel stent graft behaviour when subjected to radial loading",
+    "title:treo abdominal stent graft system instructions for use",
+    "title:treo abdominal stent graft system instructions use",
+    "title:treo abdominal stent graft system summary of safety and effectiveness data",
+    "title:treo abdominal stent graft system summary safety effectiveness data",
+    "title:trivascular ovation abdominal stent graft system instructions for use",
+    "title:trivascular ovation abdominal stent graft system instructions use",
+    "title:uremic toxin indoxyl sulfate potent endogenous agonist human aryl hydrocarbon receptor",
+    "title:uremic toxin indoxyl sulfate promotes proinflammatory macrophage activation via interplay oatp2b1 dll4 notch signaling",
+    "title:uremic toxin indoxyl sulfate promotes proinflammatory macrophage activation via the interplay of oatp2b1 and dll4 notch signaling",
+    "title:vitro blood flow dataset circular microchannels high speed videomicroscopy micro piv cell free layer measurements",
+    "title:vitro evaluation optimal degree oversizing thoracic endografts prosthetic landing areas pilot",
+    "title:vitro quantification gutter formation chimney graft compression chimney evar stent graft configurations electrocardiography gated computed tomography",
+    "title:vitro quantification stent graft behaviour during chimney thoracic endovascular aortic repair",
+    "title:vsmc derived 3haa activates ahr drive abdominal aortic aneurysm formation via p62 nrf2 axis",
+    "title:vsmc derived 3haa activates ahr to drive abdominal aortic aneurysm formation via the p62 nrf2 axis",
+    "title:what is quantum cryptography",
+    "title:what quantum cryptography",
+    "title:zenith aaa endovascular graft summary of safety and effectiveness data p020018",
+    "title:zenith aaa endovascular graft summary safety effectiveness data p020018"
+  ],
+  "last_analysis_utc": "2026-11-29T20:31:50.293010+00:00",
+  "latest_run": "20261129T203150292879Z",
+  "model_retraining_required": false,
+  "model_version": "m20261129T184212276133Z"
+}

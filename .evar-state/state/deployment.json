@@ -1,0 +1,14 @@
+{
+  "automatic_training": false,
+  "calibration_allowed": false,
+  "clinical_validation": false,
+  "cloud_status": "local_verification",
+  "duplicate_check_scope": "project_text_identifier_export_not_live_archive",
+  "error_kind": null,
+  "http_server": false,
+  "network_enabled": true,
+  "platform": "local",
+  "poll_interval_seconds": 60,
+  "scope": "Process status only; not proof of completed literature review or clinical validation.",
+  "worker_last_cycle_utc": "2026-11-29T20:31:50.302190+00:00"
+}

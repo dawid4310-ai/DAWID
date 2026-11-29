@@ -1,0 +1,18 @@
+{
+  "automatic_training": false,
+  "clinical_cause_confirmed": false,
+  "exit_code": 0,
+  "failure_kind": null,
+  "finished_at_utc": "2026-11-29T20:31:50.363878+00:00",
+  "no_network": false,
+  "persisted_files": [
+    "cloud_event_state.json",
+    "state/deployment.json",
+    "state/health.json",
+    "state/latest.json",
+    "state/metadata_monitor.json",
+    "state/worker.json"
+  ],
+  "schema_version": 1,
+  "started_at_utc": "2026-11-29T20:31:50.143313+00:00"
+}

@@ -1,0 +1,688 @@
+{
+  "calibration_allowed": false,
+  "changed_files": [
+    "literature_v2/clinical_sources.json",
+    "literature_v2/materials_sources.json",
+    "literature_v3/manufacturing_sources.json",
+    "literature_v4/blood_models_sources.json",
+    "literature_v4/optical_sources.json",
+    "literature_v5/transport_sources.json",
+    "literature_v6/contact_mechanics_sources.json",
+    "literature_v7/sources.json",
+    "literature_v8/sources.json",
+    "literature_v46/exposure_clinical_sources.json",
+    "literature_v46/hemostasis_sources.json",
+    "literature_v46/wall_sources.json",
+    "literature_v48/sources.json",
+    "literature_v49/sources.json",
+    "continuous_evidence/hypotheses.json",
+    "continuous_evidence/active_model.json",
+    "literature_v48/measurement_gate.json",
+    "literature_v49/measurement_gate.json"
+  ],
+  "clinical_cause_confirmed": false,
+  "hypotheses": [
+    {
+      "counterevidence": "Shukuzawa: topologia bez sparowanego Q. Gutter nie dowodzi przepływu.",
+      "endpoint": "Początek przepływu do worka.",
+      "evidence_status": "Stanowiskowa topologia; brak pełnego sparowania z hydrauliką.",
+      "factor": "Anatomia, kąt, nadwymiarowanie, pozycja i fałdy pokrycia; brzeg proksymalny, dystalny lub okluder.",
+      "falsifier": "Przewidywana droga lub Q nie powstają po kontrolowanej zmianie wdrożenia przy dostatecznej czułości.",
+      "group": "Powstawanie i utrzymywanie przecieku",
+      "id": "L1",
+      "measurement": "Kontakt powierzchni pokrycia, ciągłość drogi, ciśnienia po obu stronach i Q w tym samym stanie.",
+      "mediator": "Połączona szczelina od źródła ciśnienia do worka.",
+      "reports": [
+        "DEPLOYMENT_TOPOLOGY_CAUSAL_RESULTS_PL.md",
+        "literature_v49/mechanical_clinical_review.md"
+      ],
+      "rival": "Izolowana przestrzeń bez ujścia, defekt pokrycia, historia ponownego użycia wyrobu.",
+      "title": "Niedopasowanie uszczelnienia — typ I"
+    },
+    {
+      "counterevidence": "Miary SAL/SFD i obrys stentu nie wyznaczają kontaktu pokrycia.",
+      "endpoint": "Późne pojawienie się lub utrzymywanie przecieku.",
+      "evidence_status": "Częściowe obserwacje; chronologia i mediator wymagają sprawdzenia.",
+      "factor": "Zmiana szyi i ściany, migracja, pochylenie brzegu, utrata mocowania.",
+      "falsifier": "Droga poprzedza zmianę albo zweryfikowana zmiana czynnika nie zmienia kontaktu i Q.",
+      "group": "Powstawanie i utrzymywanie przecieku",
+      "id": "L2",
+      "measurement": "Zarejestrowana seryjna geometria 3D, pozycja pokrycia, deformacja i Q przed rozpoznaniem.",
+      "mediator": "Przemieszczenie granicy kontaktu i otwarcie drogi.",
+      "reports": [
+        "APPOSITION_CAUSAL_RESULTS_PL.md",
+        "PULSATILITY_FIXATION_RESULTS_PL.md"
+      ],
+      "rival": "Pierwotne niedopasowanie lub zmiana miary obrazu bez zmiany szczelności.",
+      "title": "Późniejsza utrata kontaktu i migracja"
+    },
+    {
+      "counterevidence": "FET nie jest proksymalnym EVAR; model surogatu i ciśnienie ograniczają przenoszenie wyniku.",
+      "endpoint": "Powstanie drogi z przepływem, nie sama deformacja.",
+      "evidence_status": "Częściowe doświadczenia i modele; brak klinicznej identyfikacji.",
+      "factor": "Zmiany ILT, niejednorodna ściana, kondycjonowanie pokrycia, pulsacja i dostęp ciśnienia.",
+      "falsifier": "Kontrolowana utrata podparcia nie otwiera drogi lub nie zmienia Q.",
+      "group": "Powstawanie i utrzymywanie przecieku",
+      "id": "L3",
+      "measurement": "Przemieszczenia i grubość warstw, reakcja i odzysk po odciążeniu, lokalne ciśnienia oraz Q.",
+      "mediator": "Rozdzielenie powierzchni lub cykliczne otwieranie brzegu.",
+      "reports": [
+        "NECK_THROMBUS_CAUSAL_RESULTS_PL.md",
+        "PRESSURE_CONTACT_RESULTS_PL.md",
+        "FET_CONTACT_CAUSAL_RESULTS_PL.md",
+        "HISTORY_SEAL_EVIDENCE_PL.md"
+      ],
+      "rival": "Redystrybucja płynu, podążanie graftu za warstwą, błędne jednostronne obciążenie.",
+      "title": "Podparcie, historia materiału i obciążenie interfejsu"
+    },
+    {
+      "counterevidence": "Gotowy otwór w solverze nie wyjaśnia powstania uszkodzenia.",
+      "endpoint": "Lokalny przepływ przez wskazane połączenie.",
+      "evidence_status": "Odrębna kategoria mechaniczna; projekt nie zwalidował modelu powstawania defektu.",
+      "factor": "Ruch względny i utrata zachodzenia lub mocowania elementów; połączenia okien i gałęzi.",
+      "falsifier": "Podejrzane rozłączenie nie prowadzi Q albo rzeczywiste źródło znajduje się poza złączem.",
+      "group": "Powstawanie i utrzymywanie przecieku",
+      "id": "L4",
+      "measurement": "Seryjne położenie elementów, ciągłość połączenia, lokalizacja Q i chronologia.",
+      "mediator": "Komunikacja przez rozłączone złącze.",
+      "reports": [
+        "DEFECT_RESULTS_PL.md",
+        "DEEP_REVIEW_V49_PL.md"
+      ],
+      "rival": "Przeciek typu I obok połączenia, defekt tkaniny lub artefakt eksplantacji.",
+      "title": "Rozłączenie modułów lub połączeń — typ IIIa/IIIc"
+    },
+    {
+      "counterevidence": "Mikroskopia i jednakowe pole otworu nie ustalają przyczyny ani jednakowej przewodności.",
+      "endpoint": "Q przez defekt przy znanym ΔP.",
+      "evidence_status": "Hydraulika skutku; początek uszkodzenia pozostaje odrębnym zadaniem.",
+      "factor": "Kontakt metalu i tkaniny, szwy, zaciskanie, ścieranie i historia zmęczenia.",
+      "falsifier": "Defekt nie przenosi płynu w badanych warunkach albo powstał dopiero przy preparacji.",
+      "group": "Powstawanie i utrzymywanie przecieku",
+      "id": "L5",
+      "measurement": "Ten sam obszar przed i po obciążeniu, geometria defektu, płyn i Q–ΔP oraz historia próbki.",
+      "mediator": "Przechodzący defekt pokrycia.",
+      "reports": [
+        "DEFECT_RESULTS_PL.md",
+        "STENTGRAFT_DESIGN_PL.md"
+      ],
+      "rival": "Uszkodzenie nieprzelotowe, preparacja próbki, porowatość lub nieszczelność stanowiska.",
+      "title": "Uszkodzenie pokrycia — typ IIIb"
+    },
+    {
+      "counterevidence": "Przewodność osocza nie dowodzi drogi dla pełnej krwi.",
+      "endpoint": "Oddzielny transport krwi, osocza i znacznika.",
+      "evidence_status": "Kategoria materiałowa; nie utożsamiać każdego płynu w worku z IV.",
+      "factor": "Stan i generacja konkretnego materiału w kontakcie z krwią.",
+      "falsifier": "Transport pochodzi z brzegu/defektu albo nie obejmuje postulowanego składnika.",
+      "group": "Powstawanie i utrzymywanie przecieku",
+      "id": "L6",
+      "measurement": "Przestrzenna lokalizacja transportu, erytrocyty/osocze/znacznik, Q–ΔP i stan materiału.",
+      "mediator": "Transport przez pokrycie, odrębny od rozdarcia.",
+      "reports": [
+        "MICROVASCULAR_CAUSAL_RESULTS_PL.md",
+        "FLUID_TRANSFER_CAUSAL_RESULTS_PL.md"
+      ],
+      "rival": "Defekt IIIb, nieszczelność brzegu lub przepływ samej wody.",
+      "title": "Transport przez porowate pokrycie — typ IV"
+    },
+    {
+      "counterevidence": "Końcowa ilość T nie wyznacza drożności. W obecnym solverze T nie zmienia G; v45 zachowuje odwrócenie znaku w czasie.",
+      "endpoint": "Utrzymany lub nawrotowy Q.",
+      "evidence_status": "Związki obserwacyjne i funkcje poza EVAR; brak domkniętego łańcucha.",
+      "factor": "Anatomia dopływu i odpływu, ciśnienia oraz organizacja i liza skrzepliny.",
+      "falsifier": "Skuteczna selektywna zmiana mediatora nie zmienia drożności i Q.",
+      "group": "Powstawanie i utrzymywanie przecieku",
+      "id": "L7",
+      "measurement": "Kierunki Q, ciśnienia, ciągłość światła, tworzenie, liza i organizacja skrzepliny w czasie.",
+      "mediator": "Drożne światło kanału gałęziowego.",
+      "reports": [
+        "CLOT_HISTORY_RESULTS_PL.md",
+        "DEEP_REVIEW_V49_PL.md"
+      ],
+      "rival": "Widoczna gałąź jest odpływem; współistniejący I/III; wskazanie do leku zamiast jego efektu.",
+      "title": "Drożna lub odtworzona droga gałęziowa — typ II"
+    },
+    {
+      "counterevidence": "Dalszy wzrost po sześciu technicznych sukcesach VV; zanik angiograficzny nie gwarantuje pełnego zamknięcia.",
+      "endpoint": "Fizjologiczny napływ do worka.",
+      "evidence_status": "Trop z opisów i interwencji; nie nowy typ przecieku.",
+      "factor": "Przebudowa, neowaskularyzacja lub zmiana bariery mikrokrążenia.",
+      "falsifier": "Pełne potwierdzone wyłączenie tej drogi nie zmienia napływu lub ciśnienia.",
+      "group": "Powstawanie i utrzymywanie przecieku",
+      "id": "L8",
+      "measurement": "Droga znacznika przed manipulacją, kierunek Q, zgodność z histologią i niezależne potwierdzenie kompletności zamknięcia.",
+      "mediator": "Określona komunikacja mikrokrążenia z workiem.",
+      "reports": [
+        "MICROVASCULAR_CAUSAL_RESULTS_PL.md",
+        "literature_v49/mechanical_clinical_review.md"
+      ],
+      "rival": "Gałęzie, wtórna angiogeneza, I/III lub krwawienie po manipulacji.",
+      "title": "Droga ścienna i vasa vasorum"
+    },
+    {
+      "counterevidence": "eGFR może zmieniać diagnostykę i selekcję, nie tylko biologię.",
+      "endpoint": "Wzrost worka przy ujemnym obrazowaniu.",
+      "evidence_status": "Brak wykrycia nie identyfikuje przyczyny; określenie typu V jest opisowe i wymaga wykluczeń.",
+      "factor": "Jedna z dróg L1–L8 i warunki detekcji.",
+      "falsifier": "Przy sprawdzonej czułości brak postulowanej drogi, a niezależnie zmierzony proces wyjaśnia wzrost.",
+      "group": "Wzrost bez wykrytego przecieku",
+      "id": "G1",
+      "measurement": "Porównywalne obrazowanie z fazami i czasem, historia przecieków, wymiana i ciśnienia.",
+      "mediator": "Błędna etykieta braku przecieku mimo wymiany.",
+      "reports": [
+        "SAC_GROWTH_MODIFIERS_RESULTS_PL.md",
+        "RENAL_MECHANISMS_EVIDENCE_PL.md"
+      ],
+      "rival": "Proces bez napływu krwi.",
+      "title": "Niewykryta, mała lub okresowa komunikacja"
+    },
+    {
+      "counterevidence": "G, Q i V′ są odrębne; stała objętość nie wyklucza wymiany.",
+      "endpoint": "Zmiana objętości worka.",
+      "evidence_status": "Warunkowa hipoteza transportowa bez kalibracji klinicznej.",
+      "factor": "Transport płynu przez pokrycie/ILT/ścianę i ograniczony odpływ.",
+      "falsifier": "Bilans nie dostarcza płynu potrzebnego do wzrostu lub selektywna zmiana drogi nie daje przewidzianej odpowiedzi.",
+      "group": "Wzrost bez wykrytego przecieku",
+      "id": "G2",
+      "measurement": "Dopływ i odpływ, V, ciśnienia, skład płynu, aktualna geometria i przepuszczalność.",
+      "mediator": "Narastający zapas płynu.",
+      "reports": [
+        "FLUID_TRANSFER_CAUSAL_RESULTS_PL.md",
+        "DEEP_REVIEW_V49_PL.md"
+      ],
+      "rival": "Ukryta droga pełnej krwi, wcześniejszy zapas lub nieszczelność pomiaru.",
+      "title": "Bilans ultrafiltracji i odpływu"
+    },
+    {
+      "counterevidence": "L/V nie jest pomiarem osmotycznym; główny wynik RCT po EVAR 2008 pozostaje null.",
+      "endpoint": "Zapas płynu i wzrost worka.",
+      "evidence_status": "Hipoteza; brak identyfikacji z samej masy fragmentów.",
+      "factor": "Przemiany białek oraz selektywność bariery i macierzy.",
+      "falsifier": "Produkty nie tworzą postulowanego gradientu lub nie wywołują odpowiedniego transportu.",
+      "group": "Wzrost bez wykrytego przecieku",
+      "id": "G3",
+      "measurement": "Liczba i rozmiary cząsteczek, osmolalność/ciśnienie onkotyczne, selektywność i bilans wody.",
+      "mediator": "Zmierzony gradient napędzający transport wody.",
+      "reports": [
+        "PROTEOLYSIS_FEEDBACK_CAUSAL_RESULTS_PL.md",
+        "DEEP_REVIEW_V49_PL.md"
+      ],
+      "rival": "Niewykryte krwawienie, odpływ lub inne składniki płynu.",
+      "title": "Hygroma, retencja osmotyczna i produkty przemian skrzepliny"
+    },
+    {
+      "counterevidence": "Sama transmisja ciśnienia nie dostarcza nowej masy do trwałego wzrostu.",
+      "endpoint": "Deformacja i zmiana worka; odrębnie bilans masy.",
+      "evidence_status": "Nierozstrzygnięta identyfikacja pomiaru i mechanizmu.",
+      "factor": "Transmisja ciśnienia przez płyn/ILT, uwięziony płyn i podatność.",
+      "falsifier": "Sygnał nie odpowiada postulowanemu obciążeniu lub zmiana obciążenia nie daje przewidzianej deformacji.",
+      "group": "Wzrost bez wykrytego przecieku",
+      "id": "G4",
+      "measurement": "Ciśnienie porowe odrębnie od naprężenia, Q, zapas, deformacja i mechanika ściany.",
+      "mediator": "Utrzymane obciążenie ściany.",
+      "reports": [
+        "POROUS_PRESSURE_CAUSAL_RESULTS_PL.md",
+        "PRESSURE_CONTACT_RESULTS_PL.md"
+      ],
+      "rival": "Czujnik mierzy trakcję; ukryty Q; zmiana mechaniki zamiast ciśnienia.",
+      "title": "Obciążenie bez dużego stałego przepływu"
+    },
+    {
+      "counterevidence": "Ekspresja MMP nie jest aktywnością; główny null RCT EVAR 2008 zachowany, podgrupy post hoc nie awansują.",
+      "endpoint": "Funkcja ściany i wzrost przy zmierzonym obciążeniu.",
+      "evidence_status": "Markery i badania poza EVAR nie domykają przyczyny.",
+      "factor": "Istniejące AAA, proteoliza, niedotlenienie i odpowiedź na implant.",
+      "falsifier": "Potwierdzona ingerencja w mediator nie zmienia postulowanej funkcji lub kolejność zdarzeń jest odwrotna.",
+      "group": "Wzrost bez wykrytego przecieku",
+      "id": "G5",
+      "measurement": "Miejscowa aktywność proteaz/TIMP przed wynikiem, utrata macierzy, mechanika i bilans zawartości.",
+      "mediator": "Utrata lub przebudowa macierzy i zmiana mechaniki.",
+      "reports": [
+        "PROTEOLYSIS_FEEDBACK_CAUSAL_RESULTS_PL.md",
+        "DEEP_REVIEW_V49_PL.md"
+      ],
+      "rival": "Dopływ poprzedza zapalenie; włóknienie, selekcja konwersji lub zakażenie.",
+      "title": "Przebudowa i mechanika ściany"
+    },
+    {
+      "counterevidence": "Brak regresji nie jest automatycznie wzrostem.",
+      "endpoint": "Odrębnie wzrost, ponowny wzrost i brak regresji.",
+      "evidence_status": "Obowiązkowa kontrola obserwacji, nie wyjaśnienie przyjęte z góry.",
+      "factor": "Kształt, płaszczyzna, segmentacja i inny punkt odniesienia/czas.",
+      "falsifier": "Zmiana pozostaje ponad ustaloną niepewnością po niezależnym zgodnym pomiarze.",
+      "group": "Wzrost bez wykrytego przecieku",
+      "id": "G6",
+      "measurement": "Zarejestrowane obrazy, powtarzalna geometria 3D, objętość i niepewność pomiaru.",
+      "mediator": "Zmiana mierzonej średnicy lub objętości.",
+      "reports": [
+        "SAC_GROWTH_MODIFIERS_RESULTS_PL.md",
+        "DEEP_REVIEW_V49_PL.md"
+      ],
+      "rival": "Rzeczywisty przyrost zawartości.",
+      "title": "Pozorny wzrost i niejednakowe punkty końcowe"
+    },
+    {
+      "counterevidence": "Hwang mała asocjacja; Skrebunas null dla prostego wpływu wyjściowego ILT; przeciwne wyniki materiał/PIS zachowane.",
+      "endpoint": "Określona droga, jej utrzymywanie albo sam wzrost.",
+      "evidence_status": "Modyfikatory nie są osobnymi typami przecieku.",
+      "factor": "Rozpoznanie choroby, leki, obciążenia, geometria, wapń i historia.",
+      "falsifier": "Po kontrolowanej zmianie czynnika i skutecznej zmianie mediatora brak przewidzianej zmiany drogi.",
+      "group": "Modyfikatory przekrojowe",
+      "id": "M1",
+      "measurement": "Ekspozycja przed wynikiem, mediator, leki, ciśnienia i porównywalne obrazowanie.",
+      "mediator": "Wymaga odrębnego pomiaru hemodynamiki, hemostazy lub miejscowych właściwości.",
+      "reports": [
+        "RENAL_MECHANISMS_EVIDENCE_PL.md",
+        "SAC_GROWTH_MODIFIERS_RESULTS_PL.md"
+      ],
+      "rival": "Confounding wskazaniem, diagnostyka zależna od nerek i współzmienna geometria.",
+      "title": "CKD, ciśnienie, leki, geometria i ILT"
+    },
+    {
+      "counterevidence": "Assefa dodatnia farmakologia; Mankhong null IS200/400µM72h; VilaCuenca null samego IS (dane niepokazane). P-krezol≠PCS, mieszanina≠synergia, ns≠równoważność. MMP9/angiogeneza i TIMI-II zachowane; 3HAA≠IS.",
+      "endpoint": "Funkcja i naprawa, następnie konkretna droga hydrauliczna; nie sam panel RNA.",
+      "evidence_status": "Najlepszy biologiczny trop v49; bramki v48/v49 pozostają zamknięte.",
+      "factor": "Zmierzona ekspozycja IS; uraz ALBO jeden zdefiniowany składnik mieszaniny.",
+      "falsifier": "Efekt utrzymuje się po skutecznej utracie AHR lub zmiana mediatora nie zmienia określonej drogi przy kontrolowanych ciśnieniach.",
+      "group": "Modyfikatory przekrojowe",
+      "id": "M2",
+      "measurement": "Wolny/całkowity/komórkowy IS, albumina, dojrzałość bariery przed ekspozycją, AHR loss i osobno rescue, funkcja i żywotność. Washout wymaga osobnej chemii w czasie.",
+      "mediator": "AHR i funkcja istniejącej bariery, osobno hemostaza i odpowiedź na drugi bodziec.",
+      "reports": [
+        "DEEP_REVIEW_V49_PL.md",
+        "IS_AHR_WASHOUT_EVIDENCE_PL.md",
+        "literature_v49/measurement_gate.json",
+        "literature_v48/measurement_gate.json"
+      ],
+      "rival": "Inny ligand, ekspozycja/transport, cytotoksyczność i swoistość hodowli.",
+      "title": "IS–AHR, dostępność ligandu, bariera i odpowiedź zapalna"
+    },
+    {
+      "counterevidence": "Brak danych nie oznacza nieobecności przyczyny; nie dodawać arbitralnego przełącznika do solvera.",
+      "endpoint": "Oddzielnie przeciek i wzrost.",
+      "evidence_status": "Niezbadane w wystarczającym zakresie projektu; otwarta luka.",
+      "factor": "Możliwa infekcja, uraz lub inny wskazany nowy czynnik.",
+      "falsifier": "Dopiero po określeniu czynnika i testu: brak postulowanej zmiany mediatora/drogi przy adekwatnej kontroli.",
+      "group": "Modyfikatory przekrojowe",
+      "id": "M3",
+      "measurement": "Chronologia i niezależne potwierdzenie czynnika, lokalizacja zmiany oraz hydraulika.",
+      "mediator": "Wymaga zidentyfikowania konkretnej zmiany tkanki/wyrobu i drogi.",
+      "reports": [
+        "PROTEOLYSIS_FEEDBACK_CAUSAL_RESULTS_PL.md",
+        "DEEP_REVIEW_V49_PL.md"
+      ],
+      "rival": "Jałowa odpowiedź na implant, wtórne zapalenie i artefakt preparacji.",
+      "title": "Zakażenie, uraz i inne odrębne przyczyny"
+    },
+    {
+      "counterevidence": "Wysoki wynik sieci nie odrzuca nieznanej alternatywy ani nie otwiera bramki danych.",
+      "endpoint": "Zdefiniować przeciek, fazę i wzrost odrębnie.",
+      "evidence_status": "Mapa jest rozszerzalna; nie dowodzi wyczerpania wszystkich możliwości.",
+      "factor": "Nowy publiczny pomiar lub sprzeczność niepasująca do obecnej mapy.",
+      "falsifier": "Wymaga konkretnego falsyfikowalnego przewidywania przed nowym testem; nie jest gotową hipotezą ilościową.",
+      "group": "Otwarte alternatywy",
+      "id": "U1",
+      "measurement": "Jawna ekspozycja, chronologia, niezależna jednostka i właściwy odczyt funkcji/drogi.",
+      "mediator": "Nieustalony; nowy plan musi wskazać go przed analizą.",
+      "reports": [
+        "DEEP_REVIEW_V49_PL.md"
+      ],
+      "rival": "Współistnienie wielu dróg, błąd obserwacji i niewłaściwe przypisanie klasy.",
+      "title": "Nieustalony lub współistniejący mechanizm"
+    }
+  ],
+  "input_errors": [],
+  "model": {
+    "report": {
+      "architecture": [
+        805,
+        32,
+        6
+      ],
+      "clinical_validation": false,
+      "corpus_size": 82,
+      "independent_expert_validation": false,
+      "input_kind": "ledger_titles_only_including_editorial_short_titles",
+      "label_origin": "weak_collection_topic_labels_not_mechanism_truth",
+      "limitations": [
+        "Small, English-dominated title corpus with weak labels.",
+        "No calibration of sigmoid scores; scores are not cause probabilities.",
+        "Same-publication aliases grouped; unknown shared cohorts may remain.",
+        "This frozen test cannot be reused for repeated model selection.",
+        "No temporal test or independently labelled validation dataset yet."
+      ],
+      "metrics": {
+        "centroid": {
+          "macro_f1": 0.3611111111111111,
+          "micro_f1": 0.45454545454545453,
+          "per_topic": [
+            {
+              "f1": 0.6666666666666666,
+              "positive_test_works": 2,
+              "precision": 1.0,
+              "recall": 0.5,
+              "topic": "Uszczelnienie i kontakt"
+            },
+            {
+              "f1": 0.5,
+              "positive_test_works": 3,
+              "precision": 1.0,
+              "recall": 0.3333333333333333,
+              "topic": "Pokrycie i konstrukcja"
+            },
+            {
+              "f1": 0.3333333333333333,
+              "positive_test_works": 5,
+              "precision": 1.0,
+              "recall": 0.2,
+              "topic": "Przepływ, ciśnienie i pomiar"
+            },
+            {
+              "f1": 0.0,
+              "positive_test_works": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "topic": "Hemostaza i skrzeplina"
+            },
+            {
+              "f1": 0.0,
+              "positive_test_works": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "topic": "Przebudowa ściany"
+            },
+            {
+              "f1": 0.6666666666666666,
+              "positive_test_works": 2,
+              "precision": 0.5,
+              "recall": 1.0,
+              "topic": "Ekspozycja, IS–AHR i bariera"
+            }
+          ],
+          "threshold": 0.25
+        },
+        "frequency": {
+          "macro_f1": 0.0,
+          "micro_f1": 0.0,
+          "per_topic": [
+            {
+              "f1": 0.0,
+              "positive_test_works": 2,
+              "precision": 0.0,
+              "recall": 0.0,
+              "topic": "Uszczelnienie i kontakt"
+            },
+            {
+              "f1": 0.0,
+              "positive_test_works": 3,
+              "precision": 0.0,
+              "recall": 0.0,
+              "topic": "Pokrycie i konstrukcja"
+            },
+            {
+              "f1": 0.0,
+              "positive_test_works": 5,
+              "precision": 0.0,
+              "recall": 0.0,
+              "topic": "Przepływ, ciśnienie i pomiar"
+            },
+            {
+              "f1": 0.0,
+              "positive_test_works": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "topic": "Hemostaza i skrzeplina"
+            },
+            {
+              "f1": 0.0,
+              "positive_test_works": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "topic": "Przebudowa ściany"
+            },
+            {
+              "f1": 0.0,
+              "positive_test_works": 2,
+              "precision": 0.0,
+              "recall": 0.0,
+              "topic": "Ekspozycja, IS–AHR i bariera"
+            }
+          ],
+          "threshold": 0.35
+        },
+        "linear": {
+          "macro_f1": 0.4925925925925925,
+          "micro_f1": 0.72,
+          "per_topic": [
+            {
+              "f1": 0.6666666666666666,
+              "positive_test_works": 2,
+              "precision": 1.0,
+              "recall": 0.5,
+              "topic": "Uszczelnienie i kontakt"
+            },
+            {
+              "f1": 1.0,
+              "positive_test_works": 3,
+              "precision": 1.0,
+              "recall": 1.0,
+              "topic": "Pokrycie i konstrukcja"
+            },
+            {
+              "f1": 0.8888888888888888,
+              "positive_test_works": 5,
+              "precision": 1.0,
+              "recall": 0.8,
+              "topic": "Przepływ, ciśnienie i pomiar"
+            },
+            {
+              "f1": 0.0,
+              "positive_test_works": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "topic": "Hemostaza i skrzeplina"
+            },
+            {
+              "f1": 0.0,
+              "positive_test_works": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "topic": "Przebudowa ściany"
+            },
+            {
+              "f1": 0.4,
+              "positive_test_works": 2,
+              "precision": 0.3333333333333333,
+              "recall": 0.5,
+              "topic": "Ekspozycja, IS–AHR i bariera"
+            }
+          ],
+          "threshold": 0.35
+        },
+        "mlp": {
+          "macro_f1": 0.5317460317460317,
+          "micro_f1": 0.7857142857142857,
+          "per_topic": [
+            {
+              "f1": 0.6666666666666666,
+              "positive_test_works": 2,
+              "precision": 1.0,
+              "recall": 0.5,
+              "topic": "Uszczelnienie i kontakt"
+            },
+            {
+              "f1": 0.8571428571428571,
+              "positive_test_works": 3,
+              "precision": 0.75,
+              "recall": 1.0,
+              "topic": "Pokrycie i konstrukcja"
+            },
+            {
+              "f1": 1.0,
+              "positive_test_works": 5,
+              "precision": 1.0,
+              "recall": 1.0,
+              "topic": "Przepływ, ciśnienie i pomiar"
+            },
+            {
+              "f1": 0.0,
+              "positive_test_works": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "topic": "Hemostaza i skrzeplina"
+            },
+            {
+              "f1": 0.0,
+              "positive_test_works": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "topic": "Przebudowa ściany"
+            },
+            {
+              "f1": 0.6666666666666666,
+              "positive_test_works": 2,
+              "precision": 0.5,
+              "recall": 1.0,
+              "topic": "Ekspozycja, IS–AHR i bariera"
+            }
+          ],
+          "threshold": 0.35
+        }
+      },
+      "protocol": {
+        "centroid_threshold": 0.25,
+        "l2": 0.001,
+        "learning_rate": 0.01,
+        "max_epochs": 400,
+        "max_vocabulary": 2048,
+        "mlp_threshold": 0.35,
+        "patience": 40
+      },
+      "routing_policy": {
+        "accepted_works": 12,
+        "accepted_works_metrics": {
+          "macro_f1": 0.5317460317460317,
+          "micro_f1": 0.75,
+          "per_topic": [
+            {
+              "f1": 0.6666666666666666,
+              "positive_test_works": 2,
+              "precision": 1.0,
+              "recall": 0.5,
+              "topic": "Uszczelnienie i kontakt"
+            },
+            {
+              "f1": 0.8571428571428571,
+              "positive_test_works": 3,
+              "precision": 0.75,
+              "recall": 1.0,
+              "topic": "Pokrycie i konstrukcja"
+            },
+            {
+              "f1": 1.0,
+              "positive_test_works": 3,
+              "precision": 1.0,
+              "recall": 1.0,
+              "topic": "Przepływ, ciśnienie i pomiar"
+            },
+            {
+              "f1": 0.0,
+              "positive_test_works": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "topic": "Hemostaza i skrzeplina"
+            },
+            {
+              "f1": 0.0,
+              "positive_test_works": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "topic": "Przebudowa ściany"
+            },
+            {
+              "f1": 0.6666666666666666,
+              "positive_test_works": 2,
+              "precision": 0.5,
+              "recall": 1.0,
+              "topic": "Ekspozycja, IS–AHR i bariera"
+            }
+          ],
+          "threshold": 0.5
+        },
+        "all_works_metrics": {
+          "macro_f1": 0.49007936507936506,
+          "micro_f1": 0.6923076923076923,
+          "per_topic": [
+            {
+              "f1": 0.6666666666666666,
+              "positive_test_works": 2,
+              "precision": 1.0,
+              "recall": 0.5,
+              "topic": "Uszczelnienie i kontakt"
+            },
+            {
+              "f1": 0.8571428571428571,
+              "positive_test_works": 3,
+              "precision": 0.75,
+              "recall": 1.0,
+              "topic": "Pokrycie i konstrukcja"
+            },
+            {
+              "f1": 0.75,
+              "positive_test_works": 5,
+              "precision": 1.0,
+              "recall": 0.6,
+              "topic": "Przepływ, ciśnienie i pomiar"
+            },
+            {
+              "f1": 0.0,
+              "positive_test_works": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "topic": "Hemostaza i skrzeplina"
+            },
+            {
+              "f1": 0.0,
+              "positive_test_works": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "topic": "Przebudowa ściany"
+            },
+            {
+              "f1": 0.6666666666666666,
+              "positive_test_works": 2,
+              "precision": 0.5,
+              "recall": 1.0,
+              "topic": "Ekspozycja, IS–AHR i bariera"
+            }
+          ],
+          "threshold": 0.5
+        },
+        "clinical_validation": false,
+        "coverage": 0.8571428571428571,
+        "independent_expert_validation": false,
+        "kind": "deployed_top3_with_coverage_and_abstention",
+        "total_works": 14
+      },
+      "seed": 20261129,
+      "status": "experimental_topic_router_requires_manual_review",
+      "test_size": 14,
+      "train_size": 54,
+      "trained_parameter_count": 25990,
+      "val_size": 14
+    },
+    "status": "experimental_topic_router",
+    "version": "m20261129T184212276133Z"
+  },
+  "model_retraining_required": false,
+  "network_training_this_tick": false,
+  "new_biological_experiments": 0,
+  "new_medical_simulations": 0,
+  "no_automatic_promotion": true,
+  "queue": [],
+  "removed_files": [],
+  "run_id": "20261129T203150292879Z",
+  "schema_version": 1,
+  "updated_at_utc": "2026-11-29T20:31:50.293010+00:00"
+}
