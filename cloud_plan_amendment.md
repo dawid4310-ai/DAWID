@@ -1,0 +1,3 @@
+# Publiczny wariant klienta metadanych — uzupełnienie przed pierwszym żądaniem
+
+Publikujemy własny mały adapter NCBI, bez kopiowania kodu pluginu, którego dostępny katalog nie zawiera licencji redystrybucji. Lokalne kontrole historycznego helpera pozostają zapisane. Nowy adapter dopuszcza wyłącznie bibliograficzne ESearch/ESummary bazy PubMed z max30 identyfikatorami; nie ma efetch, artykułów, sekretów i innych baz. Zachowuje kontrakt summary i oznacza źródła supports_claim=false. Harmonogram monitor.py, seed, bramki i wagi pozostają niezmienione. Wszystkie dzisiejsze testy klienta używają jawnych atrap HTTP, bez nowego żądania PubMed.

@@ -1,0 +1,61 @@
+name: EVAR public metadata review queue
+
+"on":
+  schedule:
+    - cron: '17 * * * *'
+  workflow_dispatch:
+    inputs:
+      no_network:
+        description: 'Tylko lokalny odczyt modelu; bez zapytania monitora'
+        type: boolean
+        required: false
+        default: false
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/evar-metadata.yml'
+      - 'actions/**'
+      - 'virtual_lab/**'
+      - 'cloud/pubmed_metadata.py'
+      - 'deployment_seed/**'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: evar-public-metadata-main
+  cancel-in-progress: false
+
+jobs:
+  metadata:
+    if: github.repository == 'dawid4310-ai/DAWID' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      PYTHONDONTWRITEBYTECODE: '1'
+      PYTHONUNBUFFERED: '1'
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      EVAR_NO_NETWORK: ${{ inputs.no_network == true && '1' || '0' }}
+    steps:
+      - name: Read main source
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7; verified by coordinator
+        with:
+          ref: main
+          fetch-depth: 0
+          persist-credentials: true
+      - name: Python 3.14
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7; verified by coordinator
+        with:
+          python-version: '3.14'
+      - name: Restore only latest public state and verify source commit
+        id: prepare
+        run: python actions/state_git.py prepare --repo . --context "$RUNNER_TEMP/evar-state-context.json"
+      - name: Install pinned inference dependencies without cache
+        run: python -m pip install --no-cache-dir numpy==2.4.4 requests==2.34.2
+      - name: One bounded cycle; preserve state on an ordinary failure
+        id: cycle
+        run: python actions/run_cycle.py --repo . --data-dir "$RUNNER_TEMP/evar-data" --context "$RUNNER_TEMP/evar-state-context.json" --summary "$GITHUB_STEP_SUMMARY"
+      - name: Commit only public state, including reserved failed attempts
+        if: always() && steps.prepare.outcome == 'success'
+        run: python actions/state_git.py persist --repo . --context "$RUNNER_TEMP/evar-state-context.json"

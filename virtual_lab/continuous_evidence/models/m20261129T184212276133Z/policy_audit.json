@@ -1,0 +1,106 @@
+{
+  "kind": "deployed_top3_with_coverage_and_abstention",
+  "coverage": 0.8571428571428571,
+  "accepted_works": 12,
+  "total_works": 14,
+  "all_works_metrics": {
+    "macro_f1": 0.49007936507936506,
+    "micro_f1": 0.6923076923076923,
+    "threshold": 0.5,
+    "per_topic": [
+      {
+        "topic": "Uszczelnienie i kontakt",
+        "precision": 1.0,
+        "recall": 0.5,
+        "f1": 0.6666666666666666,
+        "positive_test_works": 2
+      },
+      {
+        "topic": "Pokrycie i konstrukcja",
+        "precision": 0.75,
+        "recall": 1.0,
+        "f1": 0.8571428571428571,
+        "positive_test_works": 3
+      },
+      {
+        "topic": "Przepływ, ciśnienie i pomiar",
+        "precision": 1.0,
+        "recall": 0.6,
+        "f1": 0.75,
+        "positive_test_works": 5
+      },
+      {
+        "topic": "Hemostaza i skrzeplina",
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "positive_test_works": 1
+      },
+      {
+        "topic": "Przebudowa ściany",
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "positive_test_works": 1
+      },
+      {
+        "topic": "Ekspozycja, IS–AHR i bariera",
+        "precision": 0.5,
+        "recall": 1.0,
+        "f1": 0.6666666666666666,
+        "positive_test_works": 2
+      }
+    ]
+  },
+  "accepted_works_metrics": {
+    "macro_f1": 0.5317460317460317,
+    "micro_f1": 0.75,
+    "threshold": 0.5,
+    "per_topic": [
+      {
+        "topic": "Uszczelnienie i kontakt",
+        "precision": 1.0,
+        "recall": 0.5,
+        "f1": 0.6666666666666666,
+        "positive_test_works": 2
+      },
+      {
+        "topic": "Pokrycie i konstrukcja",
+        "precision": 0.75,
+        "recall": 1.0,
+        "f1": 0.8571428571428571,
+        "positive_test_works": 3
+      },
+      {
+        "topic": "Przepływ, ciśnienie i pomiar",
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "positive_test_works": 3
+      },
+      {
+        "topic": "Hemostaza i skrzeplina",
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "positive_test_works": 1
+      },
+      {
+        "topic": "Przebudowa ściany",
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "positive_test_works": 1
+      },
+      {
+        "topic": "Ekspozycja, IS–AHR i bariera",
+        "precision": 0.5,
+        "recall": 1.0,
+        "f1": 0.6666666666666666,
+        "positive_test_works": 2
+      }
+    ]
+  },
+  "clinical_validation": false,
+  "independent_expert_validation": false
+}

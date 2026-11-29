@@ -4,7 +4,7 @@ Pakiet przygotowano dla publicznego repozytorium **`dawid4310-ai/DAWID`**. Ma wy
 
 **[Ostatni zapis: stan, tematy i potrzebne pomiary](.evar-state/STATUS_PL.md)** — plik powstaje po pierwszej poprawnie utrwalonej kontroli, bez GitHub Pages i bez artifacts.
 
-**Ten zapis nie potwierdza jeszcze wdrożenia ani wykonania w GitHub.** Opisane niżej testy przygotowawcze są lokalne. Kod i publiczne metadane zostały zatwierdzone przez właściciela. Publikacja wag sieci czeka na osobną zgodę po odrzuceniu automatycznej kontroli; nie zmieniamy formatu i nie trenujemy jako obejścia. Rzeczywiste wykonanie zostanie potwierdzone oddzielnie.
+**Kod, publiczne metadane i publikacja wag sieci zostały zatwierdzone przez właściciela 29 listopada 2026.** Zapisane niżej kontrole przygotowawcze są lokalne. Rzeczywiste wykonania i ich wynik można sprawdzić w [GitHub Actions](https://github.com/dawid4310-ai/DAWID/actions/workflows/evar-metadata.yml); sam ten plik nie potwierdza aktualnej dostępności.
 
 ## Wyłącznie wariant bezpłatny
 
@@ -63,7 +63,3 @@ python3 -B actions/run_cycle.py --repo . --data-dir /tmp/evar-actions-test-data 
 Polecenie zapisuje techniczny stan kopii w `.evar-state`; nie pobiera PubMed, nie trenuje i nie wysyła commita. Skrypty `state_git.py` służą rzeczywistemu workflow; nie uruchamiaj ich przeciw zdalnemu repozytorium tylko w celu testu lokalnego.
 
 Oficjalne Actions v7 przypięto pełnymi SHA przekazanymi po weryfikacji przez koordynatora. W ramach przygotowania podagent nie sprawdzał ich ponownie w sieci. Pakiet nie deklaruje rzeczywistego wykonania GitHub Actions, dopóki koordynator nie zweryfikuje uruchomienia i zapisanego stanu.
-
-## Stan publikacji tego commita
-
-Repozytorium zawiera kod i publiczne metadane. Wagi modelu oraz aktywny workflow nie są jeszcze opublikowane: czekają na odrębną zgodę właściciela dotyczącą artefaktu wag po odrzuceniu automatycznego przeglądu. Nie wykonujemy ponownego treningu ani innej formy publikacji jako obejścia. Na tym etapie analiza na GitHub nie jest uruchomiona.

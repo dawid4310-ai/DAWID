@@ -1,0 +1,1665 @@
+[
+  {
+    "aliases": [
+      "doi:10.1002/bdd.1834",
+      "pmid:23300093",
+      "title:albumin main plasma binding protein indoxyl sulfate cresyl sulfate"
+    ],
+    "labels": [
+      5
+    ],
+    "provenance": [
+      {
+        "input_kind": "title",
+        "label_origin": "weak_collection_context",
+        "ledger": "literature_v46/exposure_clinical_sources.json",
+        "row": 1
+      }
+    ],
+    "title": "Albumin is the main plasma binding protein for indoxyl sulfate and p-cresyl sulfate",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/23300093/",
+    "work_id": "doi:10.1002/bdd.1834"
+  },
+  {
+    "aliases": [
+      "doi:10.1002/jbm.b.33026",
+      "pmid:24115449",
+      "title:development vitro test method predicting abrasion resistance textile metal components endovascular stent grafts"
+    ],
+    "labels": [
+      1
+    ],
+    "provenance": [
+      {
+        "input_kind": "title",
+        "label_origin": "weak_collection_context",
+        "ledger": "literature_v2/materials_sources.json",
+        "row": 8
+      }
+    ],
+    "title": "The development of an in vitro test method for predicting the abrasion resistance of textile and metal components of endovascular stent grafts",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/24115449/",
+    "work_id": "doi:10.1002/jbm.b.33026"
+  },
+  {
+    "aliases": [
+      "doi:10.1002/jcb.23435",
+      "pmid:22213462",
+      "title:indoxyl sulfate adherens junctions endothelial cells underlying signaling mechanism"
+    ],
+    "labels": [
+      5
+    ],
+    "provenance": [
+      {
+        "input_kind": "restored_bibliographic_title",
+        "label_origin": "weak_collection_context",
+        "ledger": "literature_v49/sources.json",
+        "row": 3
+      }
+    ],
+    "title": "Effects of indoxyl sulfate on adherens junctions of endothelial cells and the underlying signaling mechanism",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/22213462/",
+    "work_id": "doi:10.1002/jcb.23435"
+  },
+  {
+    "aliases": [
+      "doi:10.1007/s10237-021-01537-2",
+      "title:continuum microhaemodynamics modelling inverse rheology"
+    ],
+    "labels": [
+      2
+    ],
+    "provenance": [
+      {
+        "input_kind": "title",
+        "label_origin": "weak_collection_context",
+        "ledger": "literature_v4/blood_models_sources.json",
+        "row": 0
+      }
+    ],
+    "title": "Continuum microhaemodynamics modelling using inverse rheology",
+    "url": "https://link.springer.com/article/10.1007/s10237-021-01537-2",
+    "work_id": "doi:10.1007/s10237-021-01537-2"
+  },
+  {
+    "aliases": [
+      "doi:10.1007/s10237-026-02071-9",
+      "title:bridging scales deformable red blood cells simulation resolved immersed boundary unresolved cfd dem"
+    ],
+    "labels": [
+      2
+    ],
+    "provenance": [
+      {
+        "input_kind": "title",
+        "label_origin": "weak_collection_context",
+        "ledger": "literature_v4/blood_models_sources.json",
+        "row": 5
+      }
+    ],
+    "title": "Bridging the scales for deformable red blood cells simulation: from resolved immersed boundary to unresolved CFD–DEM",
+    "url": "https://link.springer.com/article/10.1007/s10237-026-02071-9",
+    "work_id": "doi:10.1007/s10237-026-02071-9"
+  },
+  {
+    "aliases": [
+      "doi:10.1007/s10439-025-03949-y",
+      "title:mechanical performance thoracic aortic stent grafts vitro silico"
+    ],
+    "labels": [
+      0
+    ],
+    "provenance": [
+      {
+        "input_kind": "title",
+        "label_origin": "weak_collection_context",
+        "ledger": "literature_v6/contact_mechanics_sources.json",
+        "row": 1
+      }
+    ],
+    "title": "Mechanical Performance of Thoracic Aortic Stent-Grafts: An In Vitro and In Silico Study",
+    "url": "https://link.springer.com/article/10.1007/s10439-025-03949-y",
+    "work_id": "doi:10.1007/s10439-025-03949-y"
+  },
+  {
+    "aliases": [
+      "doi:10.1007/s40477-026-01182-4",
+      "pmid:42509453",
+      "title:prospective ceus dus cta comparison"
+    ],
+    "labels": [
+      2
+    ],
+    "provenance": [
+      {
+        "input_kind": "editorial_short_title",
+        "label_origin": "weak_collection_context",
+        "ledger": "literature_v2/clinical_sources.json",
+        "row": 6
+      }
+    ],
+    "title": "Prospective CEUS, DUS and CTA comparison",
+    "url": "https://link.springer.com/article/10.1007/s40477-026-01182-4",
+    "work_id": "doi:10.1007/s40477-026-01182-4"
+  },
+  {
+    "aliases": [
+      "doi:10.1007/s40830-025-00576-3",
+      "title:impact polymer coverings corrosion resistance nitinol"
+    ],
+    "labels": [
+      1
+    ],
+    "provenance": [
+      {
+        "input_kind": "title",
+        "label_origin": "weak_collection_context",
+        "ledger": "literature_v3/manufacturing_sources.json",
+        "row": 8
+      }
+    ],
+    "title": "Impact of Polymer Coverings on the Corrosion Resistance of Nitinol",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12771529/",
+    "work_id": "doi:10.1007/s40830-025-00576-3"
+  },
+  {
+    "aliases": [
+      "doi:10.1016/j.avsg.2017.11.065",
+      "title:how compression inside delivery system can degrade cover aortic endografts"
+    ],
+    "labels": [
+      1
+    ],
+    "provenance": [
+      {
+        "input_kind": "title",
+        "label_origin": "weak_collection_context",
+        "ledger": "literature_v2/materials_sources.json",
+        "row": 9
+      }
+    ],
+    "title": "How Compression Inside a Delivery System can Degrade the Cover of Aortic Endografts",
+    "url": "https://www.sciencedirect.com/science/article/abs/pii/S0890509618301675",
+    "work_id": "doi:10.1016/j.avsg.2017.11.065"
+  },
+  {
+    "aliases": [
+      "doi:10.1016/j.avsg.2022.06.014",
+      "pmid:35817381",
+      "title:dynamic versus triphasic cta dsa comparison"
+    ],
+    "labels": [
+      2
+    ],
+    "provenance": [
+      {
+        "input_kind": "editorial_short_title",
+        "label_origin": "weak_collection_context",
+        "ledger": "literature_v2/clinical_sources.json",
+        "row": 3
+      }
+    ],
+    "title": "Dynamic versus triphasic CTA using DSA comparison",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35817381/",
+    "work_id": "doi:10.1016/j.avsg.2022.06.014"
+  },
+  {
+    "aliases": [
+      "doi:10.1016/j.compbiomed.2024.108745",
+      "title:computational artery curvature endograft oversize influence seal zone behavior endovascular aortic repair"
+    ],
+    "labels": [
+      0
+    ],
+    "provenance": [
+      {
+        "input_kind": "title",
+        "label_origin": "weak_collection_context",
+        "ledger": "literature_v7/sources.json",
+        "row": 2
+      },
+      {
+        "input_kind": "title",
+        "label_origin": "weak_collection_context",
+        "ledger": "literature_v6/contact_mechanics_sources.json",
+        "row": 0
+      }
+    ],
+    "title": "A computational study of artery curvature and endograft oversize influence on seal zone behavior in endovascular aortic repair",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11317088/",
+    "work_id": "doi:10.1016/j.compbiomed.2024.108745"
+  },
+  {
+    "aliases": [
+      "doi:10.1016/j.dib.2025.112367",
+      "pmid:41503619",
+      "title:vitro blood flow dataset circular microchannels high speed videomicroscopy micro piv cell free layer measurements"
+    ],
+    "labels": [
+      2
+    ],
+    "provenance": [
+      {
+        "input_kind": "title",
+        "label_origin": "weak_collection_context",
+        "ledger": "literature_v4/optical_sources.json",
+        "row": 1
+      }
+    ],
+    "title": "In vitro blood flow dataset in circular microchannels: High-speed videomicroscopy, micro-piv, and cell-free layer measurements",
+    "url": "https://doi.org/10.1016/j.dib.2025.112367",
+    "work_id": "doi:10.1016/j.dib.2025.112367"
+  },
+  {
+    "aliases": [
+      "doi:10.1016/j.ejvsvf.2021.07.002",
+      "title:degradation phenomena homemade explanted aortic textile endografts"
+    ],
+    "labels": [
+      1
+    ],
+    "provenance": [
+      {
+        "input_kind": "title",
+        "label_origin": "weak_collection_context",
+        "ledger": "literature_v2/materials_sources.json",
+        "row": 7
+      }
+    ],
+    "title": "Degradation Phenomena on 'Homemade' Explanted Aortic Textile Endografts",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8463824/",
+    "work_id": "doi:10.1016/j.ejvsvf.2021.07.002"
+  },
+  {
+    "aliases": [
+      "doi:10.1016/j.eml.2014.10.001",
+      "title:elastic leak seal"
+    ],
+    "labels": [
+      0
+    ],
+    "provenance": [
+      {
+        "input_kind": "title",
+        "label_origin": "weak_collection_context",
+        "ledger": "literature_v7/sources.json",
+        "row": 3
+      }
+    ],
+    "title": "Elastic leak of a seal",
+    "url": "https://suo.seas.harvard.edu/sites/g/files/omnuum4271/files/suo/files/335.pdf",
+    "work_id": "doi:10.1016/j.eml.2014.10.001"
+  },
+  {
+    "aliases": [
+      "doi:10.1016/j.jbiomech.2010.09.004",
+      "pmid:20887991",
+      "title:fluid particle diffusion through high hematocrit blood flow within capillary tube"
+    ],
+    "labels": [
+      2
+    ],
+    "provenance": [
+      {
+        "input_kind": "title",
+        "label_origin": "weak_collection_context",
+        "ledger": "literature_v5/transport_sources.json",
+        "row": 1
+      }
+    ],
+    "title": "Fluid particle diffusion through high-hematocrit blood flow within a capillary tube",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/20887991/",
+    "work_id": "doi:10.1016/j.jbiomech.2010.09.004"
+  },
+  {
+    "aliases": [
+      "doi:10.1016/j.jmbbm.2021.104407",
+      "title:thoracic aortic parallel stent graft behaviour when subjected radial loading"
+    ],
+    "labels": [
+      0
+    ],
+    "provenance": [
+      {
+        "input_kind": "title",
+        "label_origin": "weak_collection_context",
+        "ledger": "literature_v6/contact_mechanics_sources.json",
+        "row": 3
+      }
+    ],
+    "title": "Thoracic aortic parallel stent-graft behaviour when subjected to radial loading",
+    "url": "https://www.sciencedirect.com/science/article/pii/S1751616121000965",
+    "work_id": "doi:10.1016/j.jmbbm.2021.104407"
+  },
+  {
+    "aliases": [
+      "doi:10.1016/j.jvs.2007.04.016",
+      "pmid:17664097",
+      "title:spatially nonuniform sac pressure after evar"
+    ],
+    "labels": [
+      2
+    ],
+    "provenance": [
+      {
+        "input_kind": "editorial_short_title",
+        "label_origin": "weak_collection_context",
+        "ledger": "literature_v2/clinical_sources.json",
+        "row": 0
+      }
+    ],
+    "title": "Spatially nonuniform sac pressure after EVAR",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/17664097/",
+    "work_id": "doi:10.1016/j.jvs.2007.04.016"
+  },
+  {
+    "aliases": [
+      "doi:10.1016/j.jvs.2016.08.087",
+      "title:classification gutter type parallel stenting during endovascular aortic aneurysm repair"
+    ],
+    "labels": [
+      0
+    ],
+    "provenance": [
+      {
+        "input_kind": "title",
+        "label_origin": "weak_collection_context",
+        "ledger": "literature_v6/contact_mechanics_sources.json",
+        "row": 4
+      }
+    ],
+    "title": "Classification of gutter type in parallel stenting during endovascular aortic aneurysm repair",
+    "url": "https://ris.utwente.nl/ws/portalfiles/portal/29506113/classification.pdf",
+    "work_id": "doi:10.1016/j.jvs.2016.08.087"
+  },
+  {
+    "aliases": [
+      "doi:10.1016/j.jvs.2018.04.054",
+      "pmid:30686338",
+      "title:occult delayed iii leaks after type ii treatment"
+    ],
+    "labels": [
+      2
+    ],
+    "provenance": [
+      {
+        "input_kind": "editorial_short_title",
+        "label_origin": "weak_collection_context",
+        "ledger": "literature_v2/clinical_sources.json",
+        "row": 1
+      }
+    ],
+    "title": "Occult or delayed I/III leaks after type-II treatment",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30686338/",
+    "work_id": "doi:10.1016/j.jvs.2018.04.054"
+  },
+  {
+    "aliases": [
+      "doi:10.1016/j.jvs.2019.07.101",
+      "title:dynamic seal aortic neck endograft interface studied novel method cohesive zone modeling"
+    ],
+    "labels": [
+      0
+    ],
+    "provenance": [
+      {
+        "input_kind": "title",
+        "label_origin": "weak_collection_context",
+        "ledger": "literature_v7/sources.json",
+        "row": 0
+      }
+    ],
+    "title": "Dynamic seal at the aortic neck-endograft interface studied using a novel method of cohesive zone modeling",
+    "url": "https://www.sciencedirect.com/science/article/pii/S0741521419323171",
+    "work_id": "doi:10.1016/j.jvs.2019.07.101"
+  },
+  {
+    "aliases": [
+      "doi:10.1016/j.jvs.2022.01.144",
+      "pmid:35227797",
+      "title:long term aspirin plus anticoagulation after evar"
+    ],
+    "labels": [
+      2
+    ],
+    "provenance": [
+      {
+        "input_kind": "editorial_short_title",
+        "label_origin": "weak_collection_context",
+        "ledger": "literature_v2/clinical_sources.json",
+        "row": 8
+      }
+    ],
+    "title": "Long-term aspirin plus anticoagulation after EVAR",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35227797/",
+    "work_id": "doi:10.1016/j.jvs.2022.01.144"
+  },
+  {
+    "aliases": [
+      "doi:10.1016/j.jvscit.2023.101195",
+      "title:vitro evaluation optimal degree oversizing thoracic endografts prosthetic landing areas pilot"
+    ],
+    "labels": [
+      0
+    ],
+    "provenance": [
+      {
+        "input_kind": "title",
+        "label_origin": "weak_collection_context",
+        "ledger": "literature_v6/contact_mechanics_sources.json",
+        "row": 2
+      }
+    ],
+    "title": "In vitro evaluation of the optimal degree of oversizing of thoracic endografts in prosthetic landing areas: a pilot study",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10366543/",
+    "work_id": "doi:10.1016/j.jvscit.2023.101195"
+  },
+  {
+    "aliases": [
+      "doi:10.1016/j.jvssci.2021.06.001",
+      "title:computational analysis endovascular aortic repair proximal seal zone preservation endoanchors case cylindrical neck anatomy"
+    ],
+    "labels": [
+      0
+    ],
+    "provenance": [
+      {
+        "input_kind": "title",
+        "label_origin": "weak_collection_context",
+        "ledger": "literature_v7/sources.json",
+        "row": 1
+      }
+    ],
+    "title": "Computational analysis of endovascular aortic repair proximal seal zone preservation with endoanchors: A case study in cylindrical neck anatomy",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8489211/",
+    "work_id": "doi:10.1016/j.jvssci.2021.06.001"
+  },
+  {
+    "aliases": [
+      "doi:10.1016/j.jvsvi.2026.100421",
+      "title:noac exposure early postoperative endoleak"
+    ],
+    "labels": [
+      2
+    ],
+    "provenance": [
+      {
+        "input_kind": "editorial_short_title",
+        "label_origin": "weak_collection_context",
+        "ledger": "literature_v2/clinical_sources.json",
+        "row": 9
+      }
+    ],
+    "title": "NOAC exposure and early postoperative endoleak",
+    "url": "https://www.sciencedirect.com/science/article/pii/S2949912726000693",
+    "work_id": "doi:10.1016/j.jvsvi.2026.100421"
+  },
+  {
+    "aliases": [
+      "doi:10.1016/j.mvr.2025.104859",
+      "pmid:40846133",
+      "title:key contributors cell free layer formation experimental investigation hematocrit shear rate gradient"
+    ],
+    "labels": [
+      2
+    ],
+    "provenance": [
+      {
+        "input_kind": "title",
+        "label_origin": "weak_collection_context",
+        "ledger": "literature_v4/optical_sources.json",
+        "row": 0
+      }
+    ],
+    "title": "Key contributors to cell-free layer formation: An experimental investigation of hematocrit and shear rate gradient",
+    "url": "https://doi.org/10.1016/j.mvr.2025.104859",
+    "work_id": "doi:10.1016/j.mvr.2025.104859"
+  },
+  {
+    "aliases": [
+      "doi:10.1016/j.procir.2024.08.045",
+      "title:process chain manufacturing nitinol stents"
+    ],
+    "labels": [
+      1
+    ],
+    "provenance": [
+      {
+        "input_kind": "title",
+        "label_origin": "weak_collection_context",
+        "ledger": "literature_v3/manufacturing_sources.json",
+        "row": 5
+      }
+    ],
+    "title": "A process chain study for manufacturing nitinol stents",
+    "url": "https://www.sciencedirect.com/science/article/pii/S2212827124003998",
+    "work_id": "doi:10.1016/j.procir.2024.08.045"
+  },
+  {
+    "aliases": [
+      "doi:10.1016/j.redox.2026.104256",
+      "pmid:42289169",
+      "title:vsmc derived 3haa activates ahr drive abdominal aortic aneurysm formation via p62 nrf2 axis"
+    ],
+    "labels": [
+      4
+    ],
+    "provenance": [
+      {
+        "input_kind": "title",
+        "label_origin": "weak_collection_context",
+        "ledger": "literature_v46/wall_sources.json",
+        "row": 0
+      }
+    ],
+    "title": "VSMC-derived 3HAA activates AhR to drive abdominal aortic aneurysm formation via the p62–Nrf2 axis",
+    "url": "https://www.sciencedirect.com/science/article/pii/S2213231726002557",
+    "work_id": "doi:10.1016/j.redox.2026.104256"
+  },
+  {
+    "aliases": [
+      "doi:10.1016/s0014-2999(03)01530-9",
+      "title:interactions human organic anion well cation transporters indoxyl sulfate"
+    ],
+    "labels": [
+      5
+    ],
+    "provenance": [
+      {
+        "input_kind": "title",
+        "label_origin": "weak_collection_context",
+        "ledger": "literature_v48/sources.json",
+        "row": 4
+      }
+    ],
+    "title": "Interactions of human organic anion as well as cation transporters with indoxyl sulfate",
+    "url": "https://www.sciencedirect.com/science/article/abs/pii/S0014299903015309",
+    "work_id": "doi:10.1016/s0014-2999(03)01530-9"
+  },
+  {
+    "aliases": [
+      "doi:10.1016/s0378-5173(98)00128-8",
+      "title:evidence against molecular aggregates concentrated solutions ray contrast media"
+    ],
+    "labels": [
+      2
+    ],
+    "provenance": [
+      {
+        "input_kind": "title",
+        "label_origin": "weak_collection_context",
+        "ledger": "literature_v5/transport_sources.json",
+        "row": 2
+      }
+    ],
+    "title": "Evidence against molecular aggregates in concentrated solutions of X-ray contrast media",
+    "url": "https://www.sciencedirect.com/science/article/abs/pii/S0378517398001288",
+    "work_id": "doi:10.1016/s0378-5173(98)00128-8"
+  },
+  {
+    "aliases": [
+      "doi:10.1016/s1078-5884(03)00341-1",
+      "pmid:14652834",
+      "title:influence textile structure degradation explanted aortic endoprostheses"
+    ],
+    "labels": [
+      1
+    ],
+    "provenance": [
+      {
+        "input_kind": "title",
+        "label_origin": "weak_collection_context",
+        "ledger": "literature_v2/materials_sources.json",
+        "row": 5
+      }
+    ],
+    "title": "Influence of the textile structure on the degradation of explanted aortic endoprostheses",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/14652834/",
+    "work_id": "doi:10.1016/s1078-5884(03)00341-1"
+  },
+  {
+    "aliases": [
+      "doi:10.1017/jfm.2026.11682",
+      "title:taylor aris dispersion shear rate dependent fluid flows"
+    ],
+    "labels": [
+      2
+    ],
+    "provenance": [
+      {
+        "input_kind": "title",
+        "label_origin": "weak_collection_context",
+        "ledger": "literature_v5/transport_sources.json",
+        "row": 0
+      }
+    ],
+    "title": "Taylor–Aris dispersion in shear-rate-dependent fluid flows",
+    "url": "https://www.cambridge.org/core/journals/journal-of-fluid-mechanics/article/tayloraris-dispersion-in-shearratedependent-fluid-flows/5FC24669436484B73801C9A4AB86DD04",
+    "work_id": "doi:10.1017/jfm.2026.11682"
+  },
+  {
+    "aliases": [
+      "doi:10.1021/acs.molpharmaceut.9b00681",
+      "title:quantitative translation microfluidic transporter vitro data vivo reveals impaired albumin facilitated indoxyl sulfate secretion chronic kidney disease"
+    ],
+    "labels": [
+      5
+    ],
+    "provenance": [
+      {
+        "input_kind": "title",
+        "label_origin": "weak_collection_context",
+        "ledger": "literature_v46/exposure_clinical_sources.json",
+        "row": 4
+      }
+    ],
+    "title": "Quantitative translation of microfluidic transporter in vitro data to in vivo reveals impaired albumin-facilitated indoxyl sulfate secretion in chronic kidney disease",
+    "url": "https://research.manchester.ac.uk/files/135398700/vdMade_etal_2019_MolPharm.pdf",
+    "work_id": "doi:10.1021/acs.molpharmaceut.9b00681"
+  },
+  {
+    "aliases": [
+      "doi:10.1021/bi901786x",
+      "pmid:20000589",
+      "title:uremic toxin indoxyl sulfate potent endogenous agonist human aryl hydrocarbon receptor"
+    ],
+    "labels": [
+      5
+    ],
+    "provenance": [
+      {
+        "input_kind": "title",
+        "label_origin": "weak_collection_context",
+        "ledger": "literature_v46/exposure_clinical_sources.json",
+        "row": 3
+      }
+    ],
+    "title": "The uremic toxin 3-indoxyl sulfate is a potent endogenous agonist for the human aryl hydrocarbon receptor",
+    "url": "https://www.researchgate.net/publication/40678579_The_Uremic_Toxin_3-Indoxyl_Sulfate_Is_a_Potent_Endogenous_Agonist_for_the_Human_Aryl_Hydrocarbon_Receptor",
+    "work_id": "doi:10.1021/bi901786x"
+  },
+  {
+    "aliases": [
+      "doi:10.1038/ki.2013.133",
+      "pmid:23636172",
+      "title:indolic uremic solutes increase tissue factor production endothelial cells aryl hydrocarbon receptor pathway"
+    ],
+    "labels": [
+      3
+    ],
+    "provenance": [
+      {
+        "input_kind": "title",
+        "label_origin": "weak_collection_context",
+        "ledger": "literature_v46/hemostasis_sources.json",
+        "row": 0
+      }
+    ],
+    "title": "Indolic uremic solutes increase tissue factor production in endothelial cells by the aryl hydrocarbon receptor pathway",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/23636172/",
+    "work_id": "doi:10.1038/ki.2013.133"
+  },
+  {
+    "aliases": [
+      "doi:10.1038/s41598-023-49849-w",
+      "title:partitioning dense rbc suspensions single microfluidic bifurcations role cell deformability bifurcation angle"
+    ],
+    "labels": [
+      2
+    ],
+    "provenance": [
+      {
+        "input_kind": "title",
+        "label_origin": "weak_collection_context",
+        "ledger": "literature_v4/optical_sources.json",
+        "row": 2
+      }
+    ],
+    "title": "Partitioning of dense RBC suspensions in single microfluidic bifurcations: role of cell deformability and bifurcation angle",
+    "url": "https://doi.org/10.1038/s41598-023-49849-w",
+    "work_id": "doi:10.1038/s41598-023-49849-w"
+  },
+  {
+    "aliases": [
+      "doi:10.1038/s41598-024-69124-w",
+      "title:microbial metabolite cresol compromises vascular barrier induces endothelial cytotoxicity inflammation 3d human vessel chip"
+    ],
+    "labels": [
+      5
+    ],
+    "provenance": [
+      {
+        "input_kind": "restored_bibliographic_title",
+        "label_origin": "weak_collection_context",
+        "ledger": "literature_v49/sources.json",
+        "row": 1
+      }
+    ],
+    "title": "The microbial metabolite p-cresol compromises the vascular barrier and induces endothelial cytotoxicity and inflammation in a 3D human vessel-on-a-chip",
+    "url": "https://www.nature.com/articles/s41598-024-69124-w",
+    "work_id": "doi:10.1038/s41598-024-69124-w"
+  },
+  {
+    "aliases": [
+      "doi:10.1038/s41598-025-00152-w",
+      "title:novel red blood cell deformability biomarker associated hemolysis vaso occlusive crises sickle cell disease"
+    ],
+    "labels": [
+      2
+    ],
+    "provenance": [
+      {
+        "input_kind": "title",
+        "label_origin": "weak_collection_context",
+        "ledger": "literature_v4/optical_sources.json",
+        "row": 3
+      }
+    ],
+    "title": "A novel red blood cell deformability biomarker is associated with hemolysis and vaso-occlusive crises in sickle cell disease",
+    "url": "https://doi.org/10.1038/s41598-025-00152-w",
+    "work_id": "doi:10.1038/s41598-025-00152-w"
+  },
+  {
+    "aliases": [
+      "doi:10.1093/ndt/gfy111",
+      "title:stabilization cell cell junctions active vitamin ameliorates uraemia induced loss human endothelial barrier function"
+    ],
+    "labels": [
+      5
+    ],
+    "provenance": [
+      {
+        "input_kind": "restored_bibliographic_title",
+        "label_origin": "weak_collection_context",
+        "ledger": "literature_v49/sources.json",
+        "row": 2
+      }
+    ],
+    "title": "Stabilization of cell-cell junctions by active vitamin D ameliorates uraemia-induced loss of human endothelial barrier function",
+    "url": "https://academic.oup.com/ndt/article/34/2/252/4990530",
+    "work_id": "doi:10.1093/ndt/gfy111"
+  },
+  {
+    "aliases": [
+      "doi:10.1103/nwsz-5d6f",
+      "title:modified suspension balance model deformable particle suspensions application blood flows cell free layer"
+    ],
+    "labels": [
+      2
+    ],
+    "provenance": [
+      {
+        "input_kind": "title",
+        "label_origin": "weak_collection_context",
+        "ledger": "literature_v4/blood_models_sources.json",
+        "row": 2
+      }
+    ],
+    "title": "Modified suspension-balance model for deformable particle suspensions: Application to blood flows with cell-free layer",
+    "url": "https://journals.aps.org/prfluids/abstract/10.1103/nwsz-5d6f",
+    "work_id": "doi:10.1103/nwsz-5d6f"
+  },
+  {
+    "aliases": [
+      "doi:10.1111/jth.12490",
+      "pmid:24410994",
+      "title:platelets mice lacking aryl hydrocarbon receptor exhibit defective collagen dependent signaling"
+    ],
+    "labels": [
+      3
+    ],
+    "provenance": [
+      {
+        "input_kind": "title",
+        "label_origin": "weak_collection_context",
+        "ledger": "literature_v46/hemostasis_sources.json",
+        "row": 4
+      }
+    ],
+    "title": "Platelets from mice lacking the aryl hydrocarbon receptor exhibit defective collagen-dependent signaling",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/24410994/",
+    "work_id": "doi:10.1111/jth.12490"
+  },
+  {
+    "aliases": [
+      "doi:10.1126/scitranslmed.aam8475",
+      "pmid:29167396",
+      "title:targeting stub1 tissue factor axis normalizes hyperthrombotic uremic phenotype without increasing bleeding risk"
+    ],
+    "labels": [
+      3
+    ],
+    "provenance": [
+      {
+        "input_kind": "title",
+        "label_origin": "weak_collection_context",
+        "ledger": "literature_v46/hemostasis_sources.json",
+        "row": 1
+      }
+    ],
+    "title": "Targeting STUB1–tissue factor axis normalizes hyperthrombotic uremic phenotype without increasing bleeding risk",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29167396/",
+    "work_id": "doi:10.1126/scitranslmed.aam8475"
+  },
+  {
+    "aliases": [
+      "doi:10.1152/ajpcell.00262.2020",
+      "pmid:33406025",
+      "title:indoxyl sulfate impairs angiogenesis via chronic aryl hydrocarbon receptor activation"
+    ],
+    "labels": [
+      4
+    ],
+    "provenance": [
+      {
+        "input_kind": "title",
+        "label_origin": "weak_collection_context",
+        "ledger": "literature_v46/wall_sources.json",
+        "row": 1
+      }
+    ],
+    "title": "Indoxyl sulfate impairs angiogenesis via chronic aryl hydrocarbon receptor activation",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7948007/",
+    "work_id": "doi:10.1152/ajpcell.00262.2020"
+  },
+  {
+    "aliases": [
+      "doi:10.1155/2019/5847040",
+      "title:role resveratrol indoxyl sulfate induced endothelial hyperpermeability via aryl hydrocarbon receptor ahr src dependent pathway"
+    ],
+    "labels": [
+      5
+    ],
+    "provenance": [
+      {
+        "input_kind": "restored_bibliographic_title",
+        "label_origin": "weak_collection_context",
+        "ledger": "literature_v49/sources.json",
+        "row": 0
+      }
+    ],
+    "title": "Role of Resveratrol on Indoxyl Sulfate-Induced Endothelial Hyperpermeability via Aryl Hydrocarbon Receptor (AHR)/Src-Dependent Pathway",
+    "url": "https://onlinelibrary.wiley.com/doi/10.1155/2019/5847040",
+    "work_id": "doi:10.1155/2019/5847040"
+  },
+  {
+    "aliases": [
+      "doi:10.1161/01.res.65.2.458",
+      "pmid:2752551",
+      "title:behavior sonicated albumin microbubbles within microcirculation basis their use during myocardial contrast echocardiography"
+    ],
+    "labels": [
+      2
+    ],
+    "provenance": [
+      {
+        "input_kind": "title",
+        "label_origin": "weak_collection_context",
+        "ledger": "literature_v5/transport_sources.json",
+        "row": 4
+      }
+    ],
+    "title": "The behavior of sonicated albumin microbubbles within the microcirculation: a basis for their use during myocardial contrast echocardiography",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/2752551/",
+    "work_id": "doi:10.1161/01.res.65.2.458"
+  },
+  {
+    "aliases": [
+      "doi:10.1161/circulationaha.118.034588",
+      "pmid:30586693",
+      "title:uremic toxin indoxyl sulfate promotes proinflammatory macrophage activation via interplay oatp2b1 dll4 notch signaling"
+    ],
+    "labels": [
+      5
+    ],
+    "provenance": [
+      {
+        "input_kind": "title",
+        "label_origin": "weak_collection_context",
+        "ledger": "literature_v48/sources.json",
+        "row": 3
+      }
+    ],
+    "title": "Uremic Toxin Indoxyl Sulfate Promotes Proinflammatory Macrophage Activation Via the Interplay of OATP2B1 and Dll4-Notch Signaling",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30586693/",
+    "work_id": "doi:10.1161/circulationaha.118.034588"
+  },
+  {
+    "aliases": [
+      "doi:10.1177/1526602818762399",
+      "pmid:29544371",
+      "title:vitro quantification gutter formation chimney graft compression chimney evar stent graft configurations electrocardiography gated computed tomography"
+    ],
+    "labels": [
+      0
+    ],
+    "provenance": [
+      {
+        "input_kind": "title",
+        "label_origin": "weak_collection_context",
+        "ledger": "literature_v8/sources.json",
+        "row": 0
+      }
+    ],
+    "title": "In Vitro Quantification of Gutter Formation and Chimney Graft Compression in Chimney EVAR Stent-Graft Configurations Using Electrocardiography-Gated Computed Tomography",
+    "url": "https://doi.org/10.1177/1526602818762399",
+    "work_id": "doi:10.1177/1526602818762399"
+  },
+  {
+    "aliases": [
+      "doi:10.1177/15266028231169178",
+      "title:abdominal aortic endograft implantation immediately induces vascular stiffness gradients that may promote adverse aortic neck dilatation results porcine ex vivo"
+    ],
+    "labels": [
+      0
+    ],
+    "provenance": [
+      {
+        "input_kind": "title",
+        "label_origin": "weak_collection_context",
+        "ledger": "literature_v8/sources.json",
+        "row": 2
+      }
+    ],
+    "title": "Abdominal Aortic Endograft Implantation Immediately Induces Vascular Stiffness Gradients That May Promote Adverse Aortic Neck Dilatation: Results of A Porcine Ex Vivo Study",
+    "url": "https://doi.org/10.1177/15266028231169178",
+    "work_id": "doi:10.1177/15266028231169178"
+  },
+  {
+    "aliases": [
+      "doi:10.1177/17085381241260910",
+      "title:vitro quantification stent graft behaviour during chimney thoracic endovascular aortic repair"
+    ],
+    "labels": [
+      0
+    ],
+    "provenance": [
+      {
+        "input_kind": "title",
+        "label_origin": "weak_collection_context",
+        "ledger": "literature_v8/sources.json",
+        "row": 1
+      }
+    ],
+    "title": "In vitro quantification of stent-graft behaviour during chimney thoracic endovascular aortic repair",
+    "url": "https://doi.org/10.1177/17085381241260910",
+    "work_id": "doi:10.1177/17085381241260910"
+  },
+  {
+    "aliases": [
+      "doi:10.1182/blood-2016-10-744060",
+      "pmid:28264799",
+      "title:indoxyl sulfate induces platelet hyperactivity contributes chronic kidney disease associated thrombosis mice"
+    ],
+    "labels": [
+      3
+    ],
+    "provenance": [
+      {
+        "input_kind": "title",
+        "label_origin": "weak_collection_context",
+        "ledger": "literature_v46/hemostasis_sources.json",
+        "row": 3
+      }
+    ],
+    "title": "Indoxyl sulfate induces platelet hyperactivity and contributes to chronic kidney disease-associated thrombosis in mice",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28264799/",
+    "work_id": "doi:10.1182/blood-2016-10-744060"
+  },
+  {
+    "aliases": [
+      "doi:10.1186/s12882-017-0457-1",
+      "title:indoxyl sulfate uremic toxin linking hemostatic system disturbances prevalence cardiovascular disease patients chronic kidney disease"
+    ],
+    "labels": [
+      3
+    ],
+    "provenance": [
+      {
+        "input_kind": "title",
+        "label_origin": "weak_collection_context",
+        "ledger": "literature_v46/hemostasis_sources.json",
+        "row": 6
+      }
+    ],
+    "title": "Indoxyl sulfate – the uremic toxin linking hemostatic system disturbances with the prevalence of cardiovascular disease in patients with chronic kidney disease",
+    "url": "https://link.springer.com/article/10.1186/s12882-017-0457-1",
+    "work_id": "doi:10.1186/s12882-017-0457-1"
+  },
+  {
+    "aliases": [
+      "doi:10.1186/s12967-024-05654-1",
+      "title:indoxyl sulfate induces retinal microvascular injury via cox pge2 activation diabetic retinopathy"
+    ],
+    "labels": [
+      5
+    ],
+    "provenance": [
+      {
+        "input_kind": "restored_bibliographic_title",
+        "label_origin": "weak_collection_context",
+        "ledger": "literature_v49/sources.json",
+        "row": 4
+      }
+    ],
+    "title": "Indoxyl sulfate induces retinal microvascular injury via COX-2/PGE2 activation in diabetic retinopathy",
+    "url": "https://link.springer.com/article/10.1186/s12967-024-05654-1",
+    "work_id": "doi:10.1186/s12967-024-05654-1"
+  },
+  {
+    "aliases": [
+      "doi:10.1371/journal.pcbi.1012705",
+      "title:silico biophysics rheology blood red blood cells gaucher disease"
+    ],
+    "labels": [
+      2
+    ],
+    "provenance": [
+      {
+        "input_kind": "title",
+        "label_origin": "weak_collection_context",
+        "ledger": "literature_v4/blood_models_sources.json",
+        "row": 4
+      }
+    ],
+    "title": "In silico biophysics and rheology of blood and red blood cells in Gaucher Disease",
+    "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371%2Fjournal.pcbi.1012705",
+    "work_id": "doi:10.1371/journal.pcbi.1012705"
+  },
+  {
+    "aliases": [
+      "doi:10.1371/journal.pone.0149276",
+      "title:moderate increase indoxyl sulfate promotes monocyte transition into profibrotic macrophages"
+    ],
+    "labels": [
+      4
+    ],
+    "provenance": [
+      {
+        "input_kind": "title",
+        "label_origin": "weak_collection_context",
+        "ledger": "literature_v46/wall_sources.json",
+        "row": 3
+      }
+    ],
+    "title": "Moderate Increase of Indoxyl Sulfate Promotes Monocyte Transition into Profibrotic Macrophages",
+    "url": "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0149276",
+    "work_id": "doi:10.1371/journal.pone.0149276"
+  },
+  {
+    "aliases": [
+      "doi:10.1615/jlongtermeffmedimplants.2013007769",
+      "pmid:24266446",
+      "title:fatigue failure phenomena observed fabric stent grafts explanted after adverse events"
+    ],
+    "labels": [
+      1
+    ],
+    "provenance": [
+      {
+        "input_kind": "title",
+        "label_origin": "weak_collection_context",
+        "ledger": "literature_v2/materials_sources.json",
+        "row": 6
+      }
+    ],
+    "title": "Fatigue and/or failure phenomena observed in the fabric of stent-grafts explanted after adverse events",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/24266446/",
+    "work_id": "doi:10.1615/jlongtermeffmedimplants.2013007769"
+  },
+  {
+    "aliases": [
+      "doi:10.23736/s0392-9590.22.04921-5",
+      "pmid:36121171",
+      "title:occult findings during open conversion"
+    ],
+    "labels": [
+      2
+    ],
+    "provenance": [
+      {
+        "input_kind": "editorial_short_title",
+        "label_origin": "weak_collection_context",
+        "ledger": "literature_v2/clinical_sources.json",
+        "row": 2
+      }
+    ],
+    "title": "Occult findings during open conversion",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36121171/",
+    "work_id": "doi:10.23736/s0392-9590.22.04921-5"
+  },
+  {
+    "aliases": [
+      "doi:10.3109/00365519009091579",
+      "pmid:2162080",
+      "title:determination glomerular filtration rate iohexol clearance capillary sampling"
+    ],
+    "labels": [
+      2
+    ],
+    "provenance": [
+      {
+        "input_kind": "title",
+        "label_origin": "weak_collection_context",
+        "ledger": "literature_v5/transport_sources.json",
+        "row": 3
+      }
+    ],
+    "title": "Determination of glomerular filtration rate using iohexol clearance and capillary sampling",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/2162080/",
+    "work_id": "doi:10.3109/00365519009091579"
+  },
+  {
+    "aliases": [
+      "doi:10.3389/fphys.2018.01623",
+      "doi:10.3389/fphys.2018.01623/full",
+      "title:indoxyl sulfate promotes arterial thrombosis rat model via increased levels complex tf vii pai platelet activation well decreased contents sirt1 sirt3"
+    ],
+    "labels": [
+      3
+    ],
+    "provenance": [
+      {
+        "input_kind": "title",
+        "label_origin": "weak_collection_context",
+        "ledger": "literature_v46/hemostasis_sources.json",
+        "row": 5
+      }
+    ],
+    "title": "Indoxyl Sulfate Promotes Arterial Thrombosis in Rat Model via Increased Levels of Complex TF/VII, PAI-1, Platelet Activation as Well as Decreased Contents of SIRT1 and SIRT3",
+    "url": "https://www.frontiersin.org/journals/physiology/articles/10.3389/fphys.2018.01623/full",
+    "work_id": "doi:10.3389/fphys.2018.01623"
+  },
+  {
+    "aliases": [
+      "doi:10.3390/diagnostics13050829",
+      "pmid:36899973",
+      "title:original dynamic cta case series within review"
+    ],
+    "labels": [
+      2
+    ],
+    "provenance": [
+      {
+        "input_kind": "editorial_short_title",
+        "label_origin": "weak_collection_context",
+        "ledger": "literature_v2/clinical_sources.json",
+        "row": 4
+      }
+    ],
+    "title": "Original dynamic-CTA case series within a review",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10001404/",
+    "work_id": "doi:10.3390/diagnostics13050829"
+  },
+  {
+    "aliases": [
+      "doi:10.3390/ijms21072392",
+      "title:aryl hydrocarbon receptor activation tissue factor induction fluid shear stress indoxyl sulfate endothelial cells"
+    ],
+    "labels": [
+      3
+    ],
+    "provenance": [
+      {
+        "input_kind": "title",
+        "label_origin": "weak_collection_context",
+        "ledger": "literature_v46/hemostasis_sources.json",
+        "row": 2
+      }
+    ],
+    "title": "Aryl Hydrocarbon Receptor Activation and Tissue Factor Induction by Fluid Shear Stress and Indoxyl Sulfate in Endothelial Cells",
+    "url": "https://doi.org/10.3390/ijms21072392",
+    "work_id": "doi:10.3390/ijms21072392"
+  },
+  {
+    "aliases": [
+      "doi:10.3390/ijms242015187",
+      "title:slc22a11 inserts uremic toxins indoxyl sulfate cresol sulfate into plasma membrane"
+    ],
+    "labels": [
+      5
+    ],
+    "provenance": [
+      {
+        "input_kind": "title",
+        "label_origin": "weak_collection_context",
+        "ledger": "literature_v48/sources.json",
+        "row": 1
+      }
+    ],
+    "title": "SLC22A11 Inserts the Uremic Toxins Indoxyl Sulfate and P-Cresol Sulfate into the Plasma Membrane",
+    "url": "https://kups.ub.uni-koeln.de/78569/1/ijms-24-15187-v2.pdf",
+    "work_id": "doi:10.3390/ijms242015187"
+  },
+  {
+    "aliases": [
+      "doi:10.3390/ijms27073288",
+      "title:hemostatic biomarkers early type ii endoleak"
+    ],
+    "labels": [
+      2
+    ],
+    "provenance": [
+      {
+        "input_kind": "editorial_short_title",
+        "label_origin": "weak_collection_context",
+        "ledger": "literature_v2/clinical_sources.json",
+        "row": 7
+      }
+    ],
+    "title": "Hemostatic biomarkers and early type-II endoleak",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13073863/",
+    "work_id": "doi:10.3390/ijms27073288"
+  },
+  {
+    "aliases": [
+      "doi:10.3390/life16081382",
+      "title:impact red blood cell deformability local hematocrit microvascular flow resistance insights vitro microfluidic measurements viscosity modeling"
+    ],
+    "labels": [
+      2
+    ],
+    "provenance": [
+      {
+        "input_kind": "title",
+        "label_origin": "weak_collection_context",
+        "ledger": "literature_v4/blood_models_sources.json",
+        "row": 1
+      }
+    ],
+    "title": "Impact of Red Blood Cell Deformability and Local Hematocrit on Microvascular Flow Resistance: Insights from In Vitro Microfluidic Measurements and Viscosity Modeling",
+    "url": "https://www.mdpi.com/2075-1729/16/8/1382",
+    "work_id": "doi:10.3390/life16081382"
+  },
+  {
+    "aliases": [
+      "doi:10.3390/s26092845",
+      "pmid:42122567",
+      "title:microfluidic method simultaneous assessment blood viscosity red blood cell aggregation during continuous syringe delivery"
+    ],
+    "labels": [
+      2
+    ],
+    "provenance": [
+      {
+        "input_kind": "title",
+        "label_origin": "weak_collection_context",
+        "ledger": "literature_v4/optical_sources.json",
+        "row": 4
+      }
+    ],
+    "title": "A Microfluidic Method for Simultaneous Assessment of Blood Viscosity and Red Blood Cell Aggregation During Continuous Syringe Delivery",
+    "url": "https://doi.org/10.3390/s26092845",
+    "work_id": "doi:10.3390/s26092845"
+  },
+  {
+    "aliases": [
+      "doi:10.3390/toxins13100674",
+      "title:influence oat1 density functionality indoxyl sulfate transport human proximal tubule integrated computational vitro"
+    ],
+    "labels": [
+      5
+    ],
+    "provenance": [
+      {
+        "input_kind": "title",
+        "label_origin": "weak_collection_context",
+        "ledger": "literature_v48/sources.json",
+        "row": 2
+      }
+    ],
+    "title": "The Influence of OAT1 Density and Functionality on Indoxyl Sulfate Transport in the Human Proximal Tubule: An Integrated Computational and In Vitro Study",
+    "url": "https://research-portal.uu.nl/ws/files/105567502/toxins_13_00674_v2.pdf",
+    "work_id": "doi:10.3390/toxins13100674"
+  },
+  {
+    "aliases": [
+      "doi:10.3390/toxins18080334",
+      "pmid:42646762",
+      "title:indoxyl sulfate mediated blood brain barrier damage chronic kidney disease"
+    ],
+    "labels": [
+      5
+    ],
+    "provenance": [
+      {
+        "input_kind": "restored_bibliographic_title",
+        "label_origin": "weak_collection_context",
+        "ledger": "literature_v49/sources.json",
+        "row": 5
+      }
+    ],
+    "title": "Indoxyl Sulfate-Mediated Blood-Brain Barrier Damage in Chronic Kidney Disease",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42646762/",
+    "work_id": "doi:10.3390/toxins18080334"
+  },
+  {
+    "aliases": [
+      "doi:10.3390/toxins6020416",
+      "pmid:24469432",
+      "title:binding affinity capacity uremic toxin indoxyl sulfate"
+    ],
+    "labels": [
+      5
+    ],
+    "provenance": [
+      {
+        "input_kind": "title",
+        "label_origin": "weak_collection_context",
+        "ledger": "literature_v46/exposure_clinical_sources.json",
+        "row": 2
+      }
+    ],
+    "title": "Binding Affinity and Capacity for the Uremic Toxin Indoxyl Sulfate",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3942743/",
+    "work_id": "doi:10.3390/toxins6020416"
+  },
+  {
+    "aliases": [
+      "doi:10.48550/arxiv.2604.05573",
+      "title:haematocrit shear rate modulate local cell free layer thickness platelet margination blood flow along sinusoidal wall"
+    ],
+    "labels": [
+      2
+    ],
+    "provenance": [
+      {
+        "input_kind": "title",
+        "label_origin": "weak_collection_context",
+        "ledger": "literature_v4/blood_models_sources.json",
+        "row": 3
+      }
+    ],
+    "title": "Haematocrit and shear rate modulate local cell-free layer thickness and platelet margination in blood flow along a sinusoidal wall",
+    "url": "https://arxiv.org/abs/2604.05573",
+    "work_id": "doi:10.48550/arxiv.2604.05573"
+  },
+  {
+    "aliases": [
+      "doi:10.5758/vsi.230108",
+      "pmid:38527946",
+      "title:endotension treatment outcomes"
+    ],
+    "labels": [
+      2
+    ],
+    "provenance": [
+      {
+        "input_kind": "editorial_short_title",
+        "label_origin": "weak_collection_context",
+        "ledger": "literature_v2/clinical_sources.json",
+        "row": 5
+      }
+    ],
+    "title": "Endotension treatment and outcomes",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10963898/",
+    "work_id": "doi:10.5758/vsi.230108"
+  },
+  {
+    "aliases": [
+      "title:alto abdominal stent graft system instructions use"
+    ],
+    "labels": [
+      1
+    ],
+    "provenance": [
+      {
+        "input_kind": "title",
+        "label_origin": "weak_collection_context",
+        "ledger": "literature_v3/manufacturing_sources.json",
+        "row": 7
+      }
+    ],
+    "title": "Alto Abdominal Stent Graft System Instructions for Use",
+    "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf12/P120006S031C.pdf",
+    "work_id": "title:alto abdominal stent graft system instructions use"
+  },
+  {
+    "aliases": [
+      "title:device attaching stent structure aaa graft material"
+    ],
+    "labels": [
+      1
+    ],
+    "provenance": [
+      {
+        "input_kind": "title",
+        "label_origin": "weak_collection_context",
+        "ledger": "literature_v3/manufacturing_sources.json",
+        "row": 4
+      }
+    ],
+    "title": "Device for attaching a stent structure to AAA graft material",
+    "url": "https://data.epo.org/publication-server/rest/v1.0/publication-dates/20110615/patents/EP2095793NWB1/document.pdf",
+    "work_id": "title:device attaching stent structure aaa graft material"
+  },
+  {
+    "aliases": [
+      "title:endurant ii endurant iis stent graft system instructions use"
+    ],
+    "labels": [
+      1
+    ],
+    "provenance": [
+      {
+        "input_kind": "title",
+        "label_origin": "weak_collection_context",
+        "ledger": "literature_v2/materials_sources.json",
+        "row": 0
+      }
+    ],
+    "title": "Endurant II/Endurant IIs Stent Graft System: Instructions for Use",
+    "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf10/P100021S063D.pdf",
+    "work_id": "title:endurant ii endurant iis stent graft system instructions use"
+  },
+  {
+    "aliases": [
+      "title:endurant ii stent graft system"
+    ],
+    "labels": [
+      1
+    ],
+    "provenance": [
+      {
+        "input_kind": "title",
+        "label_origin": "weak_collection_context",
+        "ledger": "literature_v2/materials_sources.json",
+        "row": 1
+      }
+    ],
+    "title": "Endurant II Stent Graft System",
+    "url": "https://www.medtronic.com/en-us/healthcare-professionals/products/cardiovascular/aortic/aortic-stent-grafts/endurant-ii-stent-graft-system.html",
+    "work_id": "title:endurant ii stent graft system"
+  },
+  {
+    "aliases": [
+      "title:gore excluder aaa endoprosthesis annual clinical update 2021"
+    ],
+    "labels": [
+      1
+    ],
+    "provenance": [
+      {
+        "input_kind": "title",
+        "label_origin": "weak_collection_context",
+        "ledger": "literature_v2/materials_sources.json",
+        "row": 3
+      }
+    ],
+    "title": "GORE EXCLUDER AAA Endoprosthesis: Annual Clinical Update 2021",
+    "url": "https://www.goremedical.com/sites/default/files/resources/pdf/2026-03/22688658-EN-AAA-AnnualClinicalUpdate%20FNL.pdf",
+    "work_id": "title:gore excluder aaa endoprosthesis annual clinical update 2021"
+  },
+  {
+    "aliases": [
+      "title:gore excluder conformable aaa endoprosthesis instructions use"
+    ],
+    "labels": [
+      1
+    ],
+    "provenance": [
+      {
+        "input_kind": "title",
+        "label_origin": "weak_collection_context",
+        "ledger": "literature_v2/materials_sources.json",
+        "row": 2
+      }
+    ],
+    "title": "GORE EXCLUDER Conformable AAA Endoprosthesis: Instructions for Use",
+    "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf20/P200030S014C.pdf",
+    "work_id": "title:gore excluder conformable aaa endoprosthesis instructions use"
+  },
+  {
+    "aliases": [
+      "title:kink resistant stent graft"
+    ],
+    "labels": [
+      1
+    ],
+    "provenance": [
+      {
+        "input_kind": "title",
+        "label_origin": "weak_collection_context",
+        "ledger": "literature_v3/manufacturing_sources.json",
+        "row": 2
+      }
+    ],
+    "title": "Kink resistant stent-graft",
+    "url": "https://data.epo.org/publication-server/rest/v1.2/publication-dates/20131120/patents/EP1927327NWB1/document.pdf",
+    "work_id": "title:kink resistant stent graft"
+  },
+  {
+    "aliases": [
+      "title:method manufacturing stent graft prosthesis two layers expanded polytetrafluoroethylene"
+    ],
+    "labels": [
+      1
+    ],
+    "provenance": [
+      {
+        "input_kind": "title",
+        "label_origin": "weak_collection_context",
+        "ledger": "literature_v3/manufacturing_sources.json",
+        "row": 3
+      }
+    ],
+    "title": "Method of Manufacturing a Stent-Graft Prosthesis With Two Layers of Expanded Polytetrafluoroethylene",
+    "url": "https://patents.google.com/patent/US20140130965A1/en",
+    "work_id": "title:method manufacturing stent graft prosthesis two layers expanded polytetrafluoroethylene"
+  },
+  {
+    "aliases": [
+      "title:quantum computing explained"
+    ],
+    "labels": [
+      2
+    ],
+    "provenance": [
+      {
+        "input_kind": "title",
+        "label_origin": "weak_collection_context",
+        "ledger": "literature_v4/optical_sources.json",
+        "row": 6
+      }
+    ],
+    "title": "Quantum Computing Explained",
+    "url": "https://www.nist.gov/quantum-information-science/quantum-computing-explained",
+    "work_id": "title:quantum computing explained"
+  },
+  {
+    "aliases": [
+      "title:treo abdominal stent graft system instructions use"
+    ],
+    "labels": [
+      1
+    ],
+    "provenance": [
+      {
+        "input_kind": "title",
+        "label_origin": "weak_collection_context",
+        "ledger": "literature_v3/manufacturing_sources.json",
+        "row": 0
+      }
+    ],
+    "title": "TREO Abdominal Stent-Graft System Instructions for Use",
+    "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf19/P190015C.pdf",
+    "work_id": "title:treo abdominal stent graft system instructions use"
+  },
+  {
+    "aliases": [
+      "title:treo abdominal stent graft system summary safety effectiveness data"
+    ],
+    "labels": [
+      1
+    ],
+    "provenance": [
+      {
+        "input_kind": "title",
+        "label_origin": "weak_collection_context",
+        "ledger": "literature_v3/manufacturing_sources.json",
+        "row": 1
+      }
+    ],
+    "title": "TREO Abdominal Stent-Graft System: Summary of Safety and Effectiveness Data",
+    "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf19/P190015B.pdf",
+    "work_id": "title:treo abdominal stent graft system summary safety effectiveness data"
+  },
+  {
+    "aliases": [
+      "title:trivascular ovation abdominal stent graft system instructions use"
+    ],
+    "labels": [
+      1
+    ],
+    "provenance": [
+      {
+        "input_kind": "title",
+        "label_origin": "weak_collection_context",
+        "ledger": "literature_v3/manufacturing_sources.json",
+        "row": 6
+      }
+    ],
+    "title": "TriVascular Ovation Abdominal Stent Graft System Instructions for Use",
+    "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf12/P120006C.pdf",
+    "work_id": "title:trivascular ovation abdominal stent graft system instructions use"
+  },
+  {
+    "aliases": [
+      "title:what quantum cryptography"
+    ],
+    "labels": [
+      2
+    ],
+    "provenance": [
+      {
+        "input_kind": "title",
+        "label_origin": "weak_collection_context",
+        "ledger": "literature_v4/optical_sources.json",
+        "row": 5
+      }
+    ],
+    "title": "What Is Quantum Cryptography?",
+    "url": "https://www.nist.gov/cybersecurity-and-privacy/what-quantum-cryptography",
+    "work_id": "title:what quantum cryptography"
+  },
+  {
+    "aliases": [
+      "title:zenith aaa endovascular graft summary safety effectiveness data p020018"
+    ],
+    "labels": [
+      1
+    ],
+    "provenance": [
+      {
+        "input_kind": "title",
+        "label_origin": "weak_collection_context",
+        "ledger": "literature_v2/materials_sources.json",
+        "row": 4
+      }
+    ],
+    "title": "Zenith AAA Endovascular Graft: Summary of Safety and Effectiveness Data, P020018",
+    "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf2/P020018B.pdf",
+    "work_id": "title:zenith aaa endovascular graft summary safety effectiveness data p020018"
+  }
+]

@@ -1,0 +1,256 @@
+{
+  "created_at_utc": "2026-11-29T20:30:27.108647+00:00",
+  "purpose": "approved_free_GitHub_Actions_package",
+  "weights_upload_authorization": "explicit_user_consent_2026-11-29",
+  "new_training": false,
+  "new_pubmed_requests_during_preparation": 0,
+  "plugin_vendor_exported": false,
+  "source_archive_exported": false,
+  "files": [
+    {
+      "path": ".github/workflows/evar-metadata.yml",
+      "size_bytes": 2201,
+      "sha256": "6c72a114bbf612c16d81025d76fb6fd99fb1d32a02029d029d15a742eb1c729e"
+    },
+    {
+      "path": ".gitignore",
+      "size_bytes": 202,
+      "sha256": "71a3aad844747be1d30258637f36131e95cf98b3424ec77ba2178046480b0316"
+    },
+    {
+      "path": "INDEPENDENT_REVIEW_PL.md",
+      "size_bytes": 6180,
+      "sha256": "4a8003b5deee3ce53c459d9541507701bbc30b89dd631141ecbdc9e01685e284"
+    },
+    {
+      "path": "PLAN_PL.md",
+      "size_bytes": 4943,
+      "sha256": "642115d10f454ccc99dcc00d5ffbb1d51ffb5dc6c227d42e8ee08fb3b09fe5d5"
+    },
+    {
+      "path": "README.md",
+      "size_bytes": 9502,
+      "sha256": "24c6e32b7e79d4d6ca7adaf205f11dc7ee5a13aa49f18986bcec143eb1b2a029"
+    },
+    {
+      "path": "SOFTWARE_REVIEW_PL.md",
+      "size_bytes": 4151,
+      "sha256": "517e7f6b1d54b1df890d5642a2bc1ea84405d1140d03e71f584a4885f07d737d"
+    },
+    {
+      "path": "TEST_RECEIPT.json",
+      "size_bytes": 2981,
+      "sha256": "92e957ae012f45f98635c3fe0f2bd72721dfbee30c4d8db16410a1b60a451eaa"
+    },
+    {
+      "path": "actions/execute_cycle.py",
+      "size_bytes": 3053,
+      "sha256": "96149ba5209e0b460a1238137164220ad2b1bf27f47391b347d0e12acf4d507f"
+    },
+    {
+      "path": "actions/run_cycle.py",
+      "size_bytes": 15932,
+      "sha256": "b537344979d72b7a24fa176ed89b16e52cecdbc3b34509474031a201e494e76d"
+    },
+    {
+      "path": "actions/state_git.py",
+      "size_bytes": 5792,
+      "sha256": "6a36af5341f92f3b40cb7339fb335f2f5e73400546b7381b2672e24dc3427280"
+    },
+    {
+      "path": "bundle_origin.json",
+      "size_bytes": 7138,
+      "sha256": "8163a51fec037d6a223e3de387caa52903118aaae4c7b52580ea938126c3bd68"
+    },
+    {
+      "path": "cloud/pubmed_metadata.py",
+      "size_bytes": 5651,
+      "sha256": "4e31393752b5522b2d3a2492f3ac22f212714447898350c00f67f77912f5f9f9"
+    },
+    {
+      "path": "cloud_plan_amendment.md",
+      "size_bytes": 667,
+      "sha256": "ded1e24a8eb7b0634eb62f24c3871eddb9d9f12e87163cdff6341c41541ffb63"
+    },
+    {
+      "path": "deployment_seed/metadata_monitor.json",
+      "size_bytes": 626,
+      "sha256": "8e9304a8c7bf2d265c36f9ab42618239a64e9080d1b7fcbc8af0af5a5446fe7b"
+    },
+    {
+      "path": "tests/test_metadata_client.py",
+      "size_bytes": 2645,
+      "sha256": "623b6e6cf3219370c0396e1f153892b2742867dd56ad4bb7821134cb03af1dcf"
+    },
+    {
+      "path": "virtual_lab/__init__.py",
+      "size_bytes": 47,
+      "sha256": "71df25ac9a1d1325a47ba895cc7de2489c17a18e303a344519265c43a7cf59a6"
+    },
+    {
+      "path": "virtual_lab/continuous_evidence/__init__.py",
+      "size_bytes": 75,
+      "sha256": "dfec5cbaa728ce67fe270442c2430cbf9f601aa8cbaf7c72f170aab79458cdce"
+    },
+    {
+      "path": "virtual_lab/continuous_evidence/active_model.json",
+      "size_bytes": 224,
+      "sha256": "457914af370b67e65c20c038360a54df69c03ad93259eded32bf3b5ba2171d1d"
+    },
+    {
+      "path": "virtual_lab/continuous_evidence/cloud_worker.py",
+      "size_bytes": 16219,
+      "sha256": "46a201626e604a3365ad59630ea29ed5e762b4ad2263b5bbb104c31d23cfb940"
+    },
+    {
+      "path": "virtual_lab/continuous_evidence/corpus.py",
+      "size_bytes": 9013,
+      "sha256": "2beb652df99fd70d6e9b547a3d7838c7004c8a0e3a919b8b85ad2a6437863d80"
+    },
+    {
+      "path": "virtual_lab/continuous_evidence/hypotheses.json",
+      "size_bytes": 16238,
+      "sha256": "3746000847d94540452dc2feda5bda41d012ff29accba0a878a585d665c8ee61"
+    },
+    {
+      "path": "virtual_lab/continuous_evidence/models/m20261129T184212276133Z/corpus.json",
+      "size_bytes": 52699,
+      "sha256": "f3c924f45a0a1cd59ab91a40fd68e7418172971d044bd1c5c945a4ebfaafbfdb"
+    },
+    {
+      "path": "virtual_lab/continuous_evidence/models/m20261129T184212276133Z/model.json",
+      "size_bytes": 23062,
+      "sha256": "37adb6d7d2722b6e6aeb7c2f538fff53652d70528a728b5d1c3d6195e9d251e7"
+    },
+    {
+      "path": "virtual_lab/continuous_evidence/models/m20261129T184212276133Z/policy_audit.json",
+      "size_bytes": 2550,
+      "sha256": "d4a56312e291797ed14fde04ac462f6ba4c7d3378f9a2a81ed5e946a1ed6ab23"
+    },
+    {
+      "path": "virtual_lab/continuous_evidence/models/m20261129T184212276133Z/report.json",
+      "size_bytes": 6030,
+      "sha256": "9824ff1b0b6e00412266b5956363f3f38140ec30c7f122292ff848b6ec4d0263"
+    },
+    {
+      "path": "virtual_lab/continuous_evidence/models/m20261129T184212276133Z/split.json",
+      "size_bytes": 3489,
+      "sha256": "5ea71b68cdacbf6e374c965f53e5713ddd02990f1b8f353869dbcccadacb789a"
+    },
+    {
+      "path": "virtual_lab/continuous_evidence/models/m20261129T184212276133Z/training_history.json",
+      "size_bytes": 71793,
+      "sha256": "086184c0a3c0737520fe267f76439e9e2f51b55ba2a066df3a38b7e7f4d3ff4a"
+    },
+    {
+      "path": "virtual_lab/continuous_evidence/models/m20261129T184212276133Z/weights.npz",
+      "size_bytes": 254454,
+      "sha256": "c661cdb8e376839a13a6705f5548be9fa82c4a588da185c78bc5c21f3d88bfef"
+    },
+    {
+      "path": "virtual_lab/continuous_evidence/monitor.py",
+      "size_bytes": 11451,
+      "sha256": "2ef80aba9c886c01fe92593a428b47b338c669e8fe308b94defd1eb090a0a2b9"
+    },
+    {
+      "path": "virtual_lab/continuous_evidence/public_identity_index.json",
+      "size_bytes": 30953,
+      "sha256": "2cb3572d546812c231cd9e515fce781956cc97ac3f1b9b860fc16595942161c0"
+    },
+    {
+      "path": "virtual_lab/continuous_evidence/router.py",
+      "size_bytes": 12173,
+      "sha256": "6a50547f5645b56afdc9be1779dc8321c8ee03ca22fb0b2a897cbbb2368ca1bd"
+    },
+    {
+      "path": "virtual_lab/continuous_evidence/runtime.py",
+      "size_bytes": 11662,
+      "sha256": "61371a5ba0f7289cb95ff54bcb87259c67c4a0f07729271efb46ea02cc997653"
+    },
+    {
+      "path": "virtual_lab/continuous_evidence/split_manifest.json",
+      "size_bytes": 21792,
+      "sha256": "0368a24d67ed948ab98fcffb9e6997bf718ac123a7d8a0bb8d08d728e0b5019c"
+    },
+    {
+      "path": "virtual_lab/literature_v2/clinical_sources.json",
+      "size_bytes": 2109,
+      "sha256": "8f824b63f5e7e43974acc6efe9ab4e9029e7729802770db2117f6fc87ffb514c"
+    },
+    {
+      "path": "virtual_lab/literature_v2/materials_sources.json",
+      "size_bytes": 2254,
+      "sha256": "c772d1e4def718de7cf7afe94b37e63cd6a3b1d6c56268d851f520415085edaa"
+    },
+    {
+      "path": "virtual_lab/literature_v3/manufacturing_sources.json",
+      "size_bytes": 1780,
+      "sha256": "a4098d9a6fa12f2a6d95036a964e756b6c0c033c83b78c40da51580eab7e361f"
+    },
+    {
+      "path": "virtual_lab/literature_v4/blood_models_sources.json",
+      "size_bytes": 1608,
+      "sha256": "f76e3fffe291c647fafabee67e15f61fa05a35b9198b76a92c1e7906204cfa96"
+    },
+    {
+      "path": "virtual_lab/literature_v4/optical_sources.json",
+      "size_bytes": 1853,
+      "sha256": "ebad5b6b076f0e3373b7be3c1ee14d6ab5aef221b4033ddb4cf9e16ae99057b2"
+    },
+    {
+      "path": "virtual_lab/literature_v46/exposure_clinical_sources.json",
+      "size_bytes": 1532,
+      "sha256": "5c0aa4b74a4af5e6b8dadc25433fe8356afbd31608c51e1524f6d4b7d814f543"
+    },
+    {
+      "path": "virtual_lab/literature_v46/hemostasis_sources.json",
+      "size_bytes": 1946,
+      "sha256": "b1665825d2cea86c52f32b5827e4ffc35c7ba3d95bf4e27a46a934de5d7131de"
+    },
+    {
+      "path": "virtual_lab/literature_v46/wall_sources.json",
+      "size_bytes": 1141,
+      "sha256": "f126cc5cf25a485a91a9c250e2f7ec166019e4d667dcd2e034ff0207cd7f605c"
+    },
+    {
+      "path": "virtual_lab/literature_v48/measurement_gate.json",
+      "size_bytes": 2100,
+      "sha256": "301228afdf895630d26b6569b00b364e4da14e1c5424e086360fc6860208ccc4"
+    },
+    {
+      "path": "virtual_lab/literature_v48/sources.json",
+      "size_bytes": 1345,
+      "sha256": "0d093f31d4d7ce99f3782184835840eea1934c5f8ee68fccdf2a69dcf52b4a29"
+    },
+    {
+      "path": "virtual_lab/literature_v49/measurement_gate.json",
+      "size_bytes": 2824,
+      "sha256": "8edf253bed386a3c6760d8e6cc9317089fe9833d1be974cd18244af60c9ec61a"
+    },
+    {
+      "path": "virtual_lab/literature_v49/sources.json",
+      "size_bytes": 1616,
+      "sha256": "5c708f5ba29630fc81c6675b999d1dbd4c05b9ce228020ccdd4854931eaab4b3"
+    },
+    {
+      "path": "virtual_lab/literature_v5/transport_sources.json",
+      "size_bytes": 1341,
+      "sha256": "c4575f8f1399037024430471097813eb3fe53a6fc12cb98dd34a01fa1ce9ad16"
+    },
+    {
+      "path": "virtual_lab/literature_v6/contact_mechanics_sources.json",
+      "size_bytes": 1339,
+      "sha256": "f762cb3bf2998520335e69cbf8656f64000c691cdf59822d662ffa25cc06273b"
+    },
+    {
+      "path": "virtual_lab/literature_v7/sources.json",
+      "size_bytes": 1081,
+      "sha256": "f587004e3bf0e2f0bdac018d98c531be37b34249767b1e007c6fc76a7e578266"
+    },
+    {
+      "path": "virtual_lab/literature_v8/sources.json",
+      "size_bytes": 1299,
+      "sha256": "ad7856e7f27b4a3c4a06e050c9d80a50c915335761b7f55ff2877dba49244a9e"
+    }
+  ]
+}
