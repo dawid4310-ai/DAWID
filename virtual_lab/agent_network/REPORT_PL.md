@@ -17,3 +17,7 @@ Niezależny przegląd wykrył i poprawił: nadmiar odczytówD1, mieszanie modelu
 Pierwsze zadanie to specyfikacja rejestru brakujących pomiarów M2 z istniejących własnych syntez i bramekv48/v49. Nie odczytano ponownie publikacji. Nowe metadane mogą utworzyć ograniczoną paczkę10kandydatów z pierwszych30pozycji obecnej kolejki; reszta pozostaje jawną luką, bez automatycznej dodatkowej kwerendy. Nieznana tożsamość pozostaje nierozstrzygnięta. GitHubjestjedynymwłaścicielemPubMed, termin2.12.2026/start24.11UTCbez zmian.
 
 Nie uruchomiono nowej symulacji medycznej, rawreanalizy, treningu, kalibracji lub kwerendy. Nie opublikowano manuskryptu ani nie wysłano wiadomości. Opinie jednego modelu mogą mieć wspólne błędy; zgodność nie otwiera bramki danych.
+
+## Kontrola na Linuksie
+
+GitHubrun46476473339 success (Node24/Python3.14), oba kroki testów przeszły, bez realnegoAI i bezPubMed. Zmiana tekstu panelu i nazwy pierwszego zadania na polskie po oglądzie nie zmienia mechanizmu. Pierwsza próba technicznego importu stagingu trafiła do istniejącego virtual_lab i zakończyła ModuleNotFound przed zmianą plików; poprawiono ścieżkę izolowanego importu bez odczytu archiwum.

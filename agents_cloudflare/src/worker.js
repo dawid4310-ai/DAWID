@@ -180,7 +180,7 @@ export async function status(env,{now=new Date()}={}) {
   const counts=await env.DB.prepare(`SELECT COUNT(*) AS completed FROM jobs j JOIN outcomes o ON o.reservation_id=j.reservation_id WHERE j.day_utc=?`).bind(day).first();
   return {schema_version:1,checked_at_utc:now.toISOString(),backend:'cloudflare_workers_ai_d1',model_id:MODEL_ID,public_only:true,...GATE,role_order:ROLES,
     limits:{day_utc:day,daily_cap:8,tasks_per_day:1,calls_reserved:budget?.reserved_count||0,calls_completed:counts?.completed||0,max_output_tokens:MAX_TOKENS},tasks,total_task_count:all.length,older_tasks_not_shown:Math.max(0,all.length-tasks.length),gate:GATE,
-    operation:{state:freePlan(env)?'ready':'free_plan_not_confirmed',reason:'Separate role drafts use one model; not independent biological replication or a clinical conclusion.'}};
+    operation:{state:freePlan(env)?'ready':'free_plan_not_confirmed',reason:freePlan(env)?'Osobne role korzystają z jednego modelu. Szkice wymagają oceny; nie potwierdzają przyczyny klinicznej.':'Chmura nie została aktywowana. Potrzebna jest zgoda na połączenie Cloudflare oraz sprawdzenie darmowego planu. Rzeczywistych wywołań modelu jeszcze nie potwierdzono.'}};
 }
 async function authorized(request,secret) {
   if(typeof secret!=='string'||secret.length<32) return false;

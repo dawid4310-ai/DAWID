@@ -2,7 +2,7 @@
   "schema_version": 1,
   "task_id": "m2-measurement-register-software-contract-v1",
   "kind": "software_contract",
-  "objective": "Develop the EVAR missing-measurement registry contract for M2. Specify fields and guards for a future falsifiable barrier-repair plan, source access and unresolved competition. Review the software/data specification, do not claim new study findings. Keep v48 washout and v49 barrier questions separate. Give a proposed change to the project and a check that could reject it.",
+  "objective": "Zaprojektuj rejestr brakujących pomiarów dla tropu IS–AHR i naprawy istniejącej bariery. Określ dane, kontrole i kontrast rozdzielający hipotezę od konkurencyjnego wyjaśnienia. Oddziel pytanie v48 o zanik IS od pytania v49 o funkcję bariery. Zaproponuj poprawkę projektu oraz sprawdzenie, które mogłoby ją odrzucić. To szkic specyfikacji i przyszłego badania, bez nowych wyników źródłowych.",
   "public_only": true,
   "evidence": [
     {
@@ -47,5 +47,6 @@
     "AHR loss and specific rescue separate; mediator and hydraulic translation separate.",
     "No new literature request, clinical conclusion, training, simulation or raw reanalysis.",
     "Report is a draft software/protocol proposal awaiting source and expert review."
-  ]
+  ],
+  "title": "M2: jakie pomiary rozstrzygną trop IS–AHR?"
 }
