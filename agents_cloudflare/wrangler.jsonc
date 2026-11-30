@@ -1,0 +1,43 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "evar-agent-network",
+  "main": "src/worker.js",
+  "compatibility_date": "2026-11-30",
+  "compatibility_flags": [
+    "nodejs_compat"
+  ],
+  "workers_dev": true,
+  "ai": {
+    "binding": "AI"
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "evar-agent-network",
+      "database_id": "fe7a96c2-cd40-4cab-b33d-bbec5cfc2556"
+    }
+  ],
+  "triggers": {
+    "crons": [
+      "*/30 * * * *"
+    ]
+  },
+  "vars": {
+    "FREE_PLAN_VERIFIED": "true",
+    "BUDGET_MODE": "free-only"
+  },
+  "observability": {
+    "enabled": true,
+    "head_sampling_rate": 0.1
+  },
+  "rules": [
+    {
+      "type": "Text",
+      "globs": [
+        "**/*.html"
+      ],
+      "fallthrough": true
+    }
+  ],
+  "account_id": "86cc9e06251a8de0dafcd2e327218883"
+}

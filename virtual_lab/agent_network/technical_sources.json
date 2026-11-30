@@ -1,0 +1,47 @@
+{
+  "checked_date": "2026-11-30",
+  "sources": [
+    {
+      "url": "https://docs.github.com/en/github-models",
+      "scope": "Technical availability only; retired2026-07-30",
+      "access": "HTML"
+    },
+    {
+      "url": "https://docs.github.com/en/site-policy/github-terms/github-terms-for-additional-products-and-features#actions",
+      "scope": "Actions development/testing limits; no general research service assumption",
+      "access": "HTML"
+    },
+    {
+      "url": "https://huggingface.co/docs/hub/spaces-overview",
+      "scope": "New CPU Gradio/DockerSpace requirespaidplan; excluded",
+      "access": "HTML"
+    },
+    {
+      "url": "https://developers.cloudflare.com/workers-ai/platform/pricing/",
+      "scope": "Free allocation, hardlimit behavior, paid-model exceptions",
+      "access": "HTML"
+    },
+    {
+      "url": "https://developers.cloudflare.com/d1/platform/pricing/",
+      "scope": "Free storage/write quotas and hardlimit behavior",
+      "access": "HTML"
+    },
+    {
+      "url": "https://developers.cloudflare.com/workers-ai/features/json-mode/",
+      "scope": "JSONschema and limitations, not semantic correctness",
+      "access": "HTML"
+    },
+    {
+      "url": "https://developers.cloudflare.com/workers/best-practices/",
+      "scope": "Worker implementation patterns",
+      "access": "HTML"
+    },
+    {
+      "url": "https://developers.cloudflare.com/workers/authorization/workers/",
+      "scope": "Script deployment permissions and role boundary; account permissions do not prove zero-cost plan",
+      "access": "Official HTML and installed Wrangler4.169.1 scope descriptions, read2026-11-30"
+    }
+  ],
+  "medical_sources_read": 0,
+  "supports_medical_claim": false
+}

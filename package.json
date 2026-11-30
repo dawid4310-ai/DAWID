@@ -1,0 +1,8 @@
+{
+  "devDependencies": {
+    "wrangler": "4.169.1"
+  },
+  "name": "evar-agent-network",
+  "private": true,
+  "type": "module"
+}

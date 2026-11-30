@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "checked_at_utc": "2026-11-30T20:07:42.329829+00:00",
+  "audit_status": "complete_observed_cycle_consistent",
+  "findings": [],
+  "pending": [],
+  "tasks": [
+    {
+      "task_digest": "f3c3e5225e6c665143b2d28e553cbb844a6931064b4adfe49abd83db888ffc02",
+      "task_id": "m2-measurement-register-software-contract-v1",
+      "roles_reserved": 8,
+      "valid_drafts": 8,
+      "reviewer_packets_observed": 3,
+      "three_reviews_complete": true,
+      "eight_role_cycle_complete": true
+    }
+  ],
+  "table_counts": {
+    "tasks": 1,
+    "jobs": 8,
+    "outcomes": 8,
+    "budget_days": 1
+  },
+  "expected_model_id": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+  "expected_protocol_digest": "9a94f74dfb1b546b1cd2b54aff5062b91ec3d23798803a26fe16c75e031e3abc",
+  "clinical_cause_confirmed": false,
+  "scientific_source_gates_validated": false,
+  "scope": "Read-only consistency audit of explicitly supplied D1 JSON records; not an AI call, clinical validation or proof of a cause.",
+  "limitations": [
+    "Recorded timestamps and request rows cannot prove the actual HTTP ordering or durability of the pre-AI D1 commit; source/runtime evidence is required.",
+    "The four exports must represent a coherent complete snapshot; missing rows or different capture times may produce findings.",
+    "A reserved attempt without an outcome is incomplete, not evidence that a call failed or succeeded; no retry is performed.",
+    "Byte-identical reviewer inputs demonstrate context isolation only. One model produces correlated drafts, not independent biological replication.",
+    "False gate flags and valid JSON do not validate the prose, measurements, account Free plan, account-wide AI consumption, scheduled execution or absence of charges.",
+    "No task_blocks table was requested, so terminal blocks without reservations are outside this four-table audit."
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "task_id": "m2-measurement-register-software-contract-v1",
+  "kind": "software_contract",
+  "objective": "Zaprojektuj rejestr brakujących pomiarów dla tropu IS–AHR i naprawy istniejącej bariery. Określ dane, kontrole i kontrast rozdzielający hipotezę od konkurencyjnego wyjaśnienia. Oddziel pytanie v48 o zanik IS od pytania v49 o funkcję bariery. Zaproponuj poprawkę projektu oraz sprawdzenie, które mogłoby ją odrzucić. To szkic specyfikacji i przyszłego badania, bez nowych wyników źródłowych.",
+  "public_only": true,
+  "evidence": [
+    {
+      "id": "MAP_M2",
+      "title": "Własna mapa hipotezy M2 w projekcieEVAR",
+      "url": "https://github.com/dawid4310-ai/DAWID/blob/main/virtual_lab/continuous_evidence/hypotheses.json",
+      "access_level": "project_summary",
+      "text": "{\"id\": \"M2\", \"group\": \"Modyfikatory przekrojowe\", \"title\": \"IS–AHR, dostępność ligandu, bariera i odpowiedź zapalna\", \"factor\": \"Zmierzona ekspozycja IS; uraz ALBO jeden zdefiniowany składnik mieszaniny.\", \"mediator\": \"AHR i funkcja istniejącej bariery, osobno hemostaza i odpowiedź na drugi bodziec.\", \"endpoint\": \"Funkcja i naprawa, następnie konkretna droga hydrauliczna; nie sam panel RNA.\", \"rival\": \"Inny ligand, ekspozycja/transport, cytotoksyczność i swoistość hodowli.\", \"measurement\": \"Wolny/całkowity/komórkowy IS, albumina, dojrzałość bariery przed ekspozycją, AHR loss i osobno rescue, funkcja i żywotność. Washout wymaga osobnej chemii w czasie.\", \"falsifier\": \"Efekt utrzymuje się po skutecznej utracie AHR lub zmiana mediatora nie zmienia określonej drogi przy kontrolowanych ciśnieniach.\", \"evidence_status\": \"Najlepszy biologiczny trop v49; bramki v48/v49 pozostają zamknięte.\", \"counterevidence\": \"Assefa dodatnia farmakologia; Mankhong null IS200/400µM72h; VilaCuenca null samego IS (dane niepokazane). P-krezol≠PCS, mieszanina≠synergia, ns≠równoważność. MMP9/angiogeneza i TIMI-II zachowane; 3HAA≠IS.\", \"reports\": [\"DEEP_REVIEW_V49_PL.md\", \"IS_AHR_WASHOUT_EVIDENCE_PL.md\", \"literature_v49/measurement_gate.json\", \"literature_v48/measurement_gate.json\"]}",
+      "supports_claim": false
+    },
+    {
+      "id": "GATE_V49",
+      "title": "Wymagania przyszłego pomiaru barieryIS/AHR, nie wykonane doświadczenie",
+      "url": "https://github.com/dawid4310-ai/DAWID",
+      "access_level": "project_summary",
+      "text": "{\"stage\": \"v49\", \"kind\": \"future_data_requirements_not_performed_experiments\", \"question\": \"IS/AHR effect on existing endothelial barrier or recovery, conditional on a controlled injury or defined mixture\", \"requirements\": [{\"id\": \"exposure\", \"required\": \"matched measured free/total/cell-associated IS, albumin, serum composition, transport context, times, assay LOQ/recovery and units\"}, {\"id\": \"biological_units\", \"required\": \"donor/culture/chip/insert/field identifiers and pairing; no anonymous rows as donors\"}, {\"id\": \"factorial_contrast\", \"required\": \"vehicle/IS crossed with independently justified injury OR one defined mixture component; complete controls and direct interaction contrast\"}, {\"id\": \"AHR\", \"required\": \"verified target engagement, intervention-only controls, genetic reduction and functional rescue where available; inhibitors alone do not identify all mediators\"}, {\"id\": \"function\", \"required\": \"verified barrier maturity before exposure, baseline and recovery transport with known tracer sizes, junction organization and matched viability; electrical resistance separate from hydraulic conductance\"}, {\"id\": \"route\", \"required\": \"specified continuous route, pressures on both sides, inflow/outflow, blood/cell transport separated from solute transport and clot organization\"}, {\"id\": \"EVAR_sequence\", \"required\": \"exposure/mediator before first outcome, consistent imaging, leak history, stable/shrinking comparator, pressure/medication/geometry metadata\"}], \"falsifiers\": [\"No functionally relevant barrier/recovery change under verified exposure and target engagement with prospectively justified precision.\", \"Effect persists despite verified effective AHR loss/reduction and appropriate intervention-only controls: challenges AHR necessity for this endpoint. Restoration of the response by specific rescue is assessed separately and can support specificity.\", \"IS-specific removal/add-back does not account for mixture effect: challenges IS attribution.\", \"Mediator changes but specified route/flow does not under controlled pressure and adequate sensitivity: challenges hydraulic translation.\"], \"do_not_infer\": [\"3D causes resistance from cross-publication comparison\", \"mixture synergy from significant versus nonsignificant arms\", \"ns proves equivalence\", \"dextran leakage proves blood endoleak\", \"CYP transcripts establish AHR necessity\", \"endothelialization always closes a channel\"], \"quantitative_calibration_allowed_now\": false, \"clinical_cause_confirmed\": false, \"new_endoleak_type_established\": false, \"v48_washout_gate_still_applies\": true, \"reopen_only_with\": \"concrete new public methods/supplement/donor-mapped data resolving a listed contrast; prospective separate plan before numerical analysis\", \"new_simulations\": 0, \"seed\": null}",
+      "supports_claim": false
+    },
+    {
+      "id": "GATE_V48",
+      "title": "Wymagania przyszłego pomiaru zanikuIS, nie wykonane doświadczenie",
+      "url": "https://github.com/dawid4310-ai/DAWID",
+      "access_level": "project_summary",
+      "text": "{\"stage\": \"v48\", \"kind\": \"requirements_for_future_public_data_not_an_experiment\", \"question\": \"Post-withdrawal IS exposure versus durable cellular state underlying a later response\", \"endpoint_scope\": \"cellular AHR and function; no EVAR flow or sac-growth endpoint measured\", \"requirements\": [{\"id\": \"chronology\", \"required\": \"pulse termination, each wash and replacement, actual sample times and volumes, donor/culture/replicate mapping\", \"status\": \"partially_reported\"}, {\"id\": \"chemical_timecourse\", \"required\": \"matched post-withdrawal medium, wash-fluid and cell-associated IS amounts/concentrations with units\", \"status\": \"not_verified_in_reviewed_scope\"}, {\"id\": \"exposure_fraction\", \"required\": \"free versus total medium IS, albumin and serum background, cell-associated versus intracellular free exposure distinguished\", \"status\": \"not_verified_for_memory_protocol\"}, {\"id\": \"assay_validity\", \"required\": \"matrix-specific recovery, quantification limit, internal standard, normalization, and detection threshold below a separately justified functional range\", \"status\": \"not_verified_for_memory_protocol\"}, {\"id\": \"matched_function\", \"required\": \"AHR activity and functional trajectory linked to the chemical timecourse with viability controls\", \"status\": \"later_function_reported_but_not_linked_to_chemical_timecourse\"}, {\"id\": \"phase_controls\", \"required\": \"separate induction, rest and second-stimulus intervention windows with target engagement and appropriate vehicle/intervention-only controls\", \"status\": \"not_fully_resolved\"}], \"memory_only_challenge\": \"Residual IS in a justified active range accounts for the response and selective removal abolishes it under controlled viability and manipulation.\", \"residual_IS_only_challenge\": \"Response persists when IS exposure is verified below a justified active range, under relevant controls; this alone does not exclude other ligands.\", \"coexistence_allowed\": true, \"quantitative_calibration_allowed_now\": false, \"new_simulations\": 0, \"seed\": null, \"clinical_cause_confirmed\": false}",
+      "supports_claim": false
+    },
+    {
+      "id": "LIMITS_V49",
+      "title": "Własna synteza ograniczeń poprzednich etapów",
+      "url": "https://github.com/dawid4310-ai/DAWID",
+      "access_level": "project_summary",
+      "text": "Projektowa synteza, nie nowy odczyt publikacji. Assefa2019 daje farmakologiczne wsparcie bariery w BAEC; Mankhong2024 zachowuje null IS200/400µM72h w3DHUVEC dla10/70kDa dextranu. Ekspozycja od dnia3, konfluencja dnia4/5: brak wykazanej dojrzałej bariery od startu. VilaCuenca: samIS100µM null funkcji/naprawy(dane niepokazane), mieszaninaIS+p-krezol opóźnia naprawę. P-krezol nie jest PCS, mieszanina nie dowodzi synergii, ns nie oznacza równoważności. Brak wspólnego pomiaru zanikuIS po płukaniu+AHR/funkcja w przeczytanym zakresie. Nie jest to dowód nieistnienia badań. Utrata AHR i swoiste rescue to oddzielne kontrasty. TEER/ECIS/Papp nie są przewodnością krwi poEVAR. Nie ustalono przyczyny klinicznej.",
+      "supports_claim": false
+    }
+  ],
+  "hypothesis_id": "M2",
+  "clinical_cause_confirmed": false,
+  "acceptance_criteria": [
+    "Factor, mediator, phase/endpoint, rival, contrast, unit, measurement, falsifier and inconclusive result recorded.",
+    "Barrier maturity measured before exposure; independently justified injury OR one defined component; no CKD/hypoxia switch added after null.",
+    "Measured available exposure, albumin, assay validity, unit/donor map and viability required.",
+    "AHR loss and specific rescue separate; mediator and hydraulic translation separate.",
+    "No new literature request, clinical conclusion, training, simulation or raw reanalysis.",
+    "Report is a draft software/protocol proposal awaiting source and expert review."
+  ],
+  "title": "M2: jakie pomiary rozstrzygną trop IS–AHR?"
+}
