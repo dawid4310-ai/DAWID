@@ -1,6 +1,6 @@
-# EVAR — zespół agentów v51
+# EVAR — zespół agentów badawczych
 
-[Otwórz działający panel w chmurze](https://evar-agent-network.evar-agent-network-worker.workers.dev/). Osobny WorkersFree/D1,8rzeczywistychwywołań pierwszego cyklu potwierdzono. SzkicM2 po ocenie wymaga poprawek; poprawny zapis i JSON nie walidują metod. Harmonogram ustawionyco30min, pierwszy automatycznyevent jeszcze nieweryfikowany.
+[Panel zespołu](https://evar-agent-network.evar-agent-network-worker.workers.dev/) działa w osobnym obszarze Cloudflare Free, także przy wyłączonym Macu. Pierwszy cykl obejmował osiem rzeczywistych wywołań i zapisów. Audyt techniczny przeszedł; ocena merytoryczna nie przyjęła szkicu M2 jako gotowej specyfikacji. Pierwszy automatyczny przebieg wykrył błąd zgodności pobierania kolejki. Naprawę sprawdzono na aktywnej produkcji; faktyczny stan harmonogramu pokazuje osobny zapis last_automatic_check. Szczegóły: REPORT_PL.md i deployment.json.
 
 Zespół rozwija projekt badawczy: porządkuje dostarczone publiczne materiały, planuje pomiary, krytykuje wnioski i proponuje poprawki programu. Nadal nie ustalono przyczyny klinicznej przecieków.
 

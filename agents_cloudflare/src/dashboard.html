@@ -26,8 +26,9 @@
     <div class="metric"><div class="metric-label">Zadania w kolejce</div><div id="queue-count" class="metric-value">—</div><div id="queue-note" class="metric-note">Oczekiwanie na odczyt</div></div>
     <div class="metric"><div class="metric-label">Dzisiejszy limit agentów</div><div id="daily-limit" class="metric-value">—</div><div id="daily-note" class="metric-note">Dane z trwałego zapisu</div></div>
     <div class="metric"><div class="metric-label">Ostatnia zapisana próba</div><div id="last-call" class="metric-value small">—</div><div id="last-call-note" class="metric-note">Czas polski</div></div>
-    <div class="metric"><div class="metric-label">Stan odczytany</div><div id="checked-at" class="metric-value small">—</div><div id="checked-note" class="metric-note">Nie potwierdzono dostępności chmury</div></div>
+    <div class="metric"><div class="metric-label">Ostatnia automatyczna kontrola</div><div id="automatic-at" class="metric-value small">—</div><div id="automatic-note" class="metric-note">Brak potwierdzonego uruchomienia</div></div>
   </div>
+  <p class="notice"><span id="checked-at">—</span> · <span id="checked-note">Oczekiwanie na odczyt panelu</span>. Odświeżenie panelu nie uruchamia agentów ani nie potwierdza automatycznej pracy.</p>
   <section aria-labelledby="network-title">
     <div class="section-head"><h2 id="network-title">Jak współpracują agenci</h2><p>Przygotowanie → trzy osobne recenzje → synteza</p></div>
     <div class="network">
@@ -73,6 +74,7 @@
     completed:["Zapisano wynik","warn"],not_started:["Jeszcze nie uruchomiono",""],
     no_record:["Brak zapisu",""],unavailable:["Stan niedostępny",""]
   };
+  const AUTOMATIC_STATES={no_new_task:"Brak nowego zadania",valid_draft:"Szkic zapisany",handler_error:"Błąd automatycznej kontroli",free_plan_not_confirmed:"Plan niepotwierdzony",blocked_awaiting_review:"Wymaga sprawdzenia",interrupted_awaiting_review:"Przerwano — do oceny",attempt_in_progress:"Próba już trwa",task_capacity_reached:"Limit zapisanych zadań",state_changed_during_selection:"Stan zmienił się podczas kontroli",daily_limit_or_concurrent_reservation:"Limit lub równoległa rezerwacja",unrecognized_step_result:"Nieznany wynik — do sprawdzenia"};
   const FIELD_NAMES = {
     summary:"Podsumowanie",limitations:"Ograniczenia",next_action:"Następny krok",next_actions:"Następne kroki",
     test_plan:"Propozycja testu",review:"Recenzja",question:"Pytanie",objective:"Cel",factor:"Czynnik",mediator:"Mediator",
@@ -166,7 +168,11 @@
     byId("daily-note").textContent=completed!==null?completed+" ukończonych · dzień UTC "+string(limits.day_utc,"niepodany"):"Nie podano liczby ukończonych prób";
     const allRoles=tasks.flatMap(task=>list(task.roles).map(record));const latestCall=allRoles.reduce((latest,role)=>dateValue(role.reserved_at)>dateValue(latest)?role.reserved_at:latest,"");
     byId("last-call").textContent=latestCall?date(latestCall):"Brak zapisanej próby";byId("last-call-note").textContent="Czas polski · początek próby";
-    byId("checked-at").textContent=date(data.checked_at_utc);byId("checked-note").textContent="Odczyt trwałego stanu · czas polski";
+    byId("checked-at").textContent=date(data.checked_at_utc);byId("checked-note").textContent="Czas odczytu panelu · czas polski";
+    const automatic=record(data.last_automatic_check);
+    byId("automatic-at").textContent=automatic.finished_at?date(automatic.finished_at):"Brak zapisu";
+    byId("automatic-note").textContent=automatic.finished_at?(AUTOMATIC_STATES[automatic.state]||"Wynik do sprawdzenia")+" · AI: "+(automatic.ai_called===true?"wywołano":"bez wywołania"):"Odczyt panelu nie jest kontrolą automatyczną";
+    byId("automatic-at").title=automatic.finished_at?"Zakończenie: "+string(automatic.finished_at)+"; start: "+string(automatic.started_at)+"; planowany czas: "+string(automatic.scheduled_at,"niepodany")+"; zapis: "+string(automatic.id):"Brak trwałego potwierdzenia rzeczywistego handlera";
     for(const role of ROLES){const records=allRoles.filter(item=>item.role===role.id);let current=records.at(-1);for(const item of records){if(dateValue(item.reserved_at||item.finished_at)>dateValue(current?.reserved_at||current?.finished_at))current=item;}
       const els=roleElements.get(role.id);const code=current?current.status:"no_record";const [label,color]=status(code);els.state.className="badge"+(color?" "+color:"");els.state.textContent=label;els.time.textContent=current?date(current.finished_at||current.reserved_at):"Brak próby";
     }
