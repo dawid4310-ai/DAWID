@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="referrer" content="no-referrer">
+  <title>EVAR · Zespół badawczy</title>
+  <style>
+    :root{color-scheme:light dark;--bg:#f4f6f9;--surface:#fff;--surface2:#f8fafc;--ink:#172335;--muted:#637086;--line:#dde4ee;--accent:#225cbe;--accentbg:#edf3ff;--good:#1c7159;--goodbg:#eaf6ef;--warn:#98631e;--warnbg:#fff6e7;--bad:#ac3d42;--badbg:#fff0f0;--shadow:0 12px 36px rgba(28,46,77,.045);--radius:18px}
+    *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}a{color:var(--accent);text-underline-offset:3px}a:focus-visible,summary:focus-visible{outline:3px solid var(--accent);outline-offset:5px;border-radius:4px}main{max-width:1180px;margin:auto;padding:32px 32px 42px}.brand{display:flex;align-items:center;gap:10px;color:var(--muted);font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase}.brand-icon{width:29px;height:29px;border-radius:9px;background:var(--accent);display:grid;place-items:center;color:#fff}.topline{display:flex;align-items:center;justify-content:space-between;gap:15px}.connection{display:inline-flex;align-items:center;gap:8px;white-space:nowrap;font-size:12px;font-weight:600;color:var(--muted)}.dot{width:7px;height:7px;flex:none;background:currentColor;border-radius:50%}.connection.good{color:var(--good)}.connection.warn{color:var(--warn)}.connection.bad{color:var(--bad)}header{padding:28px 0 25px}h1{font-size:clamp(29px,3.1vw,40px);line-height:1.18;letter-spacing:-.045em;margin:0 0 11px;font-weight:720}header p{max-width:780px;color:var(--muted);margin:0;font-size:15px;line-height:1.7}.notice{padding:13px 17px;margin:0 0 20px;border:1px solid var(--line);border-radius:12px;background:var(--surface);color:var(--muted);font-size:13px}.notice.warn{border-color:color-mix(in srgb,var(--warn) 22%,var(--line));background:var(--warnbg);color:var(--warn)}.notice.bad{background:var(--badbg);color:var(--bad)}.notice[hidden]{display:none}.metrics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-bottom:27px}.metric{padding:17px 19px;background:var(--surface);border:1px solid var(--line);border-radius:14px}.metric-label{font-size:12px;color:var(--muted);font-weight:500}.metric-value{font-size:24px;font-weight:700;letter-spacing:-.035em;margin-top:4px;line-height:1.45;font-variant-numeric:tabular-nums}.metric-value.small{font-size:17px;letter-spacing:-.01em;min-height:35px;display:flex;align-items:center}.metric-note{font-size:11px;color:var(--muted);margin-top:2px;min-height:18px}.section-head{display:flex;justify-content:space-between;align-items:baseline;gap:20px;margin-bottom:16px}h2{font-size:18px;line-height:1.35;letter-spacing:-.025em;margin:0;font-weight:690}.section-head p{font-size:12px;color:var(--muted);margin:0}.network{padding:23px 24px 19px;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden}.stage-caption{font-size:10px;text-transform:uppercase;letter-spacing:.13em;color:var(--muted);font-weight:700;margin:0 0 12px}.flow-row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;position:relative}.role{position:relative;padding:15px 16px;border:1px solid var(--line);border-radius:12px;background:var(--surface2);min-width:0}.role-top{display:flex;gap:10px;align-items:flex-start}.role-number{flex:none;color:var(--accent);background:var(--accentbg);font-size:11px;font-weight:750;line-height:26px;width:26px;text-align:center;border-radius:7px}.role h3{font-size:13px;line-height:1.4;margin:0 0 2px;font-weight:680;letter-spacing:-.012em}.role-description{font-size:11px;line-height:1.55;color:var(--muted);margin:4px 0 12px}.role-bottom{display:flex;align-items:center;justify-content:space-between;gap:9px;border-top:1px solid var(--line);padding-top:10px}.role-time{font-size:10px;color:var(--muted);text-align:right;font-variant-numeric:tabular-nums}.badge{font-size:10px;line-height:1.4;font-weight:650;border-radius:6px;padding:4px 7px;display:inline-block;background:var(--surface);border:1px solid var(--line);color:var(--muted)}.badge.good{background:var(--goodbg);border-color:transparent;color:var(--good)}.badge.warn{background:var(--warnbg);border-color:transparent;color:var(--warn)}.badge.bad{background:var(--badbg);border-color:transparent;color:var(--bad)}.preparation .role:not(:last-child):after{content:"→";position:absolute;right:-21px;top:44px;color:var(--muted);font-size:17px;opacity:.6}.fork{height:37px;position:relative}.fork:before{content:"";position:absolute;top:0;left:calc(83.333% + 8px);height:17px;border-left:1px solid var(--line)}.fork:after{content:"";position:absolute;top:17px;left:calc(16.667% - 8px);right:calc(16.667% - 8px);border-top:1px solid var(--line)}.fork .stem{position:absolute;top:17px;height:20px;border-left:1px solid var(--line)}.fork .stem:nth-child(1){left:calc(16.667% - 8px)}.fork .stem:nth-child(2){left:50%}.fork .stem:nth-child(3){left:calc(83.333% + 8px)}.fork .stem:after,.merge:after{content:"";position:absolute;bottom:0;left:-3px;width:5px;height:5px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);transform:rotate(45deg)}.reviews .role{background:var(--surface)}.review-label{text-align:center;color:var(--muted);font-size:10px;letter-spacing:.07em;margin:0 0 10px}.merge{height:30px;width:calc(66.667% + 16px);margin:auto;position:relative;border-left:1px solid var(--line);border-right:1px solid var(--line)}.merge:before{content:"";position:absolute;left:0;right:0;top:13px;border-top:1px solid var(--line)}.merge .center-stem{position:absolute;top:0;height:30px;left:50%;border-left:1px solid var(--line)}.merge:after{left:calc(50% - 3px)}.coordinator-wrap{width:calc((100% - 48px)/3);margin:auto}.coordinator-wrap .role{background:var(--accentbg);border-color:color-mix(in srgb,var(--accent) 20%,var(--line))}.developer-wrap{display:flex;align-items:center;gap:25px;margin-top:22px;padding-top:20px;border-top:1px solid var(--line)}.developer-wrap>div{width:calc((100% - 48px)/3);flex:none}.developer-wrap .role{width:100%}.developer-note{font-size:12px;line-height:1.7;color:var(--muted);margin:0;max-width:620px}.flow-footnote{color:var(--muted);font-size:11px;line-height:1.6;margin:15px 0 0}.work-section{margin-top:28px}.task-list{display:grid;gap:12px}.empty{padding:30px 23px;background:var(--surface);border:1px dashed var(--line);border-radius:14px}.empty strong{font-size:14px;font-weight:650;display:block;margin-bottom:5px}.empty p{font-size:12px;color:var(--muted);margin:0;max-width:720px}.task{background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden}.task-head{padding:18px 20px;display:flex;justify-content:space-between;gap:20px;align-items:flex-start}.task-title{font-size:14px;font-weight:670;line-height:1.5;margin:0 0 5px}.task-objective{margin:0;max-width:800px;font-size:12px;color:var(--muted);line-height:1.7}.task-progress{font-size:11px;white-space:nowrap;color:var(--muted);margin-top:7px}.task-id{font-size:10px;color:var(--muted);font-family:ui-monospace,SFMono-Regular,Consolas,monospace;overflow-wrap:anywhere;margin-top:9px}.task-role-list{padding:0 20px 18px;display:flex;flex-wrap:wrap;gap:6px}.task-role-list .badge{font-size:10px}details{border-top:1px solid var(--line)}summary{padding:12px 20px;font-size:12px;font-weight:600;cursor:pointer;color:var(--accent);list-style-position:inside}details[open]>summary{border-bottom:1px solid var(--line)}.drafts{padding:16px 20px 19px;background:var(--warnbg);display:grid;gap:12px}.draft-notice{font-size:11px;color:var(--warn);margin:0 0 3px}.draft{padding:15px 17px;background:var(--surface);border:1px solid color-mix(in srgb,var(--warn) 23%,var(--line));border-radius:10px;min-width:0}.draft h4{margin:0 0 10px;font-size:12px}.draft label,.field-label{display:block;color:var(--muted);font-size:10px;font-weight:650;letter-spacing:.035em;margin:10px 0 3px;text-transform:uppercase}.draft p{font-size:12px;line-height:1.75;margin:0;white-space:pre-wrap;overflow-wrap:anywhere}.draft ul{padding-left:19px;margin:4px 0;font-size:12px;line-height:1.7}.draft li{margin:3px 0;white-space:pre-wrap;overflow-wrap:anywhere}.field-group{border-left:2px solid var(--line);padding-left:12px;margin:8px 0}.field-group .field-label{margin-top:7px}.sources{margin-top:12px;padding-top:9px;border-top:1px solid var(--line)}.source{padding:5px 0;display:flex;flex-wrap:wrap;gap:4px 8px;align-items:baseline;font-size:11px;overflow-wrap:anywhere}.source-scope{color:var(--muted);font-size:10px}.gates{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:25px;padding:18px 20px;border:1px solid var(--line);border-radius:14px;background:var(--surface2)}.gate{font-size:11px;color:var(--muted);line-height:1.7}.gate strong{display:block;font-size:12px;color:var(--ink);font-weight:650;margin-bottom:3px}.gate-icon{color:var(--muted);font-size:11px;margin-right:5px}footer{display:flex;justify-content:space-between;gap:20px;margin-top:19px;font-size:10px;color:var(--muted);line-height:1.7}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}@media(prefers-color-scheme:dark){:root{--bg:#0e1622;--surface:#15202f;--surface2:#111c2a;--ink:#e2eaf5;--muted:#94a4ba;--line:#29384a;--accent:#8ab7ff;--accentbg:#1b2d48;--good:#8bcab0;--goodbg:#1d352f;--warn:#ddbb7d;--warnbg:#30291f;--bad:#ef9ca1;--badbg:#3a242b;--shadow:0 12px 35px rgba(0,0,0,.12)}.brand-icon{background:#265fae}.draft{background:#17222f}}
+    @media(max-width:900px){main{padding:24px}.metrics{grid-template-columns:repeat(2,minmax(0,1fr))}.flow-row{gap:14px}.network{padding:20px 18px}.role{padding:13px 12px}.role-number{display:none}.role-bottom{align-items:flex-start;flex-direction:column;gap:6px}.role-time{text-align:left}.preparation .role:not(:last-child):after{right:-14px;font-size:13px}.coordinator-wrap{width:calc((100% - 28px)/3)}.developer-wrap>div{width:calc((100% - 28px)/3)}.fork:before,.fork .stem:nth-child(3){left:calc(83.333% + 4.667px)}.fork:after{left:calc(16.667% - 4.667px);right:calc(16.667% - 4.667px)}.fork .stem:nth-child(1){left:calc(16.667% - 4.667px)}.merge{width:calc(66.667% + 9.333px)}}
+    @media(max-width:620px){main{padding:20px 16px 30px}.topline{align-items:flex-start}.brand{font-size:10px;gap:7px;letter-spacing:.07em}.brand-icon{width:25px;height:25px;border-radius:7px}.connection{font-size:10px;padding-top:4px;white-space:normal;text-align:right;max-width:135px}header{padding:25px 0 20px}header p{font-size:13px;line-height:1.75}.metrics{gap:9px;margin-bottom:23px}.metric{padding:13px 14px}.metric-label{font-size:10px}.metric-value{font-size:22px}.metric-value.small{font-size:14px}.metric-note{font-size:10px}.section-head{display:block}.section-head p{margin-top:4px;font-size:11px}.network{padding:18px 15px}.flow-row{grid-template-columns:1fr;gap:20px}.role{padding:13px 14px}.role-number{display:block}.role-description{margin-left:36px;margin-bottom:10px}.role-bottom{flex-direction:row;align-items:center;margin-left:36px}.role-time{text-align:right}.preparation .role:not(:last-child):after{content:"↓";top:auto;bottom:-22px;right:calc(50% - 5px);font-size:14px}.fork{height:27px}.fork:before{left:50%;height:27px}.fork:after,.fork .stem{display:none}.review-label{font-size:9px;margin-bottom:12px}.reviews{gap:10px;border-left:1px solid var(--line);padding-left:14px;margin-left:10px}.reviews .role:before{content:"";position:absolute;top:50%;left:-15px;width:14px;border-top:1px solid var(--line)}.merge{height:27px;width:0;border:0}.merge:before{display:none}.merge .center-stem{height:27px}.coordinator-wrap{width:100%}.developer-wrap{display:block;margin-top:19px;padding-top:17px}.developer-wrap>div{width:100%}.developer-wrap .role{width:100%;margin-bottom:11px}.developer-note{font-size:11px}.flow-footnote{font-size:10px}.task-head{padding:16px 16px 12px;display:block}.task-title{font-size:13px}.task-objective{font-size:11px}.task-progress{margin-top:10px}.task-role-list{padding:0 16px 15px}.drafts{padding:13px}.draft{padding:13px}.gates{grid-template-columns:1fr;gap:13px;padding:17px}.gate{font-size:11px}.gate strong{font-size:12px}footer{display:block}footer span{display:block;margin-top:5px}.empty{padding:22px 18px}summary{padding:12px 16px}}
+    @media(prefers-reduced-motion:no-preference){.connection .dot{transition:color .2s}.task{transition:border-color .2s}}
+  </style>
+</head>
+<body>
+<main>
+  <div class="topline">
+    <div class="brand"><span class="brand-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M4 5.5L9 3l5 2.5v7L9 15l-5-2.5v-7Z" stroke="currentColor" stroke-width="1.2"/><path d="M4 5.5 9 8l5-2.5M9 8v7" stroke="currentColor" stroke-width="1.2"/></svg></span>EVAR · Laboratorium</div>
+    <div id="connection" class="connection" role="status" aria-live="polite"><span class="dot" aria-hidden="true"></span><span id="connection-label">Odczytuję stan zespołu</span></div>
+  </div>
+  <header><h1>Zespół badawczy</h1><p>Osiem ról porządkuje materiały, rozwija plany testów i sprawdza ich ograniczenia. Tutaj zobaczysz rzeczywiście zapisane zadania oraz szkice przygotowane przez agentów.</p></header>
+  <p id="operation-notice" class="notice" hidden></p>
+  <div class="metrics" aria-label="Bieżący stan pracy">
+    <div class="metric"><div class="metric-label">Zadania w kolejce</div><div id="queue-count" class="metric-value">—</div><div id="queue-note" class="metric-note">Oczekiwanie na odczyt</div></div>
+    <div class="metric"><div class="metric-label">Dzisiejszy limit agentów</div><div id="daily-limit" class="metric-value">—</div><div id="daily-note" class="metric-note">Dane z trwałego zapisu</div></div>
+    <div class="metric"><div class="metric-label">Ostatnia zapisana próba</div><div id="last-call" class="metric-value small">—</div><div id="last-call-note" class="metric-note">Czas polski</div></div>
+    <div class="metric"><div class="metric-label">Stan odczytany</div><div id="checked-at" class="metric-value small">—</div><div id="checked-note" class="metric-note">Nie potwierdzono dostępności chmury</div></div>
+  </div>
+  <section aria-labelledby="network-title">
+    <div class="section-head"><h2 id="network-title">Jak współpracują agenci</h2><p>Przygotowanie → trzy osobne recenzje → synteza</p></div>
+    <div class="network">
+      <p class="stage-caption">01 · Przygotowanie zadania</p>
+      <div class="flow-row preparation" id="preparation-roles"></div>
+      <div class="fork" aria-hidden="true"><span class="stem"></span><span class="stem"></span><span class="stem"></span></div>
+      <p class="review-label">OSOBNE KONTEKSTY RECENZJI</p>
+      <div class="flow-row reviews" id="review-roles"></div>
+      <div class="merge" aria-hidden="true"><span class="center-stem"></span></div>
+      <div class="coordinator-wrap" id="coordinator-role"></div>
+      <div class="developer-wrap"><div id="developer-role"></div><p class="developer-note">Inżynier pracuje nad rozwojem oprogramowania: opisuje usterki, proponuje poprawki i sposób ich sprawdzenia. Jego wyniki techniczne pozostają oddzielone od dowodów medycznych.</p></div>
+      <p class="flow-footnote">Osobne recenzje pomagają ujawnić rozbieżności. Korzystanie z tego samego modelu może jednak oznaczać wspólne błędy; zgodność agentów nie jest niezależnym potwierdzeniem biologicznym.</p>
+    </div>
+  </section>
+  <section class="work-section" aria-labelledby="tasks-title"><div class="section-head"><h2 id="tasks-title">Zapisane zadania i szkice</h2><p id="tasks-meta">Wyłącznie wyniki zachowane w chmurze</p></div><div id="task-list" class="task-list"><div class="empty"><strong>Odczytuję zapisane zadania</strong><p>Po udanym połączeniu pojawią się tutaj ich rzeczywiste stany. Nazwy ról na diagramie opisują organizację zespołu.</p></div></div></section>
+  <aside class="gates" aria-label="Granice wnioskowania">
+    <div class="gate"><strong><span class="gate-icon" aria-hidden="true">◷</span>Bramka dowodów: zamknięta</strong>Nowy materiał wymaga sprawdzenia metod, pomiarów i rzeczywistego zakresu dostępu. Tytuł publikacji nie wystarcza.</div>
+    <div class="gate"><strong><span class="gate-icon" aria-hidden="true">◇</span>Szkice wymagają oceny</strong>Propozycje i recenzje agentów mają kolor bursztynowy. Nie oznaczają wykonania opisanego doświadczenia.</div>
+    <div class="gate"><strong><span class="gate-icon" aria-hidden="true">○</span>Przyczyna kliniczna: nieustalona</strong>Sieć agentów organizuje badania. Potwierdzenie przyczyny u pacjentów nadal wymaga odpowiednich danych.</div>
+  </aside>
+  <footer><span id="model-note">Model: oczekiwanie na odczyt.</span><span>Odczyt statusu co najmniej co 60 s · czas polski · tylko publiczne materiały</span></footer>
+</main>
+<script>
+"use strict";
+(() => {
+  const ROLES = [
+    {id:"planner",n:"01",name:"Planista",description:"Wybiera jedno zadanie i zapisuje cel, zakres oraz warunek zakończenia."},
+    {id:"evidence_curator",n:"02",name:"Kurator dowodów",description:"Porządkuje źródła, ich tożsamość i faktycznie dostępne informacje."},
+    {id:"methods_designer",n:"03",name:"Projektant testów",description:"Rozdziela czynnik, mediator, rywala i warunek obalenia hipotezy."},
+    {id:"reviewer_causal",n:"04",name:"Recenzent przyczynowości",description:"Sprawdza kolejność zdarzeń, kontrole i konkurencyjne wyjaśnienia."},
+    {id:"reviewer_exposure",n:"05",name:"Recenzent ekspozycji",description:"Sprawdza jednostki, dostępność substancji i brakujące pomiary."},
+    {id:"reviewer_translation",n:"06",name:"Recenzent EVAR",description:"Ocenia, czy wynik pozwala wnioskować o drodze, przepływie i worku."},
+    {id:"developer",n:"07",name:"Inżynier projektu",description:"Przygotowuje propozycje zmian programu i ich sprawdzenia."},
+    {id:"coordinator",n:"08",name:"Koordynator syntezy",description:"Zestawia wyniki i rozbieżności oraz zapisuje uzasadniony następny krok."}
+  ];
+  const ROLE_MAP = new Map(ROLES.map(role => [role.id,role]));
+  const STATUS = {
+    pending:["Oczekuje",""],attempt_reserved:["Próba rozpoczęta","warn"],
+    valid_draft:["Szkic zapisany","warn"],error:["Błąd próby","bad"],
+    interrupted_awaiting_review:["Przerwano — do oceny","bad"],
+    in_progress:["W toku","warn"],draft_for_review:["Szkic do oceny","warn"],
+    waiting_for_evidence:["Czeka na materiał",""],blocked_awaiting_review:["Wymaga sprawdzenia","bad"],
+    completed:["Zapisano wynik","warn"],not_started:["Jeszcze nie uruchomiono",""],
+    no_record:["Brak zapisu",""],unavailable:["Stan niedostępny",""]
+  };
+  const FIELD_NAMES = {
+    summary:"Podsumowanie",limitations:"Ograniczenia",next_action:"Następny krok",next_actions:"Następne kroki",
+    test_plan:"Propozycja testu",review:"Recenzja",question:"Pytanie",objective:"Cel",factor:"Czynnik",mediator:"Mediator",
+    endpoint:"Punkt końcowy",phase:"Faza mechanizmu",rival:"Konkurencyjne wyjaśnienie",rival_explanation:"Konkurencyjne wyjaśnienie",
+    competing_explanation:"Konkurencyjne wyjaśnienie",falsifier:"Warunek obalenia",falsification:"Warunek obalenia",
+    measurements:"Potrzebne pomiary",measurement:"Potrzebny pomiar",controls:"Kontrole",biological_units:"Jednostki biologiczne",
+    chronology:"Kolejność zdarzeń",exposure:"Ekspozycja",source_scope:"Zakres źródeł",access_scope:"Zakres dostępu",
+    missing_measurements:"Brakujące pomiary",counterarguments:"Kontrargumenty",counterevidence:"Wyniki przeciwne",
+    verdict:"Ocena",decision:"Decyzja",reason:"Uzasadnienie",issues:"Zastrzeżenia",recommendations:"Zalecenia",
+    requested_changes:"Potrzebne poprawki",software_proposal:"Propozycja zmiany programu",proposal:"Propozycja",
+    validation:"Sposób sprawdzenia",validation_plan:"Plan sprawdzenia",stop_condition:"Warunek zatrzymania",
+    interpretation_limits:"Granice interpretacji",uncertainty:"Niepewność",evidence_gaps:"Luki w dowodach",
+    hypothesis_id:"Hipoteza",claim:"Twierdzenie do sprawdzenia",outcome:"Wynik oceny",required_data:"Wymagane dane"
+  };
+  const byId = id => document.getElementById(id);
+  const record = value => value && typeof value === "object" && !Array.isArray(value) ? value : {};
+  const string = (value,fallback="") => typeof value === "string" && value.trim() ? value.slice(0,12000) : fallback;
+  const count = value => Number.isSafeInteger(value) && value >= 0 ? value : null;
+  const list = value => Array.isArray(value) ? value : [];
+  const node = (tag,className,text) => {const el=document.createElement(tag);if(className)el.className=className;if(text!==undefined)el.textContent=text;return el;};
+  const status = value => STATUS[value] || ["Stan nieokreślony",""];
+  const badge = (value,prefix="") => {const [label,color]=status(value);return node("span","badge"+(color?" "+color:""),prefix+label);};
+  const date = value => {if(!string(value))return "—";const d=new Date(value);if(!Number.isFinite(d.getTime()))return "—";return new Intl.DateTimeFormat("pl-PL",{timeZone:"Europe/Warsaw",day:"numeric",month:"short",hour:"2-digit",minute:"2-digit"}).format(d);};
+  const dateValue = value => {const n=Date.parse(value);return Number.isFinite(n)?n:0;};
+  const roleElements = new Map();
+  let hasSnapshot=false,lastRequestAt=0,inFlight=false,timer=null;
+  function makeRole(role){
+    const card=node("article","role");card.dataset.role=role.id;
+    const top=node("div","role-top");top.append(node("span","role-number",role.n));
+    const heading=node("div");heading.append(node("h3","",role.name));top.append(heading);card.append(top,node("p","role-description",role.description));
+    const bottom=node("div","role-bottom");const state=badge("unavailable");const time=node("span","role-time","—");bottom.append(state,time);card.append(bottom);roleElements.set(role.id,{state,time});return card;
+  }
+  for(const role of ROLES){const parent=role.id==="developer"?"developer-role":role.id==="coordinator"?"coordinator-role":role.id.startsWith("reviewer_")?"review-roles":"preparation-roles";byId(parent).append(makeRole(role));}
+  function setConnection(label,type){byId("connection").className="connection"+(type?" "+type:"");byId("connection-label").textContent=label;}
+  function showNotice(text,type=""){const el=byId("operation-notice");el.hidden=!text;el.className="notice"+(type?" "+type:"");el.textContent=text;}
+  function publicUrl(value){
+    try{const u=new URL(value);const host=u.hostname.toLowerCase();
+      if(u.protocol!=="https:"||u.username||u.password||!host.includes(".")||/\.(localhost|local|internal|test|invalid|example)$/.test(host)||host.includes(":"))return null;
+      if(/^\d+\.\d+\.\d+\.\d+$/.test(host)){const [a,b,c]=host.split(".").map(Number);if(a===0||a===10||a===127||a>=224||(a===169&&b===254)||(a===172&&b>=16&&b<=31)||(a===192&&b===168)||(a===100&&b>=64&&b<=127)||(a===198&&(b===18||b===19))||(a===192&&b===0)||(a===198&&b===51&&c===100)||(a===203&&b===0&&c===113))return null;}
+      return u.href;
+    }catch{return null;}
+  }
+  function safeText(value){if(typeof value==="string")return value.slice(0,6000);if(typeof value==="number"&&Number.isFinite(value))return String(value);if(typeof value==="boolean")return value?"Tak":"Nie";return "";}
+  function fieldLabel(key){return FIELD_NAMES[key] || key.replaceAll("_"," ").slice(0,90);}
+  function renderValue(value,parent,depth=0){
+    if(depth>4)return;
+    if(Array.isArray(value)){const items=value.slice(0,25);if(!items.length){parent.append(node("p","","Nie podano."));return;}const ul=node("ul");for(const item of items){const li=node("li");if(item&&typeof item==="object")renderValue(item,li,depth+1);else li.textContent=safeText(item);ul.append(li);}parent.append(ul);return;}
+    if(value&&typeof value==="object"){const block=node("div","field-group");for(const [key,item] of Object.entries(value).slice(0,30)){if(["sources","source_refs","source_ids","source_id"].includes(key))continue;block.append(node("span","field-label",fieldLabel(key)));renderValue(item,block,depth+1);}parent.append(block);return;}
+    parent.append(node("p","",safeText(value)||"Nie podano."));
+  }
+  function sourceRows(output){
+    const rows=[];const add=value=>{for(const item of Array.isArray(value)?value:[value]){if(typeof item==="string")rows.push({id:item});else if(item&&typeof item==="object")rows.push(item);}};
+    for(const key of ["sources","source_refs","source_ids","source_id"])if(output[key]!==undefined)add(output[key]);
+    for(const key of ["test_plan","review"])for(const sub of ["sources","source_refs","source_ids","source_id"]){const part=record(output[key]);if(part[sub]!==undefined)add(part[sub]);}
+    return rows.slice(0,25);
+  }
+  function renderSources(output,parent){
+    const sources=sourceRows(output);if(!sources.length)return;const group=node("div","sources");group.append(node("span","field-label","Wskazane materiały i zakres"));
+    for(const source of sources){const row=node("div","source");const title=string(source.source_id,string(source.id,string(source.title,"Materiał bez identyfikatora")));const url=publicUrl(string(source.url,string(source.href)));
+      if(url){const a=node("a","",title);a.href=url;a.target="_blank";a.rel="noopener noreferrer";row.append(a);}else row.append(node("span","",title));
+      const scope=string(source.access_scope,string(source.source_scope,string(source.scope,"zakres niepodany; wymaga sprawdzenia")));
+      row.append(node("span","source-scope","Zakres: "+scope+" · sam wpis nie potwierdza twierdzenia"));group.append(row);
+    }parent.append(group);
+  }
+  function makeDraft(role){
+    const result=record(role.output);const card=node("article","draft");const name=ROLE_MAP.get(role.role)?.name || "Rola nieokreślona";card.append(node("h4","",name+" · "+status(role.status)[0]));
+    if(!Object.keys(result).length){card.append(node("p","",role.status==="error"?"Ta próba nie dostarczyła zapisanego szkicu.":"Brak zapisanego wyniku tej roli."));return card;}
+    const ordered=["summary","test_plan","review","proposal","software_proposal","limitations","next_action","next_actions"];
+    let shown=0;
+    for(const key of ordered){if(result[key]===undefined)continue;card.append(node("span","field-label",fieldLabel(key)));renderValue(result[key],card);shown++;}
+    if(!shown){for(const [key,value] of Object.entries(result).slice(0,15)){if(["sources","source_refs","source_ids","source_id"].includes(key))continue;card.append(node("span","field-label",fieldLabel(key)));renderValue(value,card);}}
+    renderSources(result,card);return card;
+  }
+  function makeTask(task){
+    const card=node("article","task");const roles=list(task.roles).map(record);const head=node("div","task-head");const left=node("div");left.append(node("h3","task-title",string(task.title,"Zadanie bez nazwy")),node("p","task-objective",string(task.objective,"Cel nie został podany w odczytanym stanie.")));
+    const id=string(task.task_id,string(task.task_digest));if(id)left.append(node("div","task-id","Zadanie: "+id));
+    const right=node("div");right.append(badge(task.status));const finished=roles.filter(r=>["valid_draft","completed"].includes(r.status)).length;right.append(node("div","task-progress",finished+" / "+ROLES.length+" szkiców zapisanych"));head.append(left,right);card.append(head);
+    if(roles.length){const chips=node("div","task-role-list");for(const role of roles){const name=ROLE_MAP.get(role.role)?.name || "Nieokreślona rola";chips.append(badge(role.status,name+": "));}card.append(chips);}
+    const outputs=roles.filter(role=>Object.keys(record(role.output)).length||role.status==="error");
+    if(outputs.length){const details=node("details");details.append(node("summary","","Zobacz propozycje i recenzje ("+outputs.length+")"));const drafts=node("div","drafts");drafts.append(node("p","draft-notice","Wyniki modelu — szkice do sprawdzenia, bez potwierdzenia przyczyny i bez wykonania opisanego doświadczenia."));for(const role of outputs)drafts.append(makeDraft(role));details.append(drafts);card.append(details);}
+    return card;
+  }
+  function renderSnapshot(data){
+    if(data.schema_version!==1||!Array.isArray(data.tasks)||!data.limits||!data.operation)throw new Error("invalid_public_status");
+    const tasks=data.tasks.map(record);const limits=record(data.limits),operation=record(data.operation),gate=record(data.gate);
+    const invalidGate=[data.clinical_cause_confirmed,data.source_gate_open,data.supports_claim,gate.clinical_cause_confirmed,gate.source_gate_open,gate.supports_claim,gate.quantitative_calibration_allowed].some(value=>value===true);
+    const queued=tasks.filter(task=>["pending","in_progress"].includes(task.status)).length;const waiting=tasks.filter(task=>task.status==="waiting_for_evidence").length;
+    byId("queue-count").textContent=String(queued);byId("queue-note").textContent=waiting?waiting+" czeka na nowy materiał":tasks.length+" zapisanych zadań";
+    const reserved=count(limits.calls_reserved),cap=count(limits.daily_cap),completed=count(limits.calls_completed);
+    byId("daily-limit").textContent=reserved!==null&&cap!==null?reserved+" / "+cap:"Brak danych";
+    byId("daily-note").textContent=completed!==null?completed+" ukończonych · dzień UTC "+string(limits.day_utc,"niepodany"):"Nie podano liczby ukończonych prób";
+    const allRoles=tasks.flatMap(task=>list(task.roles).map(record));const latestCall=allRoles.reduce((latest,role)=>dateValue(role.reserved_at)>dateValue(latest)?role.reserved_at:latest,"");
+    byId("last-call").textContent=latestCall?date(latestCall):"Brak zapisanej próby";byId("last-call-note").textContent="Czas polski · początek próby";
+    byId("checked-at").textContent=date(data.checked_at_utc);byId("checked-note").textContent="Odczyt trwałego stanu · czas polski";
+    for(const role of ROLES){const records=allRoles.filter(item=>item.role===role.id);let current=records.at(-1);for(const item of records){if(dateValue(item.reserved_at||item.finished_at)>dateValue(current?.reserved_at||current?.finished_at))current=item;}
+      const els=roleElements.get(role.id);const code=current?current.status:"no_record";const [label,color]=status(code);els.state.className="badge"+(color?" "+color:"");els.state.textContent=label;els.time.textContent=current?date(current.finished_at||current.reserved_at):"Brak próby";
+    }
+    const taskList=byId("task-list");const openTasks=new Set([...taskList.querySelectorAll("details[open]")].map(el=>el.closest(".task")?.dataset.task));taskList.replaceChildren();
+    if(!tasks.length){const empty=node("div","empty");empty.append(node("strong","","Nie ma jeszcze zapisanych zadań"),node("p","","Zespół podejmuje pracę po pojawieniu się nowego zadania lub dopuszczonego materiału. Brak rekordu nie jest wykonaną analizą."));taskList.append(empty);}else{for(const task of tasks.slice(0,30)){const card=makeTask(task);card.dataset.task=string(task.task_id,string(task.task_digest));if(openTasks.has(card.dataset.task)){const details=card.querySelector("details");if(details)details.open=true;}taskList.append(card);}}
+    byId("tasks-meta").textContent=tasks.length?tasks.length+" zadań · szkice i recenzje w bursztynowych panelach":"Brak zapisanych wyników";
+    byId("model-note").textContent="Model: "+string(data.model_id,"niepodany")+" · osobne role mogą korzystać z tego samego modelu.";
+    if(invalidGate){setConnection("Stan wymaga sprawdzenia","bad");showNotice("Odczyt zawiera niezgodny stan bramek dowodowych. Zachowano wyniki jako szkice; potwierdzenie przyczyny i kalibracja pozostają niedopuszczone.","bad");}
+    else if(operation.state==="ready"){setConnection("Połączono z chmurą","good");showNotice("");}
+    else{setConnection("Wymaga sprawdzenia","warn");showNotice(string(operation.reason,"Nie potwierdzono gotowości bezpłatnego wykonawcy. Zapisane zadania pozostają widoczne."),"warn");}
+    hasSnapshot=true;
+  }
+  async function refresh(){
+    if(inFlight)return;
+    const elapsed=Date.now()-lastRequestAt;if(lastRequestAt&&elapsed<60000){timer=window.setTimeout(refresh,60000-elapsed);return;}
+    inFlight=true;lastRequestAt=Date.now();const controller=new AbortController();const timeout=window.setTimeout(()=>controller.abort(),12000);
+    try{const response=await fetch("/status",{method:"GET",credentials:"same-origin",redirect:"error",cache:"no-store",headers:{Accept:"application/json"},signal:controller.signal});if(!response.ok)throw new Error("status_unavailable");const contentType=response.headers.get("Content-Type")||"";if(!contentType.toLowerCase().includes("application/json"))throw new Error("invalid_content_type");const text=await response.text();if(text.length>1600000)throw new Error("status_too_large");renderSnapshot(JSON.parse(text));}
+    catch{setConnection("Chmura niedostępna","bad");showNotice(hasSnapshot?"Nie udało się odświeżyć statusu. Poniżej pozostawiono ostatni odczyt; bieżąca dostępność zespołu nie jest potwierdzona.":"Nie udało się odczytać zapisanego stanu chmury. Nie potwierdzono pracy agentów. Kolejna próba odczytu nastąpi najwcześniej za minutę.","bad");byId("checked-note").textContent=hasSnapshot?"Ostatni udany odczyt · dane mogą być nieaktualne":"Dostępność chmury niepotwierdzona";}
+    finally{window.clearTimeout(timeout);inFlight=false;timer=window.setTimeout(refresh,60000);}
+  }
+  refresh();
+})();
+</script>
+</body>
+</html>

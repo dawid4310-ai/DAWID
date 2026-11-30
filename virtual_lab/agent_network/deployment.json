@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "stage": "v51",
+  "status": "prepared_awaiting_cloudflare_sign_in",
+  "cloud_execution_verified": false,
+  "actual_llm_calls": 0,
+  "monthly_budget_usd": 0,
+  "roles": 8,
+  "model_candidate": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+  "plan_verified_free": false,
+  "account_changes": false,
+  "scientific_cause_confirmed": false,
+  "source_gate_open": false,
+  "metadata_query_owner": "existing_github_v50_only",
+  "next_pubmed_date_local": "2026-12-02",
+  "first_task": "m2-measurement-register-software-contract-v1",
+  "automatic_code_changes": false,
+  "observed_limit": "Existing Cloudflare OAuth expired; authentication required before plan verification/deploy"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "evar-agent-network-worker",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "devDependencies": {
+    "miniflare": "5.20261127.1-beta",
+    "esbuild": "0.28.2"
+  }
+}
