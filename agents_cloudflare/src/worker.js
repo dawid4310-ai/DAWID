@@ -10,10 +10,15 @@ const AI_TIMEOUT_MS=120_000;
 const MAX_RAW_BYTES=262_144;
 const MAX_TASKS=50;
 const GATE=Object.freeze({clinical_cause_confirmed:false,quantitative_calibration_allowed:false,source_gate_open:false,supports_claim:false});
+const CRON_STATES=new Set(['free_plan_not_confirmed','blocked_awaiting_review','interrupted_awaiting_review','attempt_in_progress','task_capacity_reached','no_new_task','state_changed_during_selection','daily_limit_or_concurrent_reservation','valid_draft']);
+// Only exact, code-owned error names enter the public receipt. Exception text,
+// provider payloads, headers and stacks can contain secrets and are excluded.
+const CRON_ERROR_CODES=new Set(['RequiredBindingMissing','D1ReadFailed','D1TaskWriteFailed','ReservationNotConfirmedPersisted','ReservationBudgetMismatch','ReservationNonceMismatch','OutcomeNotConfirmedPersisted','TaskBlockNotPersisted','InvalidRoleSequence','MetadataPolicyMismatch','ModelOrProtocolChanged','RequestPacketTooLarge','TaskPacketTooLarge','AITimeoutNoRetry','ProviderRawOutputTooLarge','InvalidProviderResponse','IncompleteProviderOutput','PossiblyTruncatedProviderOutput','ProtectedOutputConstant','InvalidOutputEvidence','PublicMetadataUnavailable','PublicMetadataMissingBody','PublicMetadataTooLarge','InvalidPublicMetadataQueue','InvalidPublicMetadataSummary','CronReceiptWriteFailed']);
 
 function freePlan(env) { return env.FREE_PLAN_VERIFIED==='true'&&env.BUDGET_MODE==='free-only'; }
 function utcDay(now) { return now.toISOString().slice(0,10); }
 function errorKind(error) { return (error instanceof Error?error.message:'OperationalError').slice(0,120).replace(/[^A-Za-z0-9_.:-]/gu,'_'); }
+function cronError(error,fallback) { const code=error instanceof Error?error.message:error;return CRON_ERROR_CODES.has(code)?code:fallback; }
 function decode(text) { return text?JSON.parse(text):null; }
 function resultJSON(data,status=200) {
   return Response.json(data,{status,headers:{'Cache-Control':'no-store','X-Content-Type-Options':'nosniff','Content-Security-Policy':"default-src 'none'; frame-ancestors 'none'"}});
@@ -178,9 +183,40 @@ export async function status(env,{now=new Date()}={}) {
   }
   const budget=await env.DB.prepare('SELECT reserved_count,task_digest FROM budget_days WHERE day_utc=?').bind(day).first();
   const counts=await env.DB.prepare(`SELECT COUNT(*) AS completed FROM jobs j JOIN outcomes o ON o.reservation_id=j.reservation_id WHERE j.day_utc=?`).bind(day).first();
-  return {schema_version:1,checked_at_utc:now.toISOString(),backend:'cloudflare_workers_ai_d1',model_id:MODEL_ID,public_only:true,...GATE,role_order:ROLES,
+  const automatic=await env.DB.prepare('SELECT id,scheduled_at,started_at,finished_at,state,role,ai_called,sanitized_error FROM cron_events ORDER BY finished_at DESC,id DESC LIMIT 1').first();
+  return {schema_version:1,checked_at_utc:now.toISOString(),last_automatic_check:automatic?{...automatic,ai_called:automatic.ai_called===1}:null,backend:'cloudflare_workers_ai_d1',model_id:MODEL_ID,public_only:true,...GATE,role_order:ROLES,
     limits:{day_utc:day,daily_cap:8,tasks_per_day:1,calls_reserved:budget?.reserved_count||0,calls_completed:counts?.completed||0,max_output_tokens:MAX_TOKENS},tasks,total_task_count:all.length,older_tasks_not_shown:Math.max(0,all.length-tasks.length),gate:GATE,
     operation:{state:freePlan(env)?'ready':'free_plan_not_confirmed',reason:freePlan(env)?'Osobne role korzystają z jednego modelu. Szkice wymagają oceny; nie potwierdzają przyczyny klinicznej.':'Chmura nie została aktywowana. Potrzebna jest zgoda na połączenie Cloudflare oraz sprawdzenie darmowego planu. Rzeczywistych wywołań modelu jeszcze nie potwierdzono.'}};
+}
+export async function runScheduled(controller,env,{executeStep=step,clock=()=>new Date()}={}) {
+  const id=crypto.randomUUID();const startedAt=clock().toISOString();
+  const scheduledTime=new Date(controller.scheduledTime);
+  const scheduledAt=Number.isFinite(scheduledTime.getTime())?scheduledTime.toISOString():null;
+  let aiCalled=false,attemptedRole=null,result,stepError,failed=false;
+  const observedEnv={...env,AI:env.AI?{run(model,input,...rest){
+    aiCalled=true;
+    const role=input?.response_format?.json_schema?.properties?.role?.const;
+    if(ROLES.includes(role))attemptedRole=role;
+    return env.AI.run(model,input,...rest);
+  }}:env.AI};
+  try {result=await executeStep(observedEnv);}catch(error){failed=true;stepError=error;}
+  const finishedAt=clock().toISOString();
+  const state=failed?'handler_error':CRON_STATES.has(result?.state)?result.state:'unrecognized_step_result';
+  const role=ROLES.includes(result?.role)?result.role:attemptedRole;
+  const sanitizedError=failed?cronError(stepError,'StepExecutionError'):result?.error_kind?cronError(result.error_kind,'StepReportedError'):state==='unrecognized_step_result'?'UnrecognizedStepResult':null;
+  try {
+    const saved=await env.DB.prepare('INSERT INTO cron_events(id,scheduled_at,started_at,finished_at,state,role,ai_called,sanitized_error) VALUES(?,?,?,?,?,?,?,?)')
+      .bind(id,scheduledAt,startedAt,finishedAt,state,role,aiCalled?1:0,sanitizedError).run();
+    if(saved.success===false||saved.meta?.changes!==1)throw new Error('CronReceiptWriteFailed');
+  }catch(error){
+    // A database outage can prevent a receipt, but must never repeat the step.
+    console.error(JSON.stringify({event:'agent_cron_receipt_error',error_kind:'CronReceiptWriteFailed',id}));
+    if(failed)throw stepError;
+    throw new Error('CronReceiptWriteFailed');
+  }
+  console.log(JSON.stringify({event:'agent_cron_finished',id,state,role,ai_called:aiCalled,sanitized_error:sanitizedError}));
+  if(failed)throw stepError;
+  return result;
 }
 async function authorized(request,secret) {
   if(typeof secret!=='string'||secret.length<32) return false;
@@ -207,6 +243,6 @@ export default {
     }
   },
   async scheduled(controller,env,ctx) {
-    ctx.waitUntil(step(env).then(result=>console.log(JSON.stringify({event:'agent_cron_step',state:result.state,role:result.role||null,ai_called:result.ai_called}))).catch(error=>console.error(JSON.stringify({event:'agent_cron_error',error_kind:errorKind(error)}))));
+    ctx.waitUntil(runScheduled(controller,env).catch(error=>console.error(JSON.stringify({event:'agent_cron_error',error_kind:cronError(error,'StepExecutionError')}))));
   }
 };

@@ -1,4 +1,4 @@
-import production, {step} from '../src/worker.js';
+import production, {step,runScheduled} from '../src/worker.js';
 import {metadataTask} from '../src/metadata_ingest.js';
 
 function fixture(schema) {
@@ -20,6 +20,20 @@ export default {
       if(u.searchParams.get('mode')==='claim')output.supports_claim=true;
       return {response:output,usage:{completion_tokens:u.searchParams.get('mode')==='truncated'?1024:100}};
     }};
+    if(u.pathname==='/test/scheduled') {
+      const mode=u.searchParams.get('mode');
+      if(mode==='outcome_persistence_error') {
+        env.DB=new Proxy(env.DB,{get(target,key){if(key==='prepare')return sql=>sql.startsWith('INSERT OR IGNORE INTO outcomes')?{bind(){return {async run(){throw new Error('OutcomeNotConfirmedPersisted');}};}}:target.prepare(sql);const value=target[key];return typeof value==='function'?value.bind(target):value;}});
+      }
+      const times=['2026-11-30T12:00:01.000Z','2026-11-30T12:00:02.000Z'];
+      const executeStep=async observedEnv=>{
+        await env.DB.prepare('INSERT INTO mock_step_calls DEFAULT VALUES').run();
+        if(mode==='handler_error')throw new Error('Bearer fixture-private-value must never enter a public receipt');
+        return step(observedEnv,{now:new Date('2026-11-30T12:00:01Z'),metadataLoader:async()=>null});
+      };
+      try {return Response.json(await runScheduled({scheduledTime:Date.parse('2026-11-30T12:00:00Z')},env,{executeStep,clock:()=>new Date(times.shift())}));}
+      catch{return Response.json({test_error:'ScheduledStepFailed'},{status:500});}
+    }
     if(u.pathname==='/test/step') {
       if(u.searchParams.get('mode')==='reservation_error') {
         env.DB=new Proxy(env.DB,{get(target,key){if(key==='batch')return async()=>{throw new Error('FixtureD1ReservationFailure');};const value=target[key];return typeof value==='function'?value.bind(target):value;}});

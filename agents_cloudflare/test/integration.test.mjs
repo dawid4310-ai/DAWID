@@ -36,6 +36,7 @@ async function app(free=true) {
   }
   assert.equal(pending.length,0);
   await db.exec('CREATE TABLE mock_calls(id INTEGER PRIMARY KEY,model TEXT NOT NULL,request_json TEXT NOT NULL)');
+  await db.exec('CREATE TABLE mock_step_calls(id INTEGER PRIMARY KEY)');
   }catch(error){await mf.dispose().catch(()=>{});await rm(tmp,{recursive:true,force:true});throw error;}
   return {mf,db,async close(){await mf.dispose();await rm(tmp,{recursive:true,force:true});},async invoke(query=''){const r=await mf.dispatchFetch('http://local/test/step'+query);return {http:r.status,data:await r.json()};}};
 }
@@ -96,4 +97,45 @@ test('protocol rejects authority fields, unknown identifiers and oversized compl
   assert.equal(MAX_REQUEST_BYTES,23000);
   const base={methods_designer:{example:'same method draft'},planner:{excluded:true},reviewer_causal:{excluded:true}};
   assert.equal(new Set(REVIEWERS.map(r=>JSON.stringify(packet(t,r,base)))).size,1);
+});
+
+test('scheduled no-new-task receipts are immutable, indexed and independent of GET time',async()=>{
+  const a=await app();try{
+    for(const _ of ROLES)await a.invoke();
+    const before=(await a.db.prepare('SELECT * FROM outcomes ORDER BY reservation_id').all()).results;
+    const result=await a.mf.dispatchFetch('http://local/test/scheduled');assert.equal((await result.json()).state,'no_new_task');
+    const receipt=await a.db.prepare('SELECT * FROM cron_events').first();
+    assert.equal(receipt.scheduled_at,'2026-11-30T12:00:00.000Z');assert.equal(receipt.started_at,'2026-11-30T12:00:01.000Z');assert.equal(receipt.finished_at,'2026-11-30T12:00:02.000Z');
+    assert.equal(receipt.state,'no_new_task');assert.equal(receipt.role,null);assert.equal(receipt.ai_called,0);assert.equal(receipt.sanitized_error,null);
+    for(let i=0;i<2;i++){
+      const response=await a.mf.dispatchFetch('http://local/status');const data=await response.json();
+      assert.equal(data.last_automatic_check.id,receipt.id);assert.equal(data.last_automatic_check.finished_at,receipt.finished_at);assert.equal(data.last_automatic_check.ai_called,false);
+      assert.notEqual(data.checked_at_utc,receipt.finished_at);
+    }
+    await a.mf.dispatchFetch('http://local/');assert.equal(await count(a.db,'cron_events'),1);assert.equal(await count(a.db,'mock_step_calls'),1);assert.equal(await count(a.db,'mock_calls'),8);
+    assert.deepEqual((await a.db.prepare('SELECT * FROM outcomes ORDER BY reservation_id').all()).results,before);
+    await assert.rejects(a.db.prepare("UPDATE cron_events SET state='changed'").run());await assert.rejects(a.db.prepare('DELETE FROM cron_events').run());
+    await assert.rejects(a.db.prepare('INSERT OR REPLACE INTO cron_events SELECT * FROM cron_events').run());
+    const query=(await a.db.prepare('EXPLAIN QUERY PLAN SELECT id FROM cron_events ORDER BY finished_at DESC,id DESC LIMIT 1').all()).results;
+    assert.ok(query.some(row=>row.detail.includes('cron_events_latest')));
+  }finally{await a.close();}
+});
+test('scheduled step exception gets one sanitized durable receipt without retry',async()=>{
+  const a=await app();try{
+    const response=await a.mf.dispatchFetch('http://local/test/scheduled?mode=handler_error');assert.equal(response.status,500);
+    const receipt=await a.db.prepare('SELECT * FROM cron_events').first();
+    assert.equal(receipt.state,'handler_error');assert.equal(receipt.sanitized_error,'StepExecutionError');assert.equal(receipt.ai_called,0);assert.equal(receipt.role,null);
+    const status=await (await a.mf.dispatchFetch('http://local/status')).json();assert.equal(status.last_automatic_check.id,receipt.id);assert.ok(!JSON.stringify(status).includes('fixture-private-value'));
+    assert.equal(await count(a.db,'mock_step_calls'),1);assert.equal(await count(a.db,'jobs'),0);assert.equal(await count(a.db,'mock_calls'),0);assert.equal(await count(a.db,'cron_events'),1);
+  }finally{await a.close();}
+});
+test('scheduled receipt preserves the actual AI attempt when outcome persistence fails',async()=>{
+  const a=await app();try{
+    const response=await a.mf.dispatchFetch('http://local/test/scheduled?mode=outcome_persistence_error');assert.equal(response.status,500);
+    const receipt=await a.db.prepare('SELECT * FROM cron_events').first();
+    assert.equal(receipt.state,'handler_error');assert.equal(receipt.sanitized_error,'OutcomeNotConfirmedPersisted');assert.equal(receipt.ai_called,1);assert.equal(receipt.role,'planner');
+    assert.equal(await count(a.db,'mock_step_calls'),1);assert.equal(await count(a.db,'mock_calls'),1);assert.equal(await count(a.db,'jobs'),1);assert.equal(await count(a.db,'outcomes'),0);
+    await a.invoke();await a.mf.dispatchFetch('http://local/status');
+    assert.equal(await count(a.db,'mock_calls'),1);assert.equal(await count(a.db,'cron_events'),1);
+  }finally{await a.close();}
 });
