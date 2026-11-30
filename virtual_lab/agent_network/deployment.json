@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "stage": "v51",
-  "status": "deployed_first_llm_cycle_verified",
-  "checked_at_utc": "2026-11-30T20:09:05.420436+00:00",
+  "status": "deployed_redirect_fix_manual_smoke_verified",
+  "checked_at_utc": "2026-11-30T20:43:34.310648+00:00",
   "cloudflare_account_id": "86cc9e06251a8de0dafcd2e327218883",
   "cloudflare_account_name": "EVAR Research Free",
   "workers_plan_observed": "Free",
@@ -41,7 +41,7 @@
     {
       "step": "worker_deploy",
       "error": "No access to specified deployments resource",
-      "resolution": "Awaiting explicit permission for workers_scripts:write; no bypass or resource upload attempted"
+      "resolution": "User explicitly approved workers_scripts:write for EVAR Research Free; subsequent deployment succeeded"
     },
     {
       "step": "admin_secret_initial_install",
@@ -51,7 +51,7 @@
     {
       "step": "first_https_status",
       "error": "TLS handshake failure while new workers.dev address activating",
-      "resolution": "TLS verification retained; API confirms subdomain enabled and cron installed; live HTTP verification pending"
+      "resolution": "After subdomain activation, live HTTPS and authenticated metadata path succeeded with TLS verification retained"
     }
   ],
   "metadata_query_owner": "existing_github_v50_only",
@@ -69,7 +69,7 @@
   "first_cycle_task_status": "draft_for_review",
   "first_cycle_technical_audit": "passed",
   "first_cycle_content_review": "requires_revision_not_accepted",
-  "first_scheduled_event_verified": false,
+  "first_scheduled_event_verified": true,
   "model_candidate": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
   "notes": [
     "8 real model attempts, no retries or fallback",
@@ -77,5 +77,52 @@
     "Technical audit does not validate scientific prose or automatic cron execution",
     "First M2 draft requires revision; non-significant change is not an adequate falsifier or equivalence claim",
     "No new PubMed request, medical dataset analysis, simulation, model training or clinical cause confirmation"
-  ]
+  ],
+  "source_commit": "7d7637293c3e6c36c0fe2ca357035efb88e4feae",
+  "main_merge_commit": "c83d80993f690ffd7e656e2d34fba9c7f473eb83",
+  "pull_request_merged": true,
+  "post_merge_ci_run_id": 46503435965,
+  "post_merge_ci_result": "success",
+  "admin_secret_initial_rejection_resolved_by_explicit_consent": true,
+  "merge_initial_rejection_resolved_by_explicit_consent": true,
+  "cron_journal_installed": true,
+  "runtime_source_commit": "d8fb1f498ca6b0f6f8cddb1a1032ab8e42ab51a6",
+  "runtime_source_branch": "codex/evar-cron-receipts-v51",
+  "runtime_pull_request": "https://github.com/dawid4310-ai/DAWID/pull/2",
+  "runtime_pull_request_merged": false,
+  "cloudflare_version_id": "af420711-dfbf-4b65-a48a-a735b19bb6e0",
+  "latest_development_ci_run_id": 46505085511,
+  "latest_development_ci_result": "success",
+  "program_test_count": 37,
+  "first_scheduled_event": {
+    "id": "95d4e1d5-45fb-49da-9168-42bf1ecfbd72",
+    "scheduled_at": "2026-11-30T20:30:38.000Z",
+    "started_at": "2026-11-30T20:30:39.728Z",
+    "finished_at": "2026-11-30T20:30:40.222Z",
+    "state": "handler_error",
+    "role": null,
+    "ai_called": false,
+    "sanitized_error": "StepExecutionError"
+  },
+  "scheduled_health": "failed_before_ai_missing_fetch_redirect_error_flag",
+  "schedule_healthy_execution_verified": false,
+  "strict_redirect_flag_enabled": true,
+  "production_metadata_path_smoke_verified": true,
+  "production_smoke_state": "no_new_task",
+  "production_smoke_ai_called": false,
+  "local_emulator_positive_redirect_test": "explicit_skip_public_workerd27_and29_unsupported",
+  "program_tests_skipped": 1,
+  "final_local_worker_tests": {
+    "total": 22,
+    "pass": 21,
+    "fail": 0,
+    "skip": 1,
+    "skip_reason": "public native Workerd27/29 rejects fetch_redirect_error before startup"
+  },
+  "final_local_python_tests": {
+    "pass": 16,
+    "fail": 0
+  },
+  "runtime_config_patch": "fetch_redirect_error added to wrangler.jsonc; strict redirect:error retained",
+  "config_and_regression_pull_request": "https://github.com/dawid4310-ai/DAWID/pull/2"
 }
