@@ -1,19 +1,81 @@
 {
   "schema_version": 1,
   "stage": "v51",
-  "status": "prepared_awaiting_cloudflare_sign_in",
-  "cloud_execution_verified": false,
-  "actual_llm_calls": 0,
+  "status": "deployed_first_llm_cycle_verified",
+  "checked_at_utc": "2026-11-30T20:09:05.420436+00:00",
+  "cloudflare_account_id": "86cc9e06251a8de0dafcd2e327218883",
+  "cloudflare_account_name": "EVAR Research Free",
+  "workers_plan_observed": "Free",
+  "plan_verified_free": true,
   "monthly_budget_usd": 0,
+  "account_created": true,
+  "existing_paid_account_changed": false,
+  "billing_permission": false,
+  "d1_database_id": "fe7a96c2-cd40-4cab-b33d-bbec5cfc2556",
+  "d1_schema_applied": true,
+  "d1_schema_queries": 14,
+  "d1_schema_rows_read": 5,
+  "d1_schema_rows_written": 25,
+  "d1_size_bytes": 61440,
+  "worker_deployed": true,
+  "cloud_execution_verified": true,
+  "actual_llm_calls": 8,
   "roles": 8,
-  "model_candidate": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-  "plan_verified_free": false,
-  "account_changes": false,
-  "scientific_cause_confirmed": false,
   "source_gate_open": false,
+  "scientific_cause_confirmed": false,
+  "permission_pending": null,
+  "approved_scopes": [
+    "account:read",
+    "user:read",
+    "workers:write",
+    "workers_scripts:write",
+    "d1:write",
+    "ai:write"
+  ],
+  "failures_preserved": [
+    {
+      "step": "d1_initial_create",
+      "error": "Authentication error 10000; original OAuth did not include new account",
+      "resolution": "Renewed approved scopes limited to EVAR Research Free; subsequent D1 creation and schema succeeded"
+    },
+    {
+      "step": "worker_deploy",
+      "error": "No access to specified deployments resource",
+      "resolution": "Awaiting explicit permission for workers_scripts:write; no bypass or resource upload attempted"
+    },
+    {
+      "step": "admin_secret_initial_install",
+      "error": "Automatic approval review required explicit consent for transmission of this newly generated credential",
+      "resolution": "User explicitly approved only EVAR Research Free; subsequent secret installation succeeded, value never displayed/published"
+    },
+    {
+      "step": "first_https_status",
+      "error": "TLS handshake failure while new workers.dev address activating",
+      "resolution": "TLS verification retained; API confirms subdomain enabled and cron installed; live HTTP verification pending"
+    }
+  ],
   "metadata_query_owner": "existing_github_v50_only",
   "next_pubmed_date_local": "2026-12-02",
-  "first_task": "m2-measurement-register-software-contract-v1",
-  "automatic_code_changes": false,
-  "observed_limit": "Existing Cloudflare OAuth expired; authentication required before plan verification/deploy"
+  "source_branch": "codex/evar-agent-network-v51",
+  "source_commit_before_account_config": "105977c6f9ce6dd10dde3c8aa9df7bfa52811bb0",
+  "pull_request": "https://github.com/dawid4310-ai/DAWID/pull/1",
+  "admin_secret_installed": true,
+  "admin_secret_explicit_consent": true,
+  "cloud_url": "https://evar-agent-network.evar-agent-network-worker.workers.dev",
+  "cron": "*/30 * * * *",
+  "initial_version_id": "1eb8d3ad-98cf-41c5-b5ac-8a8b816170f0",
+  "deployed_at_utc": "2026-11-30T20:00:43.256669Z",
+  "calls_completed": 8,
+  "first_cycle_task_status": "draft_for_review",
+  "first_cycle_technical_audit": "passed",
+  "first_cycle_content_review": "requires_revision_not_accepted",
+  "first_scheduled_event_verified": false,
+  "model_candidate": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+  "notes": [
+    "8 real model attempts, no retries or fallback",
+    "All three reviewer packets identical; same model can share errors",
+    "Technical audit does not validate scientific prose or automatic cron execution",
+    "First M2 draft requires revision; non-significant change is not an adequate falsifier or equivalence claim",
+    "No new PubMed request, medical dataset analysis, simulation, model training or clinical cause confirmation"
+  ]
 }

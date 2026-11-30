@@ -1,4 +1,13 @@
-# EVAR — sieć agentów Cloudflare, pakiet do oceny
+# EVAR — sieć agentów Cloudflare
+
+## Stan wdrożenia 30.11.2026
+
+Program wdrożono w osobnym obszarze **EVAR Research Free**, po potwierdzeniu Free $0 Current plan. [Panel zespołu](https://evar-agent-network.evar-agent-network-worker.workers.dev/). D1 ma zastosowany schemat, harmonogram sprawdza kolejkę co30min. Klucz administracyjny jest wCloudflare, bez publikacji wartości. Zgody na zakresy i klucz udzielono jawnie; rozliczenia nie są objęte uprawnieniami. Pierwszy rzeczywisty cykl8ról został wykonany i zapisany; audyt techniczny przeszedł. Ocena merytoryczna odrzuciła szkicM2 jako gotową specyfikację: wymaga konkretnych jednostek i kontrastów oraz rozdzielenia falsyfikatora od nierozstrzygającego ns. Szczegóły w `virtual_lab/agent_network/deployment.json` i `FIRST_CYCLE_REVIEW_PL.md`. HTTPS działa z weryfikacjąTLS. Pierwsze automatyczne zdarzeniecron jeszcze nieweryfikowane.
+
+PlanFree jest granicą finansową: bez upgrade, karty lub płatnego fallback. Po wyczerpaniu przydziału wstrzymanie. Konfiguracja przypina wyłącznie nowe konto; istniejące Paid niezmienione. Nie gwarantujemy punktualnych zdarzeń ani bezprzerwowej dostępności dostawcy.
+
+## Historia przygotowania pakietu
+
 
 **Nie wdrożono tej usługi. Rzeczywiste wywołania modelu:0.** Pakiet zawiera działający lokalnie test orkiestracji i trwałego D1 z atrapąAI. Zdalna autoryzacja/wdrożenie i kontrola planu konta pozostają niewykonane. `FREE_PLAN_VERIFIED=false` blokuje wszystkie rezerwacje/inferencję.
 

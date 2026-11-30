@@ -35,6 +35,11 @@
       "url": "https://developers.cloudflare.com/workers/best-practices/",
       "scope": "Worker implementation patterns",
       "access": "HTML"
+    },
+    {
+      "url": "https://developers.cloudflare.com/workers/authorization/workers/",
+      "scope": "Script deployment permissions and role boundary; account permissions do not prove zero-cost plan",
+      "access": "Official HTML and installed Wrangler4.169.1 scope descriptions, read2026-11-30"
     }
   ],
   "medical_sources_read": 0,

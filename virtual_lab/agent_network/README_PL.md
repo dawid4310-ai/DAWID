@@ -1,5 +1,7 @@
 # EVAR — zespół agentów v51
 
+[Otwórz działający panel w chmurze](https://evar-agent-network.evar-agent-network-worker.workers.dev/). Osobny WorkersFree/D1,8rzeczywistychwywołań pierwszego cyklu potwierdzono. SzkicM2 po ocenie wymaga poprawek; poprawny zapis i JSON nie walidują metod. Harmonogram ustawionyco30min, pierwszy automatycznyevent jeszcze nieweryfikowany.
+
 Zespół rozwija projekt badawczy: porządkuje dostarczone publiczne materiały, planuje pomiary, krytykuje wnioski i proponuje poprawki programu. Nadal nie ustalono przyczyny klinicznej przecieków.
 
 ## Role i przepływ
