@@ -1,0 +1,56 @@
+{
+  "database": "pubmed",
+  "endpoint": "esearch",
+  "ok": true,
+  "source": "ncbi-pubmed-bibliographic-metadata",
+  "sources": [
+    {
+      "kind": "metadata_lookup",
+      "supports_claim": false,
+      "title": "NCBI PubMed bibliographic metadata",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=%28%28EVAR%5BTitle%2FAbstract%5D+OR+%22endovascular+aneurysm+repair%22%5BTitle%2FAbstract%5D+OR+endoleak%2A%5BTitle%2FAbstract%5D+OR+%22aneurysm+sac%22%5BTitle%2FAbstract%5D%29+OR+%28%28%22indoxyl+sulfate%22%5BTitle%2FAbstract%5D+OR+%22indoxyl+sulphate%22%5BTitle%2FAbstract%5D+OR+indoxylsulfate%5BTitle%2FAbstract%5D+OR+indoxylsulphate%5BTitle%2FAbstract%5D+OR+indican%5BTitle%2FAbstract%5D%29+AND+endothelial%5BTitle%2FAbstract%5D+AND+%28barrier%2A%5BTitle%2FAbstract%5D+OR+permeab%2A%5BTitle%2FAbstract%5D+OR+repair%2A%5BTitle%2FAbstract%5D%29%29%29+AND+%28%222026%2F11%2F24%22%5BDate+-+Entrez%5D+%3A+%222026%2F11%2F30%22%5BDate+-+Entrez%5D%29&retmode=json&retmax=30&sort=pub+date"
+    }
+  ],
+  "summary": {
+    "count": "37",
+    "idlist": [
+      "43107086",
+      "43098646",
+      "43098645",
+      "43098642",
+      "43098641",
+      "43098640",
+      "43098639",
+      "43098638",
+      "43098637",
+      "43098636",
+      "43098635",
+      "43098634",
+      "43098633",
+      "43098630",
+      "43110352",
+      "43110323",
+      "43109896",
+      "43103627",
+      "43102541",
+      "43098508",
+      "43098261",
+      "43097511",
+      "43086048",
+      "43086047",
+      "43094241",
+      "43085534",
+      "43085423",
+      "43081388",
+      "43078341",
+      "43088122"
+    ],
+    "querytranslation": "(\"EVAR\"[Title/Abstract] OR \"endovascular aneurysm repair\"[Title/Abstract] OR \"endoleak*\"[Title/Abstract] OR \"aneurysm sac\"[Title/Abstract] OR ((\"indoxyl sulfate\"[Title/Abstract] OR \"indoxyl sulphate\"[Title/Abstract] OR \"indoxylsulfate\"[Title/Abstract] OR \"indoxylsulphate\"[Title/Abstract] OR \"indican\"[Title/Abstract]) AND \"endothelial\"[Title/Abstract] AND (\"barrier*\"[Title/Abstract] OR \"permeab*\"[Title/Abstract] OR \"repair*\"[Title/Abstract]))) AND 2026/11/24:2026/11/30[Date - Entry]",
+    "retmax": "30",
+    "retstart": "0",
+    "translationset": []
+  },
+  "warnings": [
+    "Titles and identifiers only; no article review or causal evidence."
+  ]
+}
