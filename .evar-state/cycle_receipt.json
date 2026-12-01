@@ -3,16 +3,24 @@
   "clinical_cause_confirmed": false,
   "exit_code": 0,
   "failure_kind": null,
-  "finished_at_utc": "2026-12-01T04:41:55.059728+00:00",
+  "finished_at_utc": "2026-12-01T23:50:21.229279+00:00",
   "no_network": false,
   "persisted_files": [
     "cloud_event_state.json",
+    "incoming/pubmed_20261201T235015859013Z.json",
     "state/deployment.json",
     "state/health.json",
     "state/latest.json",
+    "state/metadata/20261201T235015859013Z/PLAN.json",
+    "state/metadata/20261201T235015859013Z/duplicate_check.json",
+    "state/metadata/20261201T235015859013Z/esearch_response.json",
+    "state/metadata/20261201T235015859013Z/esummary_request.json",
+    "state/metadata/20261201T235015859013Z/esummary_response.json",
+    "state/metadata/20261201T235015859013Z/pmid_duplicate_check.json",
+    "state/metadata/20261201T235015859013Z/result.json",
     "state/metadata_monitor.json",
     "state/worker.json"
   ],
   "schema_version": 1,
-  "started_at_utc": "2026-12-01T04:41:54.838994+00:00"
+  "started_at_utc": "2026-12-01T23:50:15.684901+00:00"
 }

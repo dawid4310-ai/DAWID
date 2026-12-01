@@ -1,0 +1,778 @@
+{
+  "database": "pubmed",
+  "endpoint": "esummary",
+  "ok": true,
+  "source": "ncbi-pubmed-bibliographic-metadata",
+  "sources": [
+    {
+      "kind": "metadata_lookup",
+      "supports_claim": false,
+      "title": "NCBI PubMed bibliographic metadata",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&id=43107086%2C43098646%2C43098645%2C43098642%2C43098641%2C43098640%2C43098639%2C43098638%2C43098637%2C43098636%2C43098635%2C43098634%2C43098633%2C43098630%2C43110352%2C43110323%2C43109896%2C43103627%2C43102541%2C43098508%2C43098261%2C43097511%2C43086048%2C43086047%2C43094241%2C43085534%2C43085423%2C43081388%2C43078341%2C43088122&retmode=json"
+    }
+  ],
+  "summary": {
+    "43078341": {
+      "articleids": [
+        {
+          "idtype": "pubmed",
+          "idtypen": 1,
+          "value": "43078341"
+        },
+        {
+          "idtype": "doi",
+          "idtypen": 3,
+          "value": "10.1016/j.avsg.2026.11.010"
+        },
+        {
+          "idtype": "pii",
+          "idtypen": 4,
+          "value": "S0890-5096(26)00820-4"
+        }
+      ],
+      "pubdate": "2026 Nov 24",
+      "pubtype": [
+        "Journal Article"
+      ],
+      "title": "Impact of BeFlared Bridging Stent Graft on Fluoroscopy and Procedure Time for Fenestrated Endovascular Aneurysm Repair."
+    },
+    "43081388": {
+      "articleids": [
+        {
+          "idtype": "pubmed",
+          "idtypen": 1,
+          "value": "43081388"
+        },
+        {
+          "idtype": "doi",
+          "idtypen": 3,
+          "value": "10.65868/EKRF1849"
+        },
+        {
+          "idtype": "pii",
+          "idtypen": 4,
+          "value": "26058"
+        }
+      ],
+      "pubdate": "2026 Nov 25",
+      "pubtype": [
+        "English Abstract",
+        "Journal Article"
+      ],
+      "title": "[Complex aortic aneurysm repair using 3D-printed templates for physician-modified endografts]."
+    },
+    "43085423": {
+      "articleids": [
+        {
+          "idtype": "pubmed",
+          "idtypen": 1,
+          "value": "43085423"
+        },
+        {
+          "idtype": "doi",
+          "idtypen": 3,
+          "value": "10.1177/15385744261513613"
+        }
+      ],
+      "pubdate": "2026 Nov 25",
+      "pubtype": [
+        "Journal Article"
+      ],
+      "title": "From Bladder to Aorta: Mycobacterium bovis Endograft Infection Following Intravesical BCG Therapy."
+    },
+    "43085534": {
+      "articleids": [
+        {
+          "idtype": "pubmed",
+          "idtypen": 1,
+          "value": "43085534"
+        },
+        {
+          "idtype": "doi",
+          "idtypen": 3,
+          "value": "10.1016/j.avsg.2026.11.007"
+        },
+        {
+          "idtype": "pii",
+          "idtypen": 4,
+          "value": "S0890-5096(26)00817-4"
+        }
+      ],
+      "pubdate": "2026 Nov 25",
+      "pubtype": [
+        "Journal Article"
+      ],
+      "title": "Validation and Establishment of the Contrast Volume Prediction Model: For Optimizing Renal Efficiency in EVAR (the FORE-EVAR calculator)."
+    },
+    "43086047": {
+      "articleids": [
+        {
+          "idtype": "pubmed",
+          "idtypen": 1,
+          "value": "43086047"
+        },
+        {
+          "idtype": "doi",
+          "idtypen": 3,
+          "value": "10.3760/cma.j.cn112139-20260802-00331"
+        }
+      ],
+      "pubdate": "2026 Nov 26",
+      "pubtype": [
+        "English Abstract",
+        "Journal Article"
+      ],
+      "title": "[Interpretation of updates to the 2026 edition of the European Society for Vascular Surgery guidelines on descending thoracic and thoraco-abdominal aortic diseases]."
+    },
+    "43086048": {
+      "articleids": [
+        {
+          "idtype": "pubmed",
+          "idtypen": 1,
+          "value": "43086048"
+        },
+        {
+          "idtype": "doi",
+          "idtypen": 3,
+          "value": "10.3760/cma.j.cn112139-20260721-00318"
+        }
+      ],
+      "pubdate": "2026 Nov 26",
+      "pubtype": [
+        "English Abstract",
+        "Journal Article"
+      ],
+      "title": "[Mid-term outcomes and prognostic factors after endovascular abdominal aortic aneurysm repair in patients aged 80 years or older]."
+    },
+    "43088122": {
+      "articleids": [
+        {
+          "idtype": "pubmed",
+          "idtypen": 1,
+          "value": "43088122"
+        },
+        {
+          "idtype": "pmc",
+          "idtypen": 8,
+          "value": "PMC13799431"
+        },
+        {
+          "idtype": "pmcid",
+          "idtypen": 5,
+          "value": "pmc-id: PMC13799431;"
+        },
+        {
+          "idtype": "doi",
+          "idtypen": 3,
+          "value": "10.3390/bioengineering13111399"
+        },
+        {
+          "idtype": "pii",
+          "idtypen": 4,
+          "value": "bioengineering13111399"
+        }
+      ],
+      "pubdate": "2026 Nov 20",
+      "pubtype": [
+        "Journal Article"
+      ],
+      "title": "Hemodynamic Effects of Renal Artery Orientation and Partial Ostial Coverage After Endovascular Aneurysm Repair: A 4D Flow MRI-Informed Computational Study."
+    },
+    "43094241": {
+      "articleids": [
+        {
+          "idtype": "pubmed",
+          "idtypen": 1,
+          "value": "43094241"
+        },
+        {
+          "idtype": "doi",
+          "idtypen": 3,
+          "value": "10.1002/ccd.71065"
+        }
+      ],
+      "pubdate": "2026 Nov 25",
+      "pubtype": [
+        "Journal Article"
+      ],
+      "title": "Impact of Intravascular Ultrasound on Contrast Volume and Radiation Exposure in Endovascular Aortic Repair: A Retrospective Cohort Study."
+    },
+    "43097511": {
+      "articleids": [
+        {
+          "idtype": "pubmed",
+          "idtypen": 1,
+          "value": "43097511"
+        },
+        {
+          "idtype": "doi",
+          "idtypen": 3,
+          "value": "10.1159/000551833"
+        },
+        {
+          "idtype": "pii",
+          "idtypen": 4,
+          "value": "9135972"
+        }
+      ],
+      "pubdate": "2026 Nov 26",
+      "pubtype": [
+        "Journal Article",
+        "Comparative Study"
+      ],
+      "title": "Expression of Circulating MicroRNA before and after Abdominal Aneurysm Repair."
+    },
+    "43098261": {
+      "articleids": [
+        {
+          "idtype": "pubmed",
+          "idtypen": 1,
+          "value": "43098261"
+        },
+        {
+          "idtype": "doi",
+          "idtypen": 3,
+          "value": "10.1016/j.avsg.2026.11.028"
+        },
+        {
+          "idtype": "pii",
+          "idtypen": 4,
+          "value": "S0890-5096(26)00839-3"
+        }
+      ],
+      "pubdate": "2026 Nov 26",
+      "pubtype": [
+        "Journal Article",
+        "Review"
+      ],
+      "title": "Challenges and Management Strategies for Endovascular Repair of Infrarenal Abdominal Aortic Aneurysm in Patients with Hostile Iliac Artery Anatomy: A Literature Review."
+    },
+    "43098508": {
+      "articleids": [
+        {
+          "idtype": "pubmed",
+          "idtypen": 1,
+          "value": "43098508"
+        },
+        {
+          "idtype": "doi",
+          "idtypen": 3,
+          "value": "10.1016/j.ejvs.2026.11.044"
+        },
+        {
+          "idtype": "pii",
+          "idtypen": 4,
+          "value": "S1078-5884(26)01112-3"
+        }
+      ],
+      "pubdate": "2026 Nov 26",
+      "pubtype": [
+        "Journal Article",
+        "Review"
+      ],
+      "title": "Outcomes for Open, Endovascular, and Hybrid Treatment for Non-A Non-B Aortic Dissections: A Systematic Review and Meta-Analysis."
+    },
+    "43098630": {
+      "articleids": [
+        {
+          "idtype": "pubmed",
+          "idtypen": 1,
+          "value": "43098630"
+        },
+        {
+          "idtype": "doi",
+          "idtypen": 3,
+          "value": "10.1053/j.semvascsurg.2026.11.001"
+        },
+        {
+          "idtype": "pii",
+          "idtypen": 4,
+          "value": "S0895-7967(26)00085-2"
+        }
+      ],
+      "pubdate": "2026 Dec",
+      "pubtype": [
+        "Editorial"
+      ],
+      "title": "Aortoiliac aneurysms: Often overlooked, but never forgotten."
+    },
+    "43098633": {
+      "articleids": [
+        {
+          "idtype": "pubmed",
+          "idtypen": 1,
+          "value": "43098633"
+        },
+        {
+          "idtype": "doi",
+          "idtypen": 3,
+          "value": "10.1053/j.semvascsurg.2026.07.007"
+        },
+        {
+          "idtype": "pii",
+          "idtypen": 4,
+          "value": "S0895-7967(26)00052-9"
+        }
+      ],
+      "pubdate": "2026 Dec",
+      "pubtype": [
+        "Scoping Review",
+        "Journal Article",
+        "Review"
+      ],
+      "title": "The evidence behind centralization of aortic care: A scoping review."
+    },
+    "43098634": {
+      "articleids": [
+        {
+          "idtype": "pubmed",
+          "idtypen": 1,
+          "value": "43098634"
+        },
+        {
+          "idtype": "doi",
+          "idtypen": 3,
+          "value": "10.1053/j.semvascsurg.2026.07.011"
+        },
+        {
+          "idtype": "pii",
+          "idtypen": 4,
+          "value": "S0895-7967(26)00056-6"
+        }
+      ],
+      "pubdate": "2026 Dec",
+      "pubtype": [
+        "Journal Article",
+        "Review"
+      ],
+      "title": "Open versus endovascular repair of infrarenal aortic aneurysms: What is the most recent evidence?"
+    },
+    "43098635": {
+      "articleids": [
+        {
+          "idtype": "pubmed",
+          "idtypen": 1,
+          "value": "43098635"
+        },
+        {
+          "idtype": "doi",
+          "idtypen": 3,
+          "value": "10.1053/j.semvascsurg.2026.06.005"
+        },
+        {
+          "idtype": "pii",
+          "idtypen": 4,
+          "value": "S0895-7967(26)00043-8"
+        }
+      ],
+      "pubdate": "2026 Dec",
+      "pubtype": [
+        "Journal Article",
+        "Review"
+      ],
+      "title": "Racial and sex-based disparities in aortoiliac aneurysm repairs and trials."
+    },
+    "43098636": {
+      "articleids": [
+        {
+          "idtype": "pubmed",
+          "idtypen": 1,
+          "value": "43098636"
+        },
+        {
+          "idtype": "doi",
+          "idtypen": 3,
+          "value": "10.1053/j.semvascsurg.2026.07.006"
+        },
+        {
+          "idtype": "pii",
+          "idtypen": 4,
+          "value": "S0895-7967(26)00051-7"
+        }
+      ],
+      "pubdate": "2026 Dec",
+      "pubtype": [
+        "Journal Article",
+        "Review"
+      ],
+      "title": "Active aneurysm sac management at time of implant."
+    },
+    "43098637": {
+      "articleids": [
+        {
+          "idtype": "pubmed",
+          "idtypen": 1,
+          "value": "43098637"
+        },
+        {
+          "idtype": "doi",
+          "idtypen": 3,
+          "value": "10.1053/j.semvascsurg.2026.09.008"
+        },
+        {
+          "idtype": "pii",
+          "idtypen": 4,
+          "value": "S0895-7967(26)00080-3"
+        }
+      ],
+      "pubdate": "2026 Dec",
+      "pubtype": [
+        "Journal Article",
+        "Review"
+      ],
+      "title": "Contemporary endovascular management of iliac artery aneurysms: Bell-bottom, internal iliac exclusion, and branch preservation techniques."
+    },
+    "43098638": {
+      "articleids": [
+        {
+          "idtype": "pubmed",
+          "idtypen": 1,
+          "value": "43098638"
+        },
+        {
+          "idtype": "doi",
+          "idtypen": 3,
+          "value": "10.1053/j.semvascsurg.2026.07.005"
+        },
+        {
+          "idtype": "pii",
+          "idtypen": 4,
+          "value": "S0895-7967(26)00050-5"
+        }
+      ],
+      "pubdate": "2026 Dec",
+      "pubtype": [
+        "Journal Article",
+        "Review"
+      ],
+      "title": "Compliance with follow-up after endovascular aneurysm repair."
+    },
+    "43098639": {
+      "articleids": [
+        {
+          "idtype": "pubmed",
+          "idtypen": 1,
+          "value": "43098639"
+        },
+        {
+          "idtype": "mid",
+          "idtypen": 8,
+          "value": "NIHMS2167075"
+        },
+        {
+          "idtype": "pmc",
+          "idtypen": 8,
+          "value": "PMC13812648"
+        },
+        {
+          "idtype": "pmcid",
+          "idtypen": 5,
+          "value": "pmc-id: PMC13812648;manuscript-id: NIHMS2167075;"
+        },
+        {
+          "idtype": "doi",
+          "idtypen": 3,
+          "value": "10.1053/j.semvascsurg.2026.03.006"
+        },
+        {
+          "idtype": "pii",
+          "idtypen": 4,
+          "value": "S0895-7967(26)00025-6"
+        }
+      ],
+      "pubdate": "2026 Dec",
+      "pubtype": [
+        "Journal Article",
+        "Multicenter Study"
+      ],
+      "title": "Medicare claims data accurately identify reinterventions following endovascular AAA repair."
+    },
+    "43098640": {
+      "articleids": [
+        {
+          "idtype": "pubmed",
+          "idtypen": 1,
+          "value": "43098640"
+        },
+        {
+          "idtype": "doi",
+          "idtypen": 3,
+          "value": "10.1053/j.semvascsurg.2026.07.001"
+        },
+        {
+          "idtype": "pii",
+          "idtypen": 4,
+          "value": "S0895-7967(26)00046-3"
+        }
+      ],
+      "pubdate": "2026 Dec",
+      "pubtype": [
+        "Journal Article",
+        "Review"
+      ],
+      "title": "Reintervention after endovascular infrarenal aortic aneurysm repair: Outcomes and implications for long-term success."
+    },
+    "43098641": {
+      "articleids": [
+        {
+          "idtype": "pubmed",
+          "idtypen": 1,
+          "value": "43098641"
+        },
+        {
+          "idtype": "doi",
+          "idtypen": 3,
+          "value": "10.1053/j.semvascsurg.2026.07.002"
+        },
+        {
+          "idtype": "pii",
+          "idtypen": 4,
+          "value": "S0895-7967(26)00047-5"
+        }
+      ],
+      "pubdate": "2026 Dec",
+      "pubtype": [
+        "Journal Article"
+      ],
+      "title": "Challenges and new insights on estimating the effect of reintervention after EVAR."
+    },
+    "43098642": {
+      "articleids": [
+        {
+          "idtype": "pubmed",
+          "idtypen": 1,
+          "value": "43098642"
+        },
+        {
+          "idtype": "doi",
+          "idtypen": 3,
+          "value": "10.1053/j.semvascsurg.2026.06.006"
+        },
+        {
+          "idtype": "pii",
+          "idtypen": 4,
+          "value": "S0895-7967(26)00042-6"
+        }
+      ],
+      "pubdate": "2026 Dec",
+      "pubtype": [
+        "Journal Article",
+        "Review"
+      ],
+      "title": "Conversion to open repair: Epidemiology, strategies, and outcomes."
+    },
+    "43098645": {
+      "articleids": [
+        {
+          "idtype": "pubmed",
+          "idtypen": 1,
+          "value": "43098645"
+        },
+        {
+          "idtype": "doi",
+          "idtypen": 3,
+          "value": "10.1053/j.semvascsurg.2026.09.002"
+        },
+        {
+          "idtype": "pii",
+          "idtypen": 4,
+          "value": "S0895-7967(26)00074-8"
+        }
+      ],
+      "pubdate": "2026 Dec",
+      "pubtype": [
+        "Journal Article",
+        "Review"
+      ],
+      "title": "Future directions in aorto-iliac aneurysm repair and integration of artificial intelligence."
+    },
+    "43098646": {
+      "articleids": [
+        {
+          "idtype": "pubmed",
+          "idtypen": 1,
+          "value": "43098646"
+        },
+        {
+          "idtype": "doi",
+          "idtypen": 3,
+          "value": "10.1053/j.semvascsurg.2026.11.002"
+        },
+        {
+          "idtype": "pii",
+          "idtypen": 4,
+          "value": "S0895-7967(26)00086-4"
+        }
+      ],
+      "pubdate": "2026 Dec",
+      "pubtype": [
+        "Journal Article",
+        "Consensus Statement",
+        "Comparative Study"
+      ],
+      "title": "A trans-Atlantic, expert-based Delphi consensus document on the management of patients with abdominal aortic aneurysms."
+    },
+    "43102541": {
+      "articleids": [
+        {
+          "idtype": "pubmed",
+          "idtypen": 1,
+          "value": "43102541"
+        },
+        {
+          "idtype": "pmc",
+          "idtypen": 8,
+          "value": "PMC13815117"
+        },
+        {
+          "idtype": "pmcid",
+          "idtypen": 5,
+          "value": "pmc-id: PMC13815117;"
+        },
+        {
+          "idtype": "doi",
+          "idtypen": 3,
+          "value": "10.1186/s42155-026-00809-1"
+        },
+        {
+          "idtype": "pii",
+          "idtypen": 4,
+          "value": "10.1186/s42155-026-00809-1"
+        }
+      ],
+      "pubdate": "2026 Nov 27",
+      "pubtype": [
+        "Journal Article"
+      ],
+      "title": "Intraoperative aneurysm sac embolization using an N-butyl-2-cyanoacrylate-Lipiodol-ethanol mixture during emergency endovascular repair of ruptured abdominal aortic aneurysm: initial clinical experience."
+    },
+    "43103627": {
+      "articleids": [
+        {
+          "idtype": "pubmed",
+          "idtypen": 1,
+          "value": "43103627"
+        },
+        {
+          "idtype": "doi",
+          "idtypen": 3,
+          "value": "10.1016/j.avsg.2026.11.008"
+        },
+        {
+          "idtype": "pii",
+          "idtypen": 4,
+          "value": "S0890-5096(26)00818-6"
+        }
+      ],
+      "pubdate": "2026 Nov 27",
+      "pubtype": [
+        "Journal Article"
+      ],
+      "title": "Long-Term Durability and Outcomes of Thoracic Endovascular Aortic Repair for Blunt Thoracic Aortic Injury: A Single-Institution Experience with Extended Radiographic Follow-Up."
+    },
+    "43107086": {
+      "articleids": [
+        {
+          "idtype": "pubmed",
+          "idtypen": 1,
+          "value": "43107086"
+        },
+        {
+          "idtype": "pmc",
+          "idtypen": 8,
+          "value": "PMC13815364"
+        },
+        {
+          "idtype": "pmcid",
+          "idtypen": 5,
+          "value": "pmc-id: PMC13815364;"
+        },
+        {
+          "idtype": "doi",
+          "idtypen": 3,
+          "value": "10.1016/j.jvscit.2026.102556"
+        },
+        {
+          "idtype": "pii",
+          "idtypen": 4,
+          "value": "S2468-4287(26)00440-5"
+        }
+      ],
+      "pubdate": "2027 Feb",
+      "pubtype": [
+        "Journal Article"
+      ],
+      "title": "Physician-modified endografts for type B aortic dissection with insufficient proximal landing zone."
+    },
+    "43109896": {
+      "articleids": [
+        {
+          "idtype": "pubmed",
+          "idtypen": 1,
+          "value": "43109896"
+        },
+        {
+          "idtype": "doi",
+          "idtypen": 3,
+          "value": "10.1177/15266028261509157"
+        }
+      ],
+      "pubdate": "2026 Nov 30",
+      "pubtype": [
+        "Journal Article"
+      ],
+      "title": "Prognostic Value of Sealing Length and Stent Migration for Secondary Type 1 Endoleak After TEVAR for Descending Thoracic Aortic Aneurysms."
+    },
+    "43110323": {
+      "articleids": [
+        {
+          "idtype": "pubmed",
+          "idtypen": 1,
+          "value": "43110323"
+        },
+        {
+          "idtype": "doi",
+          "idtypen": 3,
+          "value": "10.1016/j.ejvs.2026.11.048"
+        },
+        {
+          "idtype": "pii",
+          "idtypen": 4,
+          "value": "S1078-5884(26)01118-4"
+        }
+      ],
+      "pubdate": "2026 Nov 30",
+      "pubtype": [
+        "Journal Article"
+      ],
+      "title": "Sex Related Outcomes after Endovascular Repair of Complex and Thoraco-abdominal Aortic Aneurysms: The SERENA Study."
+    },
+    "43110352": {
+      "articleids": [
+        {
+          "idtype": "pubmed",
+          "idtypen": 1,
+          "value": "43110352"
+        },
+        {
+          "idtype": "doi",
+          "idtypen": 3,
+          "value": "10.1016/j.avsg.2026.11.027"
+        },
+        {
+          "idtype": "pii",
+          "idtypen": 4,
+          "value": "S0890-5096(26)00838-1"
+        }
+      ],
+      "pubdate": "2026 Nov 30",
+      "pubtype": [
+        "Journal Article"
+      ],
+      "title": "The Impact of Artificial Intelligence on the Surveillance and Management of Aortic, Carotid, and Peripheral Arterial Diseases: A Systematic Review."
+    }
+  },
+  "warnings": [
+    "Titles and identifiers only; no article review or causal evidence."
+  ]
+}
