@@ -1,24 +1,7 @@
 {
   "calibration_allowed": false,
   "changed_files": [
-    "literature_v2/clinical_sources.json",
-    "literature_v2/materials_sources.json",
-    "literature_v3/manufacturing_sources.json",
-    "literature_v4/blood_models_sources.json",
-    "literature_v4/optical_sources.json",
-    "literature_v5/transport_sources.json",
-    "literature_v6/contact_mechanics_sources.json",
-    "literature_v7/sources.json",
-    "literature_v8/sources.json",
-    "literature_v46/exposure_clinical_sources.json",
-    "literature_v46/hemostasis_sources.json",
-    "literature_v46/wall_sources.json",
-    "literature_v48/sources.json",
-    "literature_v49/sources.json",
-    "continuous_evidence/hypotheses.json",
-    "continuous_evidence/active_model.json",
-    "literature_v48/measurement_gate.json",
-    "literature_v49/measurement_gate.json"
+    "continuous_evidence/incoming/pubmed_20261201T235015859013Z.json"
   ],
   "clinical_cause_confirmed": false,
   "hypotheses": [
@@ -680,9 +663,1049 @@
   "new_biological_experiments": 0,
   "new_medical_simulations": 0,
   "no_automatic_promotion": true,
-  "queue": [],
+  "queue": [
+    {
+      "aliases": [
+        "doi:10.1002/ccd.71065",
+        "pmid:43094241",
+        "title:impact of intravascular ultrasound on contrast volume and radiation exposure in endovascular aortic repair a retrospective cohort study"
+      ],
+      "calibration_allowed": false,
+      "clinical_cause_confirmed": false,
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "input_kind": "title_only",
+      "labels": [],
+      "provenance": [
+        {
+          "access": "metadata_only_unless_separately_reviewed",
+          "file": "pubmed_20261201T235015859013Z.json",
+          "row": 24
+        }
+      ],
+      "publication_date": "2026 Nov 25",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "reason": "Pełna tożsamość nierozstrzygnięta; nie uznano rekordu za nową publikację. Eksperymentalna sugestia tematu; niezweryfikowana etykieta i nie dowód przyczyny.",
+      "status": "manual_identity_review_required",
+      "suggestions": [
+        {
+          "score": 0.4033886076834643,
+          "topic": "Uszczelnienie i kontakt"
+        }
+      ],
+      "title": "Impact of Intravascular Ultrasound on Contrast Volume and Radiation Exposure in Endovascular Aortic Repair: A Retrospective Cohort Study.",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43094241/",
+      "vocabulary_coverage": 0.4166666666666667,
+      "work_id": "doi:10.1002/ccd.71065"
+    },
+    {
+      "aliases": [
+        "doi:10.1016/j.avsg.2026.11.007",
+        "pmid:43085534",
+        "title:validation and establishment of the contrast volume prediction model for optimizing renal efficiency in evar the fore evar calculator"
+      ],
+      "calibration_allowed": false,
+      "clinical_cause_confirmed": false,
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "input_kind": "title_only",
+      "labels": [],
+      "provenance": [
+        {
+          "access": "metadata_only_unless_separately_reviewed",
+          "file": "pubmed_20261201T235015859013Z.json",
+          "row": 25
+        }
+      ],
+      "publication_date": "2026 Nov 25",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "reason": "Pełna tożsamość nierozstrzygnięta; nie uznano rekordu za nową publikację. Eksperymentalna sugestia tematu; niezweryfikowana etykieta i nie dowód przyczyny.",
+      "status": "manual_identity_review_required",
+      "suggestions": [
+        {
+          "score": 0.7368359250790129,
+          "topic": "Przepływ, ciśnienie i pomiar"
+        }
+      ],
+      "title": "Validation and Establishment of the Contrast Volume Prediction Model: For Optimizing Renal Efficiency in EVAR (the FORE-EVAR calculator).",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43085534/",
+      "vocabulary_coverage": 0.25,
+      "work_id": "doi:10.1016/j.avsg.2026.11.007"
+    },
+    {
+      "aliases": [
+        "doi:10.1016/j.avsg.2026.11.008",
+        "pmid:43103627",
+        "title:long term durability and outcomes of thoracic endovascular aortic repair for blunt thoracic aortic injury a single institution experience with extended radiographic follow up"
+      ],
+      "calibration_allowed": false,
+      "clinical_cause_confirmed": false,
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "input_kind": "title_only",
+      "labels": [],
+      "provenance": [
+        {
+          "access": "metadata_only_unless_separately_reviewed",
+          "file": "pubmed_20261201T235015859013Z.json",
+          "row": 17
+        }
+      ],
+      "publication_date": "2026 Nov 27",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "reason": "Pełna tożsamość nierozstrzygnięta; nie uznano rekordu za nową publikację. Eksperymentalna sugestia tematu; niezweryfikowana etykieta i nie dowód przyczyny.",
+      "status": "manual_identity_review_required",
+      "suggestions": [
+        {
+          "score": 0.5339612582293286,
+          "topic": "Uszczelnienie i kontakt"
+        }
+      ],
+      "title": "Long-Term Durability and Outcomes of Thoracic Endovascular Aortic Repair for Blunt Thoracic Aortic Injury: A Single-Institution Experience with Extended Radiographic Follow-Up.",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43103627/",
+      "vocabulary_coverage": 0.4117647058823529,
+      "work_id": "doi:10.1016/j.avsg.2026.11.008"
+    },
+    {
+      "aliases": [
+        "doi:10.1016/j.avsg.2026.11.010",
+        "pmid:43078341",
+        "title:impact of beflared bridging stent graft on fluoroscopy and procedure time for fenestrated endovascular aneurysm repair"
+      ],
+      "calibration_allowed": false,
+      "clinical_cause_confirmed": false,
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "input_kind": "title_only",
+      "labels": [],
+      "provenance": [
+        {
+          "access": "metadata_only_unless_separately_reviewed",
+          "file": "pubmed_20261201T235015859013Z.json",
+          "row": 28
+        }
+      ],
+      "publication_date": "2026 Nov 24",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "reason": "Pełna tożsamość nierozstrzygnięta; nie uznano rekordu za nową publikację. Eksperymentalna sugestia tematu; niezweryfikowana etykieta i nie dowód przyczyny.",
+      "status": "manual_identity_review_required",
+      "suggestions": [
+        {
+          "score": 0.5097729608180771,
+          "topic": "Pokrycie i konstrukcja"
+        }
+      ],
+      "title": "Impact of BeFlared Bridging Stent Graft on Fluoroscopy and Procedure Time for Fenestrated Endovascular Aneurysm Repair.",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43078341/",
+      "vocabulary_coverage": 0.5833333333333334,
+      "work_id": "doi:10.1016/j.avsg.2026.11.010"
+    },
+    {
+      "aliases": [
+        "doi:10.1016/j.avsg.2026.11.027",
+        "pmid:43110352",
+        "title:the impact of artificial intelligence on the surveillance and management of aortic carotid and peripheral arterial diseases a systematic review"
+      ],
+      "calibration_allowed": false,
+      "clinical_cause_confirmed": false,
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "input_kind": "title_only",
+      "labels": [],
+      "provenance": [
+        {
+          "access": "metadata_only_unless_separately_reviewed",
+          "file": "pubmed_20261201T235015859013Z.json",
+          "row": 14
+        }
+      ],
+      "publication_date": "2026 Nov 30",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "reason": "Pełna tożsamość nierozstrzygnięta; nie uznano rekordu za nową publikację. Sieć nie wskazała dostatecznie wyraźnego tematu; przegląd ręczny.",
+      "status": "manual_identity_review_required",
+      "suggestions": [],
+      "title": "The Impact of Artificial Intelligence on the Surveillance and Management of Aortic, Carotid, and Peripheral Arterial Diseases: A Systematic Review.",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43110352/",
+      "vocabulary_coverage": 0.25,
+      "work_id": "doi:10.1016/j.avsg.2026.11.027"
+    },
+    {
+      "aliases": [
+        "doi:10.1016/j.avsg.2026.11.028",
+        "pmid:43098261",
+        "title:challenges and management strategies for endovascular repair of infrarenal abdominal aortic aneurysm in patients with hostile iliac artery anatomy a literature review"
+      ],
+      "calibration_allowed": false,
+      "clinical_cause_confirmed": false,
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "input_kind": "title_only",
+      "labels": [],
+      "provenance": [
+        {
+          "access": "metadata_only_unless_separately_reviewed",
+          "file": "pubmed_20261201T235015859013Z.json",
+          "row": 20
+        }
+      ],
+      "publication_date": "2026 Nov 26",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "reason": "Pełna tożsamość nierozstrzygnięta; nie uznano rekordu za nową publikację. Eksperymentalna sugestia tematu; niezweryfikowana etykieta i nie dowód przyczyny.",
+      "status": "manual_identity_review_required",
+      "suggestions": [
+        {
+          "score": 0.5397428503257761,
+          "topic": "Uszczelnienie i kontakt"
+        }
+      ],
+      "title": "Challenges and Management Strategies for Endovascular Repair of Infrarenal Abdominal Aortic Aneurysm in Patients with Hostile Iliac Artery Anatomy: A Literature Review.",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43098261/",
+      "vocabulary_coverage": 0.375,
+      "work_id": "doi:10.1016/j.avsg.2026.11.028"
+    },
+    {
+      "aliases": [
+        "doi:10.1016/j.ejvs.2026.11.044",
+        "pmid:43098508",
+        "title:outcomes for open endovascular and hybrid treatment for non a non b aortic dissections a systematic review and meta analysis"
+      ],
+      "calibration_allowed": false,
+      "clinical_cause_confirmed": false,
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "input_kind": "title_only",
+      "labels": [],
+      "provenance": [
+        {
+          "access": "metadata_only_unless_separately_reviewed",
+          "file": "pubmed_20261201T235015859013Z.json",
+          "row": 19
+        }
+      ],
+      "publication_date": "2026 Nov 26",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "reason": "Pełna tożsamość nierozstrzygnięta; nie uznano rekordu za nową publikację. Sieć nie wskazała dostatecznie wyraźnego tematu; przegląd ręczny.",
+      "status": "manual_identity_review_required",
+      "suggestions": [],
+      "title": "Outcomes for Open, Endovascular, and Hybrid Treatment for Non-A Non-B Aortic Dissections: A Systematic Review and Meta-Analysis.",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43098508/",
+      "vocabulary_coverage": 0.4166666666666667,
+      "work_id": "doi:10.1016/j.ejvs.2026.11.044"
+    },
+    {
+      "aliases": [
+        "doi:10.1016/j.ejvs.2026.11.048",
+        "pmid:43110323",
+        "title:sex related outcomes after endovascular repair of complex and thoraco abdominal aortic aneurysms the serena study"
+      ],
+      "calibration_allowed": false,
+      "clinical_cause_confirmed": false,
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "input_kind": "title_only",
+      "labels": [],
+      "provenance": [
+        {
+          "access": "metadata_only_unless_separately_reviewed",
+          "file": "pubmed_20261201T235015859013Z.json",
+          "row": 15
+        }
+      ],
+      "publication_date": "2026 Nov 30",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "reason": "Pełna tożsamość nierozstrzygnięta; nie uznano rekordu za nową publikację. Sieć nie wskazała dostatecznie wyraźnego tematu; przegląd ręczny.",
+      "status": "manual_identity_review_required",
+      "suggestions": [],
+      "title": "Sex Related Outcomes after Endovascular Repair of Complex and Thoraco-abdominal Aortic Aneurysms: The SERENA Study.",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43110323/",
+      "vocabulary_coverage": 0.5,
+      "work_id": "doi:10.1016/j.ejvs.2026.11.048"
+    },
+    {
+      "aliases": [
+        "doi:10.1016/j.jvscit.2026.102556",
+        "pmid:43107086",
+        "title:physician modified endografts for type b aortic dissection with insufficient proximal landing zone"
+      ],
+      "calibration_allowed": false,
+      "clinical_cause_confirmed": false,
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "input_kind": "title_only",
+      "labels": [],
+      "provenance": [
+        {
+          "access": "metadata_only_unless_separately_reviewed",
+          "file": "pubmed_20261201T235015859013Z.json",
+          "row": 0
+        }
+      ],
+      "publication_date": "2027 Feb",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "reason": "Pełna tożsamość nierozstrzygnięta; nie uznano rekordu za nową publikację. Sieć nie wskazała dostatecznie wyraźnego tematu; przegląd ręczny.",
+      "status": "manual_identity_review_required",
+      "suggestions": [],
+      "title": "Physician-modified endografts for type B aortic dissection with insufficient proximal landing zone.",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43107086/",
+      "vocabulary_coverage": 0.7,
+      "work_id": "doi:10.1016/j.jvscit.2026.102556"
+    },
+    {
+      "aliases": [
+        "doi:10.1053/j.semvascsurg.2026.03.006",
+        "pmid:43098639",
+        "title:medicare claims data accurately identify reinterventions following endovascular aaa repair"
+      ],
+      "calibration_allowed": false,
+      "clinical_cause_confirmed": false,
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "input_kind": "title_only",
+      "labels": [],
+      "provenance": [
+        {
+          "access": "metadata_only_unless_separately_reviewed",
+          "file": "pubmed_20261201T235015859013Z.json",
+          "row": 6
+        }
+      ],
+      "publication_date": "2026 Dec",
+      "publication_types": [
+        "Journal Article",
+        "Multicenter Study"
+      ],
+      "reason": "Pełna tożsamość nierozstrzygnięta; nie uznano rekordu za nową publikację. Sieć nie wskazała dostatecznie wyraźnego tematu; przegląd ręczny.",
+      "status": "manual_identity_review_required",
+      "suggestions": [],
+      "title": "Medicare claims data accurately identify reinterventions following endovascular AAA repair.",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43098639/",
+      "vocabulary_coverage": 0.4,
+      "work_id": "doi:10.1053/j.semvascsurg.2026.03.006"
+    },
+    {
+      "aliases": [
+        "doi:10.1053/j.semvascsurg.2026.06.005",
+        "pmid:43098635",
+        "title:racial and sex based disparities in aortoiliac aneurysm repairs and trials"
+      ],
+      "calibration_allowed": false,
+      "clinical_cause_confirmed": false,
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "input_kind": "title_only",
+      "labels": [],
+      "provenance": [
+        {
+          "access": "metadata_only_unless_separately_reviewed",
+          "file": "pubmed_20261201T235015859013Z.json",
+          "row": 10
+        }
+      ],
+      "publication_date": "2026 Dec",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "reason": "Pełna tożsamość nierozstrzygnięta; nie uznano rekordu za nową publikację. Za mało znanych słów; przegląd ręczny.",
+      "status": "manual_identity_review_required",
+      "suggestions": [],
+      "title": "Racial and sex-based disparities in aortoiliac aneurysm repairs and trials.",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43098635/",
+      "vocabulary_coverage": 0.125,
+      "work_id": "doi:10.1053/j.semvascsurg.2026.06.005"
+    },
+    {
+      "aliases": [
+        "doi:10.1053/j.semvascsurg.2026.06.006",
+        "pmid:43098642",
+        "title:conversion to open repair epidemiology strategies and outcomes"
+      ],
+      "calibration_allowed": false,
+      "clinical_cause_confirmed": false,
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "input_kind": "title_only",
+      "labels": [],
+      "provenance": [
+        {
+          "access": "metadata_only_unless_separately_reviewed",
+          "file": "pubmed_20261201T235015859013Z.json",
+          "row": 3
+        }
+      ],
+      "publication_date": "2026 Dec",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "reason": "Pełna tożsamość nierozstrzygnięta; nie uznano rekordu za nową publikację. Eksperymentalna sugestia tematu; niezweryfikowana etykieta i nie dowód przyczyny.",
+      "status": "manual_identity_review_required",
+      "suggestions": [
+        {
+          "score": 0.5713694774842261,
+          "topic": "Przepływ, ciśnienie i pomiar"
+        }
+      ],
+      "title": "Conversion to open repair: Epidemiology, strategies, and outcomes.",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43098642/",
+      "vocabulary_coverage": 0.5,
+      "work_id": "doi:10.1053/j.semvascsurg.2026.06.006"
+    },
+    {
+      "aliases": [
+        "doi:10.1053/j.semvascsurg.2026.07.001",
+        "pmid:43098640",
+        "title:reintervention after endovascular infrarenal aortic aneurysm repair outcomes and implications for long term success"
+      ],
+      "calibration_allowed": false,
+      "clinical_cause_confirmed": false,
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "input_kind": "title_only",
+      "labels": [],
+      "provenance": [
+        {
+          "access": "metadata_only_unless_separately_reviewed",
+          "file": "pubmed_20261201T235015859013Z.json",
+          "row": 5
+        }
+      ],
+      "publication_date": "2026 Dec",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "reason": "Pełna tożsamość nierozstrzygnięta; nie uznano rekordu za nową publikację. Sieć nie wskazała dostatecznie wyraźnego tematu; przegląd ręczny.",
+      "status": "manual_identity_review_required",
+      "suggestions": [],
+      "title": "Reintervention after endovascular infrarenal aortic aneurysm repair: Outcomes and implications for long-term success.",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43098640/",
+      "vocabulary_coverage": 0.5833333333333334,
+      "work_id": "doi:10.1053/j.semvascsurg.2026.07.001"
+    },
+    {
+      "aliases": [
+        "doi:10.1053/j.semvascsurg.2026.07.002",
+        "pmid:43098641",
+        "title:challenges and new insights on estimating the effect of reintervention after evar"
+      ],
+      "calibration_allowed": false,
+      "clinical_cause_confirmed": false,
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "input_kind": "title_only",
+      "labels": [],
+      "provenance": [
+        {
+          "access": "metadata_only_unless_separately_reviewed",
+          "file": "pubmed_20261201T235015859013Z.json",
+          "row": 4
+        }
+      ],
+      "publication_date": "2026 Dec",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "reason": "Pełna tożsamość nierozstrzygnięta; nie uznano rekordu za nową publikację. Eksperymentalna sugestia tematu; niezweryfikowana etykieta i nie dowód przyczyny.",
+      "status": "manual_identity_review_required",
+      "suggestions": [
+        {
+          "score": 0.8546763426685497,
+          "topic": "Przepływ, ciśnienie i pomiar"
+        }
+      ],
+      "title": "Challenges and new insights on estimating the effect of reintervention after EVAR.",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43098641/",
+      "vocabulary_coverage": 0.42857142857142855,
+      "work_id": "doi:10.1053/j.semvascsurg.2026.07.002"
+    },
+    {
+      "aliases": [
+        "doi:10.1053/j.semvascsurg.2026.07.005",
+        "pmid:43098638",
+        "title:compliance with follow up after endovascular aneurysm repair"
+      ],
+      "calibration_allowed": false,
+      "clinical_cause_confirmed": false,
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "input_kind": "title_only",
+      "labels": [],
+      "provenance": [
+        {
+          "access": "metadata_only_unless_separately_reviewed",
+          "file": "pubmed_20261201T235015859013Z.json",
+          "row": 7
+        }
+      ],
+      "publication_date": "2026 Dec",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "reason": "Pełna tożsamość nierozstrzygnięta; nie uznano rekordu za nową publikację. Sieć nie wskazała dostatecznie wyraźnego tematu; przegląd ręczny.",
+      "status": "manual_identity_review_required",
+      "suggestions": [],
+      "title": "Compliance with follow-up after endovascular aneurysm repair.",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43098638/",
+      "vocabulary_coverage": 0.5714285714285714,
+      "work_id": "doi:10.1053/j.semvascsurg.2026.07.005"
+    },
+    {
+      "aliases": [
+        "doi:10.1053/j.semvascsurg.2026.07.006",
+        "pmid:43098636",
+        "title:active aneurysm sac management at time of implant"
+      ],
+      "calibration_allowed": false,
+      "clinical_cause_confirmed": false,
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "input_kind": "title_only",
+      "labels": [],
+      "provenance": [
+        {
+          "access": "metadata_only_unless_separately_reviewed",
+          "file": "pubmed_20261201T235015859013Z.json",
+          "row": 9
+        }
+      ],
+      "publication_date": "2026 Dec",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "reason": "Pełna tożsamość nierozstrzygnięta; nie uznano rekordu za nową publikację. Eksperymentalna sugestia tematu; niezweryfikowana etykieta i nie dowód przyczyny.",
+      "status": "manual_identity_review_required",
+      "suggestions": [
+        {
+          "score": 0.3638889074473431,
+          "topic": "Przepływ, ciśnienie i pomiar"
+        }
+      ],
+      "title": "Active aneurysm sac management at time of implant.",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43098636/",
+      "vocabulary_coverage": 0.5,
+      "work_id": "doi:10.1053/j.semvascsurg.2026.07.006"
+    },
+    {
+      "aliases": [
+        "doi:10.1053/j.semvascsurg.2026.07.007",
+        "pmid:43098633",
+        "title:the evidence behind centralization of aortic care a scoping review"
+      ],
+      "calibration_allowed": false,
+      "clinical_cause_confirmed": false,
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "input_kind": "title_only",
+      "labels": [],
+      "provenance": [
+        {
+          "access": "metadata_only_unless_separately_reviewed",
+          "file": "pubmed_20261201T235015859013Z.json",
+          "row": 12
+        }
+      ],
+      "publication_date": "2026 Dec",
+      "publication_types": [
+        "Scoping Review",
+        "Journal Article",
+        "Review"
+      ],
+      "reason": "Pełna tożsamość nierozstrzygnięta; nie uznano rekordu za nową publikację. Sieć nie wskazała dostatecznie wyraźnego tematu; przegląd ręczny.",
+      "status": "manual_identity_review_required",
+      "suggestions": [],
+      "title": "The evidence behind centralization of aortic care: A scoping review.",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43098633/",
+      "vocabulary_coverage": 0.2857142857142857,
+      "work_id": "doi:10.1053/j.semvascsurg.2026.07.007"
+    },
+    {
+      "aliases": [
+        "doi:10.1053/j.semvascsurg.2026.07.011",
+        "pmid:43098634",
+        "title:open versus endovascular repair of infrarenal aortic aneurysms what is the most recent evidence"
+      ],
+      "calibration_allowed": false,
+      "clinical_cause_confirmed": false,
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "input_kind": "title_only",
+      "labels": [],
+      "provenance": [
+        {
+          "access": "metadata_only_unless_separately_reviewed",
+          "file": "pubmed_20261201T235015859013Z.json",
+          "row": 11
+        }
+      ],
+      "publication_date": "2026 Dec",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "reason": "Pełna tożsamość nierozstrzygnięta; nie uznano rekordu za nową publikację. Sieć nie wskazała dostatecznie wyraźnego tematu; przegląd ręczny.",
+      "status": "manual_identity_review_required",
+      "suggestions": [],
+      "title": "Open versus endovascular repair of infrarenal aortic aneurysms: What is the most recent evidence?",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43098634/",
+      "vocabulary_coverage": 0.45454545454545453,
+      "work_id": "doi:10.1053/j.semvascsurg.2026.07.011"
+    },
+    {
+      "aliases": [
+        "doi:10.1053/j.semvascsurg.2026.09.002",
+        "pmid:43098645",
+        "title:future directions in aorto iliac aneurysm repair and integration of artificial intelligence"
+      ],
+      "calibration_allowed": false,
+      "clinical_cause_confirmed": false,
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "input_kind": "title_only",
+      "labels": [],
+      "provenance": [
+        {
+          "access": "metadata_only_unless_separately_reviewed",
+          "file": "pubmed_20261201T235015859013Z.json",
+          "row": 2
+        }
+      ],
+      "publication_date": "2026 Dec",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "reason": "Pełna tożsamość nierozstrzygnięta; nie uznano rekordu za nową publikację. Sieć nie wskazała dostatecznie wyraźnego tematu; przegląd ręczny.",
+      "status": "manual_identity_review_required",
+      "suggestions": [],
+      "title": "Future directions in aorto-iliac aneurysm repair and integration of artificial intelligence.",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43098645/",
+      "vocabulary_coverage": 0.2222222222222222,
+      "work_id": "doi:10.1053/j.semvascsurg.2026.09.002"
+    },
+    {
+      "aliases": [
+        "doi:10.1053/j.semvascsurg.2026.09.008",
+        "pmid:43098637",
+        "title:contemporary endovascular management of iliac artery aneurysms bell bottom internal iliac exclusion and branch preservation techniques"
+      ],
+      "calibration_allowed": false,
+      "clinical_cause_confirmed": false,
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "input_kind": "title_only",
+      "labels": [],
+      "provenance": [
+        {
+          "access": "metadata_only_unless_separately_reviewed",
+          "file": "pubmed_20261201T235015859013Z.json",
+          "row": 8
+        }
+      ],
+      "publication_date": "2026 Dec",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "reason": "Pełna tożsamość nierozstrzygnięta; nie uznano rekordu za nową publikację. Sieć nie wskazała dostatecznie wyraźnego tematu; przegląd ręczny.",
+      "status": "manual_identity_review_required",
+      "suggestions": [],
+      "title": "Contemporary endovascular management of iliac artery aneurysms: Bell-bottom, internal iliac exclusion, and branch preservation techniques.",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43098637/",
+      "vocabulary_coverage": 0.15384615384615385,
+      "work_id": "doi:10.1053/j.semvascsurg.2026.09.008"
+    },
+    {
+      "aliases": [
+        "doi:10.1053/j.semvascsurg.2026.11.001",
+        "pmid:43098630",
+        "title:aortoiliac aneurysms often overlooked but never forgotten"
+      ],
+      "calibration_allowed": false,
+      "clinical_cause_confirmed": false,
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "input_kind": "title_only",
+      "labels": [],
+      "provenance": [
+        {
+          "access": "metadata_only_unless_separately_reviewed",
+          "file": "pubmed_20261201T235015859013Z.json",
+          "row": 13
+        }
+      ],
+      "publication_date": "2026 Dec",
+      "publication_types": [
+        "Editorial"
+      ],
+      "reason": "Pełna tożsamość nierozstrzygnięta; nie uznano rekordu za nową publikację. Za mało znanych słów; przegląd ręczny.",
+      "status": "manual_identity_review_required",
+      "suggestions": [],
+      "title": "Aortoiliac aneurysms: Often overlooked, but never forgotten.",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43098630/",
+      "vocabulary_coverage": 0.0,
+      "work_id": "doi:10.1053/j.semvascsurg.2026.11.001"
+    },
+    {
+      "aliases": [
+        "doi:10.1053/j.semvascsurg.2026.11.002",
+        "pmid:43098646",
+        "title:a trans atlantic expert based delphi consensus document on the management of patients with abdominal aortic aneurysms"
+      ],
+      "calibration_allowed": false,
+      "clinical_cause_confirmed": false,
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "input_kind": "title_only",
+      "labels": [],
+      "provenance": [
+        {
+          "access": "metadata_only_unless_separately_reviewed",
+          "file": "pubmed_20261201T235015859013Z.json",
+          "row": 1
+        }
+      ],
+      "publication_date": "2026 Dec",
+      "publication_types": [
+        "Journal Article",
+        "Consensus Statement",
+        "Comparative Study"
+      ],
+      "reason": "Pełna tożsamość nierozstrzygnięta; nie uznano rekordu za nową publikację. Sieć nie wskazała dostatecznie wyraźnego tematu; przegląd ręczny.",
+      "status": "manual_identity_review_required",
+      "suggestions": [],
+      "title": "A trans-Atlantic, expert-based Delphi consensus document on the management of patients with abdominal aortic aneurysms.",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43098646/",
+      "vocabulary_coverage": 0.16666666666666666,
+      "work_id": "doi:10.1053/j.semvascsurg.2026.11.002"
+    },
+    {
+      "aliases": [
+        "doi:10.1159/000551833",
+        "pmid:43097511",
+        "title:expression of circulating microrna before and after abdominal aneurysm repair"
+      ],
+      "calibration_allowed": false,
+      "clinical_cause_confirmed": false,
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "input_kind": "title_only",
+      "labels": [],
+      "provenance": [
+        {
+          "access": "metadata_only_unless_separately_reviewed",
+          "file": "pubmed_20261201T235015859013Z.json",
+          "row": 21
+        }
+      ],
+      "publication_date": "2026 Nov 26",
+      "publication_types": [
+        "Journal Article",
+        "Comparative Study"
+      ],
+      "reason": "Pełna tożsamość nierozstrzygnięta; nie uznano rekordu za nową publikację. Sieć nie wskazała dostatecznie wyraźnego tematu; przegląd ręczny.",
+      "status": "manual_identity_review_required",
+      "suggestions": [],
+      "title": "Expression of Circulating MicroRNA before and after Abdominal Aneurysm Repair.",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43097511/",
+      "vocabulary_coverage": 0.5,
+      "work_id": "doi:10.1159/000551833"
+    },
+    {
+      "aliases": [
+        "doi:10.1177/15266028261509157",
+        "pmid:43109896",
+        "title:prognostic value of sealing length and stent migration for secondary type 1 endoleak after tevar for descending thoracic aortic aneurysms"
+      ],
+      "calibration_allowed": false,
+      "clinical_cause_confirmed": false,
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "input_kind": "title_only",
+      "labels": [],
+      "provenance": [
+        {
+          "access": "metadata_only_unless_separately_reviewed",
+          "file": "pubmed_20261201T235015859013Z.json",
+          "row": 16
+        }
+      ],
+      "publication_date": "2026 Nov 30",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "reason": "Pełna tożsamość nierozstrzygnięta; nie uznano rekordu za nową publikację. Sieć nie wskazała dostatecznie wyraźnego tematu; przegląd ręczny.",
+      "status": "manual_identity_review_required",
+      "suggestions": [],
+      "title": "Prognostic Value of Sealing Length and Stent Migration for Secondary Type 1 Endoleak After TEVAR for Descending Thoracic Aortic Aneurysms.",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43109896/",
+      "vocabulary_coverage": 0.3333333333333333,
+      "work_id": "doi:10.1177/15266028261509157"
+    },
+    {
+      "aliases": [
+        "doi:10.1177/15385744261513613",
+        "pmid:43085423",
+        "title:from bladder to aorta mycobacterium bovis endograft infection following intravesical bcg therapy"
+      ],
+      "calibration_allowed": false,
+      "clinical_cause_confirmed": false,
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "input_kind": "title_only",
+      "labels": [],
+      "provenance": [
+        {
+          "access": "metadata_only_unless_separately_reviewed",
+          "file": "pubmed_20261201T235015859013Z.json",
+          "row": 26
+        }
+      ],
+      "publication_date": "2026 Nov 25",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "reason": "Pełna tożsamość nierozstrzygnięta; nie uznano rekordu za nową publikację. Za mało znanych słów; przegląd ręczny.",
+      "status": "manual_identity_review_required",
+      "suggestions": [],
+      "title": "From Bladder to Aorta: Mycobacterium bovis Endograft Infection Following Intravesical BCG Therapy.",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43085423/",
+      "vocabulary_coverage": 0.1,
+      "work_id": "doi:10.1177/15385744261513613"
+    },
+    {
+      "aliases": [
+        "doi:10.1186/s42155-026-00809-1",
+        "pmid:43102541",
+        "title:intraoperative aneurysm sac embolization using an n butyl 2 cyanoacrylate lipiodol ethanol mixture during emergency endovascular repair of ruptured abdominal aortic aneurysm initial clinical experience"
+      ],
+      "calibration_allowed": false,
+      "clinical_cause_confirmed": false,
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "input_kind": "title_only",
+      "labels": [],
+      "provenance": [
+        {
+          "access": "metadata_only_unless_separately_reviewed",
+          "file": "pubmed_20261201T235015859013Z.json",
+          "row": 18
+        }
+      ],
+      "publication_date": "2026 Nov 27",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "reason": "Pełna tożsamość nierozstrzygnięta; nie uznano rekordu za nową publikację. Eksperymentalna sugestia tematu; niezweryfikowana etykieta i nie dowód przyczyny.",
+      "status": "manual_identity_review_required",
+      "suggestions": [
+        {
+          "score": 0.4114394334576355,
+          "topic": "Uszczelnienie i kontakt"
+        }
+      ],
+      "title": "Intraoperative aneurysm sac embolization using an N-butyl-2-cyanoacrylate-Lipiodol-ethanol mixture during emergency endovascular repair of ruptured abdominal aortic aneurysm: initial clinical experience.",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43102541/",
+      "vocabulary_coverage": 0.3684210526315789,
+      "work_id": "doi:10.1186/s42155-026-00809-1"
+    },
+    {
+      "aliases": [
+        "doi:10.3390/bioengineering13111399",
+        "pmid:43088122",
+        "title:hemodynamic effects of renal artery orientation and partial ostial coverage after endovascular aneurysm repair a 4d flow mri informed computational study"
+      ],
+      "calibration_allowed": false,
+      "clinical_cause_confirmed": false,
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "input_kind": "title_only",
+      "labels": [],
+      "provenance": [
+        {
+          "access": "metadata_only_unless_separately_reviewed",
+          "file": "pubmed_20261201T235015859013Z.json",
+          "row": 29
+        }
+      ],
+      "publication_date": "2026 Nov 20",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "reason": "Pełna tożsamość nierozstrzygnięta; nie uznano rekordu za nową publikację. Sieć nie wskazała dostatecznie wyraźnego tematu; przegląd ręczny.",
+      "status": "manual_identity_review_required",
+      "suggestions": [],
+      "title": "Hemodynamic Effects of Renal Artery Orientation and Partial Ostial Coverage After Endovascular Aneurysm Repair: A 4D Flow MRI-Informed Computational Study.",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43088122/",
+      "vocabulary_coverage": 0.375,
+      "work_id": "doi:10.3390/bioengineering13111399"
+    },
+    {
+      "aliases": [
+        "doi:10.3760/cma.j.cn112139-20260721-00318",
+        "pmid:43086048",
+        "title:mid term outcomes and prognostic factors after endovascular abdominal aortic aneurysm repair in patients aged 80 years or older"
+      ],
+      "calibration_allowed": false,
+      "clinical_cause_confirmed": false,
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "input_kind": "title_only",
+      "labels": [],
+      "provenance": [
+        {
+          "access": "metadata_only_unless_separately_reviewed",
+          "file": "pubmed_20261201T235015859013Z.json",
+          "row": 22
+        }
+      ],
+      "publication_date": "2026 Nov 26",
+      "publication_types": [
+        "English Abstract",
+        "Journal Article"
+      ],
+      "reason": "Pełna tożsamość nierozstrzygnięta; nie uznano rekordu za nową publikację. Eksperymentalna sugestia tematu; niezweryfikowana etykieta i nie dowód przyczyny.",
+      "status": "manual_identity_review_required",
+      "suggestions": [
+        {
+          "score": 0.3972884151806546,
+          "topic": "Uszczelnienie i kontakt"
+        }
+      ],
+      "title": "[Mid-term outcomes and prognostic factors after endovascular abdominal aortic aneurysm repair in patients aged 80 years or older].",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43086048/",
+      "vocabulary_coverage": 0.4375,
+      "work_id": "doi:10.3760/cma.j.cn112139-20260721-00318"
+    },
+    {
+      "aliases": [
+        "doi:10.3760/cma.j.cn112139-20260802-00331",
+        "pmid:43086047",
+        "title:interpretation of updates to the 2026 edition of the european society for vascular surgery guidelines on descending thoracic and thoraco abdominal aortic diseases"
+      ],
+      "calibration_allowed": false,
+      "clinical_cause_confirmed": false,
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "input_kind": "title_only",
+      "labels": [],
+      "provenance": [
+        {
+          "access": "metadata_only_unless_separately_reviewed",
+          "file": "pubmed_20261201T235015859013Z.json",
+          "row": 23
+        }
+      ],
+      "publication_date": "2026 Nov 26",
+      "publication_types": [
+        "English Abstract",
+        "Journal Article"
+      ],
+      "reason": "Pełna tożsamość nierozstrzygnięta; nie uznano rekordu za nową publikację. Eksperymentalna sugestia tematu; niezweryfikowana etykieta i nie dowód przyczyny.",
+      "status": "manual_identity_review_required",
+      "suggestions": [
+        {
+          "score": 0.42581021261025376,
+          "topic": "Uszczelnienie i kontakt"
+        }
+      ],
+      "title": "[Interpretation of updates to the 2026 edition of the European Society for Vascular Surgery guidelines on descending thoracic and thoraco-abdominal aortic diseases].",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43086047/",
+      "vocabulary_coverage": 0.26666666666666666,
+      "work_id": "doi:10.3760/cma.j.cn112139-20260802-00331"
+    },
+    {
+      "aliases": [
+        "doi:10.65868/ekrf1849",
+        "pmid:43081388",
+        "title:complex aortic aneurysm repair using 3d printed templates for physician modified endografts"
+      ],
+      "calibration_allowed": false,
+      "clinical_cause_confirmed": false,
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "input_kind": "title_only",
+      "labels": [],
+      "provenance": [
+        {
+          "access": "metadata_only_unless_separately_reviewed",
+          "file": "pubmed_20261201T235015859013Z.json",
+          "row": 27
+        }
+      ],
+      "publication_date": "2026 Nov 25",
+      "publication_types": [
+        "English Abstract",
+        "Journal Article"
+      ],
+      "reason": "Pełna tożsamość nierozstrzygnięta; nie uznano rekordu za nową publikację. Eksperymentalna sugestia tematu; niezweryfikowana etykieta i nie dowód przyczyny.",
+      "status": "manual_identity_review_required",
+      "suggestions": [
+        {
+          "score": 0.40008288874250214,
+          "topic": "Uszczelnienie i kontakt"
+        }
+      ],
+      "title": "[Complex aortic aneurysm repair using 3D-printed templates for physician-modified endografts].",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43081388/",
+      "vocabulary_coverage": 0.6,
+      "work_id": "doi:10.65868/ekrf1849"
+    }
+  ],
   "removed_files": [],
-  "run_id": "20261129T203150292879Z",
+  "run_id": "20261202T213154723439Z",
   "schema_version": 1,
-  "updated_at_utc": "2026-11-29T20:31:50.293010+00:00"
+  "updated_at_utc": "2026-12-02T21:31:54.723627+00:00"
 }

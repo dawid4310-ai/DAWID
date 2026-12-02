@@ -4,7 +4,7 @@ To publiczna mapa roboczych hipotez i kolejka bibliografii. Sugestie tematów ni
 
 | Pole | Wartość |
 |---|---|
-| Zapis UTC | 2026\-12\-01T23:50:21\.230286\+00:00 |
+| Zapis UTC | 2026\-12\-02T21:31:54\.900961\+00:00 |
 | Kod zakończenia cyklu | 0 |
 | Wersja modelu | m20261129T184212276133Z |
 | Hipotezy | 18 |
@@ -13,8 +13,8 @@ To publiczna mapa roboczych hipotez i kolejka bibliografii. Sugestie tematów ni
 | Następny dopuszczalny dzień | 2026\-12\-09 |
 | Macro F1 reguły sugestii | 0\.49007936507936506 |
 | Coverage | 0\.8571428571428571 |
-| Kolejka | 0 |
-| Nierozstrzygnięte w kolejce | 0 |
+| Kolejka | 30 |
+| Nierozstrzygnięte w kolejce | 30 |
 | Oczekujące kontrole PMID | 30 |
 
 Terminy GitHub mogą być opóźnione lub pominięte. Wiek tego zapisu nie potwierdza bieżącej dostępności. Liczniki pending i kolejki mogą opisywać te same rekordy.
@@ -23,7 +23,215 @@ Terminy GitHub mogą być opóźnione lub pominięte. Wiek tego zapisu nie potwi
 
 ## Źródła i sugestie do ręcznego przeglądu
 
-W zapisanym stanie nie ma pozycji kolejki. Nie oznacza to braku nowych publikacji lub nierozstrzygniętych pytań.
+### Impact of Intravascular Ultrasound on Contrast Volume and Radiation Exposure in Endovascular Aortic Repair: A Retrospective Cohort Study\.
+
+- Identyfikator: doi:10\.1002/ccd\.71065
+- Status: manual\_identity\_review\_required
+- Tożsamość wymaga oceny: tak
+- Sugestie tematów: Uszczelnienie i kontakt — 0\.4033886076834643
+
+### Validation and Establishment of the Contrast Volume Prediction Model: For Optimizing Renal Efficiency in EVAR \(the FORE\-EVAR calculator\)\.
+
+- Identyfikator: doi:10\.1016/j\.avsg\.2026\.11\.007
+- Status: manual\_identity\_review\_required
+- Tożsamość wymaga oceny: tak
+- Sugestie tematów: Przepływ, ciśnienie i pomiar — 0\.7368359250790129
+
+### Long\-Term Durability and Outcomes of Thoracic Endovascular Aortic Repair for Blunt Thoracic Aortic Injury: A Single\-Institution Experience with Extended Radiographic Follow\-Up\.
+
+- Identyfikator: doi:10\.1016/j\.avsg\.2026\.11\.008
+- Status: manual\_identity\_review\_required
+- Tożsamość wymaga oceny: tak
+- Sugestie tematów: Uszczelnienie i kontakt — 0\.5339612582293286
+
+### Impact of BeFlared Bridging Stent Graft on Fluoroscopy and Procedure Time for Fenestrated Endovascular Aneurysm Repair\.
+
+- Identyfikator: doi:10\.1016/j\.avsg\.2026\.11\.010
+- Status: manual\_identity\_review\_required
+- Tożsamość wymaga oceny: tak
+- Sugestie tematów: Pokrycie i konstrukcja — 0\.5097729608180771
+
+### The Impact of Artificial Intelligence on the Surveillance and Management of Aortic, Carotid, and Peripheral Arterial Diseases: A Systematic Review\.
+
+- Identyfikator: doi:10\.1016/j\.avsg\.2026\.11\.027
+- Status: manual\_identity\_review\_required
+- Tożsamość wymaga oceny: tak
+- Sugestie tematów: brak; temat pozostaje nieustalony
+
+### Challenges and Management Strategies for Endovascular Repair of Infrarenal Abdominal Aortic Aneurysm in Patients with Hostile Iliac Artery Anatomy: A Literature Review\.
+
+- Identyfikator: doi:10\.1016/j\.avsg\.2026\.11\.028
+- Status: manual\_identity\_review\_required
+- Tożsamość wymaga oceny: tak
+- Sugestie tematów: Uszczelnienie i kontakt — 0\.5397428503257761
+
+### Outcomes for Open, Endovascular, and Hybrid Treatment for Non\-A Non\-B Aortic Dissections: A Systematic Review and Meta\-Analysis\.
+
+- Identyfikator: doi:10\.1016/j\.ejvs\.2026\.11\.044
+- Status: manual\_identity\_review\_required
+- Tożsamość wymaga oceny: tak
+- Sugestie tematów: brak; temat pozostaje nieustalony
+
+### Sex Related Outcomes after Endovascular Repair of Complex and Thoraco\-abdominal Aortic Aneurysms: The SERENA Study\.
+
+- Identyfikator: doi:10\.1016/j\.ejvs\.2026\.11\.048
+- Status: manual\_identity\_review\_required
+- Tożsamość wymaga oceny: tak
+- Sugestie tematów: brak; temat pozostaje nieustalony
+
+### Physician\-modified endografts for type B aortic dissection with insufficient proximal landing zone\.
+
+- Identyfikator: doi:10\.1016/j\.jvscit\.2026\.102556
+- Status: manual\_identity\_review\_required
+- Tożsamość wymaga oceny: tak
+- Sugestie tematów: brak; temat pozostaje nieustalony
+
+### Medicare claims data accurately identify reinterventions following endovascular AAA repair\.
+
+- Identyfikator: doi:10\.1053/j\.semvascsurg\.2026\.03\.006
+- Status: manual\_identity\_review\_required
+- Tożsamość wymaga oceny: tak
+- Sugestie tematów: brak; temat pozostaje nieustalony
+
+### Racial and sex\-based disparities in aortoiliac aneurysm repairs and trials\.
+
+- Identyfikator: doi:10\.1053/j\.semvascsurg\.2026\.06\.005
+- Status: manual\_identity\_review\_required
+- Tożsamość wymaga oceny: tak
+- Sugestie tematów: brak; temat pozostaje nieustalony
+
+### Conversion to open repair: Epidemiology, strategies, and outcomes\.
+
+- Identyfikator: doi:10\.1053/j\.semvascsurg\.2026\.06\.006
+- Status: manual\_identity\_review\_required
+- Tożsamość wymaga oceny: tak
+- Sugestie tematów: Przepływ, ciśnienie i pomiar — 0\.5713694774842261
+
+### Reintervention after endovascular infrarenal aortic aneurysm repair: Outcomes and implications for long\-term success\.
+
+- Identyfikator: doi:10\.1053/j\.semvascsurg\.2026\.07\.001
+- Status: manual\_identity\_review\_required
+- Tożsamość wymaga oceny: tak
+- Sugestie tematów: brak; temat pozostaje nieustalony
+
+### Challenges and new insights on estimating the effect of reintervention after EVAR\.
+
+- Identyfikator: doi:10\.1053/j\.semvascsurg\.2026\.07\.002
+- Status: manual\_identity\_review\_required
+- Tożsamość wymaga oceny: tak
+- Sugestie tematów: Przepływ, ciśnienie i pomiar — 0\.8546763426685497
+
+### Compliance with follow\-up after endovascular aneurysm repair\.
+
+- Identyfikator: doi:10\.1053/j\.semvascsurg\.2026\.07\.005
+- Status: manual\_identity\_review\_required
+- Tożsamość wymaga oceny: tak
+- Sugestie tematów: brak; temat pozostaje nieustalony
+
+### Active aneurysm sac management at time of implant\.
+
+- Identyfikator: doi:10\.1053/j\.semvascsurg\.2026\.07\.006
+- Status: manual\_identity\_review\_required
+- Tożsamość wymaga oceny: tak
+- Sugestie tematów: Przepływ, ciśnienie i pomiar — 0\.3638889074473431
+
+### The evidence behind centralization of aortic care: A scoping review\.
+
+- Identyfikator: doi:10\.1053/j\.semvascsurg\.2026\.07\.007
+- Status: manual\_identity\_review\_required
+- Tożsamość wymaga oceny: tak
+- Sugestie tematów: brak; temat pozostaje nieustalony
+
+### Open versus endovascular repair of infrarenal aortic aneurysms: What is the most recent evidence?
+
+- Identyfikator: doi:10\.1053/j\.semvascsurg\.2026\.07\.011
+- Status: manual\_identity\_review\_required
+- Tożsamość wymaga oceny: tak
+- Sugestie tematów: brak; temat pozostaje nieustalony
+
+### Future directions in aorto\-iliac aneurysm repair and integration of artificial intelligence\.
+
+- Identyfikator: doi:10\.1053/j\.semvascsurg\.2026\.09\.002
+- Status: manual\_identity\_review\_required
+- Tożsamość wymaga oceny: tak
+- Sugestie tematów: brak; temat pozostaje nieustalony
+
+### Contemporary endovascular management of iliac artery aneurysms: Bell\-bottom, internal iliac exclusion, and branch preservation techniques\.
+
+- Identyfikator: doi:10\.1053/j\.semvascsurg\.2026\.09\.008
+- Status: manual\_identity\_review\_required
+- Tożsamość wymaga oceny: tak
+- Sugestie tematów: brak; temat pozostaje nieustalony
+
+### Aortoiliac aneurysms: Often overlooked, but never forgotten\.
+
+- Identyfikator: doi:10\.1053/j\.semvascsurg\.2026\.11\.001
+- Status: manual\_identity\_review\_required
+- Tożsamość wymaga oceny: tak
+- Sugestie tematów: brak; temat pozostaje nieustalony
+
+### A trans\-Atlantic, expert\-based Delphi consensus document on the management of patients with abdominal aortic aneurysms\.
+
+- Identyfikator: doi:10\.1053/j\.semvascsurg\.2026\.11\.002
+- Status: manual\_identity\_review\_required
+- Tożsamość wymaga oceny: tak
+- Sugestie tematów: brak; temat pozostaje nieustalony
+
+### Expression of Circulating MicroRNA before and after Abdominal Aneurysm Repair\.
+
+- Identyfikator: doi:10\.1159/000551833
+- Status: manual\_identity\_review\_required
+- Tożsamość wymaga oceny: tak
+- Sugestie tematów: brak; temat pozostaje nieustalony
+
+### Prognostic Value of Sealing Length and Stent Migration for Secondary Type 1 Endoleak After TEVAR for Descending Thoracic Aortic Aneurysms\.
+
+- Identyfikator: doi:10\.1177/15266028261509157
+- Status: manual\_identity\_review\_required
+- Tożsamość wymaga oceny: tak
+- Sugestie tematów: brak; temat pozostaje nieustalony
+
+### From Bladder to Aorta: Mycobacterium bovis Endograft Infection Following Intravesical BCG Therapy\.
+
+- Identyfikator: doi:10\.1177/15385744261513613
+- Status: manual\_identity\_review\_required
+- Tożsamość wymaga oceny: tak
+- Sugestie tematów: brak; temat pozostaje nieustalony
+
+### Intraoperative aneurysm sac embolization using an N\-butyl\-2\-cyanoacrylate\-Lipiodol\-ethanol mixture during emergency endovascular repair of ruptured abdominal aortic aneurysm: initial clinical experience\.
+
+- Identyfikator: doi:10\.1186/s42155\-026\-00809\-1
+- Status: manual\_identity\_review\_required
+- Tożsamość wymaga oceny: tak
+- Sugestie tematów: Uszczelnienie i kontakt — 0\.4114394334576355
+
+### Hemodynamic Effects of Renal Artery Orientation and Partial Ostial Coverage After Endovascular Aneurysm Repair: A 4D Flow MRI\-Informed Computational Study\.
+
+- Identyfikator: doi:10\.3390/bioengineering13111399
+- Status: manual\_identity\_review\_required
+- Tożsamość wymaga oceny: tak
+- Sugestie tematów: brak; temat pozostaje nieustalony
+
+### \[Mid\-term outcomes and prognostic factors after endovascular abdominal aortic aneurysm repair in patients aged 80 years or older\]\.
+
+- Identyfikator: doi:10\.3760/cma\.j\.cn112139\-20260721\-00318
+- Status: manual\_identity\_review\_required
+- Tożsamość wymaga oceny: tak
+- Sugestie tematów: Uszczelnienie i kontakt — 0\.3972884151806546
+
+### \[Interpretation of updates to the 2026 edition of the European Society for Vascular Surgery guidelines on descending thoracic and thoraco\-abdominal aortic diseases\]\.
+
+- Identyfikator: doi:10\.3760/cma\.j\.cn112139\-20260802\-00331
+- Status: manual\_identity\_review\_required
+- Tożsamość wymaga oceny: tak
+- Sugestie tematów: Uszczelnienie i kontakt — 0\.42581021261025376
+
+### \[Complex aortic aneurysm repair using 3D\-printed templates for physician\-modified endografts\]\.
+
+- Identyfikator: doi:10\.65868/ekrf1849
+- Status: manual\_identity\_review\_required
+- Tożsamość wymaga oceny: tak
+- Sugestie tematów: Uszczelnienie i kontakt — 0\.40008288874250214
 
 ## Oczekujące tożsamości
 
