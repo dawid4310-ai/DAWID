@@ -139,3 +139,28 @@ test('scheduled receipt preserves the actual AI attempt when outcome persistence
     assert.equal(await count(a.db,'mock_calls'),1);assert.equal(await count(a.db,'cron_events'),1);
   }finally{await a.close();}
 });
+
+test('bibliographic roles use only per-publication actions; frozen mappings survive GET and midnight',async()=>{
+  const a=await app();try {
+    for(const _ of ROLES) await a.invoke();
+    await a.invoke('?metadata=1');
+    const next='?metadata=1&now=2026-12-01T10:00:00Z';
+    for (const role of ROLES) {
+      const r=await a.invoke(next);
+      assert.equal(r.data.role,role);assert.equal(r.data.state,'valid_draft');
+    }
+    const s=await (await a.mf.dispatchFetch('http://local/status')).json();
+    const t=s.tasks.find(t=>t.kind==='bibliographic_review');
+    assert.equal(t.frozen_sources[0].pmid,'100001');
+    assert.equal(t.frozen_sources[0].measurement,null);
+    assert.equal(t.frozen_sources[0].locator,'queue PMID 100001');
+    for (const r of t.roles) {
+      assert.deepEqual(Object.keys(r.output.records),['PMID_100001']);
+      assert.equal(r.output.supports_claim,false);
+      assert.equal(r.output.test_plan,undefined);
+    }
+    const again=await a.invoke('?metadata=1&now=2026-12-02T10:00:00Z');
+    assert.equal(again.data.state,'no_new_task');
+    assert.equal(await count(a.db,'mock_calls'),16);
+  }finally{await a.close();}
+});

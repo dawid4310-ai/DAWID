@@ -1,3 +1,5 @@
+import {measurementPolicy,measurementSchema} from './measurement_review.js';
+import {bibliographyPolicy,bibliographySchema} from './bibliography.js';
 import protocol from './public_protocol.json' with { type: 'json' };
 
 export const MODEL_ID = '@cf/meta/llama-3.3-70b-instruct-fp8-fast';
@@ -34,9 +36,9 @@ function publicURL(value) {
 export function normalizeTask(input) {
   if(!input||Array.isArray(input)||typeof input!=='object'||Object.keys(input).some(k=>!ROOT_KEYS.has(k))||input.schema_version!==1||input.public_only!==true||(Object.hasOwn(input,'clinical_cause_confirmed')&&input.clinical_cause_confirmed!==false)) throw new Error('InvalidTask');
   const kind=input.kind||'research_design';
-  if(!['software_contract','software_review','research_design','evidence_review'].includes(kind)) throw new Error('InvalidTaskKind');
+  if(!['software_contract','software_review','research_design','evidence_review','bibliographic_review','measurement_review'].includes(kind)) throw new Error('InvalidTaskKind');
   const t={schema_version:1,public_only:true,task_id:str(input.task_id,120),title:str(input.title||input.task_id,300),objective:str(input.objective,1800),context:str(input.context||'',4000,true),phase:input.phase||(['software_contract','software_review'].includes(kind)?'software_review':kind),kind,hypothesis_id:str(input.hypothesis_id||'',100,true),clinical_cause_confirmed:false,topic:str(input.topic||'EVAR',120),priority:input.priority??0};
-  if(!/^[A-Za-z0-9_.-]{1,120}$/u.test(t.task_id)||!['research_design','software_review','evidence_review'].includes(t.phase)||!Number.isInteger(t.priority)||t.priority<0||t.priority>100) throw new Error('InvalidTaskIdentity');
+  if(!/^[A-Za-z0-9_.-]{1,120}$/u.test(t.task_id)||!['research_design','software_review','evidence_review','bibliographic_review','measurement_review'].includes(t.phase)||!Number.isInteger(t.priority)||t.priority<0||t.priority>100) throw new Error('InvalidTaskIdentity');
   for(const key of ['requirements','acceptance_criteria']) {
     const values=input[key]||[];
     if(!Array.isArray(values)||values.length>20) throw new Error('InvalidTaskCriteria');
@@ -49,6 +51,25 @@ export function normalizeTask(input) {
     const id=str(e.id,100);if(!/^[A-Za-z0-9_.:-]{1,100}$/u.test(id)||ids.has(id)) throw new Error('InvalidEvidenceIdentity');ids.add(id);
     return {id,title:str(e.title,500),url:publicURL(e.url),access_level:e.access_level,text:str(e.text||'',6000,true),scope:str(e.scope||'Declared public packet only; not independently retrieved',800),supports_claim:false};
   });
+  if (kind === 'measurement_review') {
+    if (t.phase !== kind || !t.evidence.length || t.evidence.length > 4) throw new Error('InvalidMeasurementSources');
+    for (const e of t.evidence) {
+      const row = JSON.parse(e.text);
+      if (!/^\d{1,12}$/.test(row.pmid) || e.id !== 'PMID_' + row.pmid ||
+          row.source_file !== e.url || row.title !== e.title || !row.locator?.trim() || !row.measurement?.trim() ||
+          !['public_text','public_data'].includes(e.access_level)) throw new Error('MissingReviewedMeasurement');
+    }
+  }
+  if (kind === 'bibliographic_review') {
+    if (t.phase !== kind || !t.evidence.length || t.evidence.length > 4) throw new Error('InvalidBibliographicPacket');
+    for (const e of t.evidence) {
+      const row = JSON.parse(e.text);
+      if (!/^\d{1,12}$/.test(row.pmid) || e.id !== 'PMID_' + row.pmid ||
+          e.url !== 'https://pubmed.ncbi.nlm.nih.gov/' + row.pmid + '/' || e.title !== row.title ||
+          e.access_level !== 'metadata_only' || row.measurement !== null || row.material !== null ||
+          row.source_file !== '.evar-state/state/latest.json' || row.locator !== 'queue PMID ' + row.pmid) throw new Error('InvalidBibliographicPacket');
+    }
+  }
   if(new TextEncoder().encode(canonical(t)).length>18_000) throw new Error('TaskPacketTooLarge');
   return t;
 }
@@ -67,8 +88,19 @@ export function packet(task,role,outputs) {
   return {frozen_task:task,prior_drafts_not_evidence:upstream,all_source_gates_remain_closed:true};
 }
 export function buildRequest(task,role,outputs) {
-  const messages=[{role:'system',content:protocol.SYSTEM_RULES+BREVITY_POLICY+'\nYour role: '+role+'. '+protocol.ROLE_DUTIES[role]}, {role:'user',content:canonical(packet(task,role,outputs))}];
-  const request={messages,temperature:0,seed:SEED,max_tokens:MAX_TOKENS,stream:false,response_format:{type:'json_schema',json_schema:responseSchema(role,task.evidence.map(e=>e.id))}};
+  let schema,system;
+  if (task.kind === 'bibliographic_review') {
+    schema=bibliographySchema(task,role);
+    system=protocol.SYSTEM_RULES + '\nYour role: ' + role + '. ' + bibliographyPolicy.instruction + ' ' + bibliographyPolicy.focuses[role];
+  } else if (task.kind === 'measurement_review') {
+    schema=measurementSchema(task,role);
+    system=protocol.SYSTEM_RULES + '\nYour role: ' + role + '. ' + measurementPolicy.instruction;
+  } else {
+    schema=responseSchema(role,task.evidence.map(e=>e.id));
+    system=protocol.SYSTEM_RULES + BREVITY_POLICY + '\nYour role: ' + role + '. ' + protocol.ROLE_DUTIES[role];
+  }
+  const messages=[{role:'system',content:system}, {role:'user',content:canonical(packet(task,role,outputs))}];
+  const request={messages,temperature:0,seed:SEED,max_tokens:MAX_TOKENS,stream:false,response_format:{type:'json_schema',json_schema:schema}};
   if(new TextEncoder().encode(canonical(request)).length>MAX_REQUEST_BYTES) throw new Error('RequestPacketTooLarge');
   return request;
 }
@@ -94,17 +126,35 @@ export function validateOutput(value,role,ids) {
   if(REVIEWERS.includes(role)) for(const [key,v]of Object.entries(value.review)) if(typeof v==='string'&&!v.trim()) throw new Error('IncompleteReview');
   return value;
 }
-export function extractOutput(raw,role,ids) {
+export function extractOutput(raw,role,task) {
   if(!raw||typeof raw!=='object'||Array.isArray(raw)) throw new Error('InvalidProviderResponse');
   const reason=raw.finish_reason??raw.response?.finish_reason;
   if(reason&&reason!=='stop'&&reason!=='end_turn') throw new Error('IncompleteProviderOutput');
   if(raw.usage?.completion_tokens>=MAX_TOKENS) throw new Error('PossiblyTruncatedProviderOutput');
   const content=raw.response;
   const value=typeof content==='string'?JSON.parse(content):content;
-  return validateOutput(value,role,ids);
+  if (task.kind === 'measurement_review') {
+    validateSchema(value,measurementSchema(task,role));
+    return value;
+  }
+  if (task.kind === 'bibliographic_review') {
+    validateSchema(value,bibliographySchema(task,role));
+    return value;
+  }
+  return validateOutput(value,role,task.evidence.map(e=>e.id));
 }
 export { protocol };
-export function profileDigest() {
+export function profileDigest(kind) {
+  if (kind === 'measurement_review') return sha256(canonical({
+    policy_version:'measurement-review-v1',measurementPolicy,base_rules:protocol.SYSTEM_RULES,
+    model_id:MODEL_ID,max_tokens:MAX_TOKENS,seed:SEED,max_request_bytes:MAX_REQUEST_BYTES,
+    schema:measurementSchema({evidence:[{id:'PMID_example'}]},'methods_designer'),
+  }));
+  if (kind === 'bibliographic_review') return sha256(canonical({
+    policy_version:'bibliography-v2', bibliographyPolicy, base_rules:protocol.SYSTEM_RULES,
+    model_id:MODEL_ID,max_tokens:MAX_TOKENS,seed:SEED,max_request_bytes:MAX_REQUEST_BYTES,
+    schema:bibliographySchema({evidence:[{id:'PMID_example',text:'{"doi":null}'}]},'methods_designer'),
+  }));
   return sha256(canonical({policy_version:'cloudflare-agents-v1',protocol,model_id:MODEL_ID,
     max_tokens:MAX_TOKENS,seed:SEED,max_request_bytes:MAX_REQUEST_BYTES,brevity_policy:BREVITY_POLICY}));
 }

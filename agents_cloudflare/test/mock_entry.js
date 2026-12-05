@@ -38,7 +38,7 @@ export default {
       if(u.searchParams.get('mode')==='reservation_error') {
         env.DB=new Proxy(env.DB,{get(target,key){if(key==='batch')return async()=>{throw new Error('FixtureD1ReservationFailure');};const value=target[key];return typeof value==='function'?value.bind(target):value;}});
       }
-      const metadataLoader=async()=>u.searchParams.get('metadata')==='1'?metadataTask({queue:[{work_id:'FIXTURE',title:'Synthetic metadata fixture for integration tests',status:'pending'}]}):null;
+      const metadataLoader=async()=>u.searchParams.get('metadata')==='1'?metadataTask({queue:[{pmid:'100001',title:'Synthetic metadata fixture for integration tests',status:'pending'}]}):null;
       try {return Response.json(await step(env,{now:new Date(u.searchParams.get('now')||'2026-11-30T12:00:00Z'),metadataLoader}));}
       catch(error){return Response.json({test_error:error.message},{status:500});}
     }

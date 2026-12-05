@@ -29,6 +29,10 @@
     <div class="metric"><div class="metric-label">Ostatnia automatyczna kontrola</div><div id="automatic-at" class="metric-value small">—</div><div id="automatic-note" class="metric-note">Brak potwierdzonego uruchomienia</div></div>
   </div>
   <p class="notice"><span id="checked-at">—</span> · <span id="checked-note">Oczekiwanie na odczyt panelu</span>. Odświeżenie panelu nie uruchamia agentów ani nie potwierdza automatycznej pracy.</p>
+  <section id="publikacje" aria-labelledby="review-title">
+    <div class="section-head"><h2 id="review-title">Ocena publikacji z kolejki</h2></div>
+    <!--PROJECT_RECORD_REVIEW-->
+  </section>
   <section aria-labelledby="network-title">
     <div class="section-head"><h2 id="network-title">Jak współpracują agenci</h2><p>Przygotowanie → trzy osobne recenzje → synteza</p></div>
     <div class="network">
@@ -49,7 +53,7 @@
     <div class="gate"><strong><span class="gate-icon" aria-hidden="true">◇</span>Szkice wymagają oceny</strong>Propozycje i recenzje agentów mają kolor bursztynowy. Nie oznaczają wykonania opisanego doświadczenia.</div>
     <div class="gate"><strong><span class="gate-icon" aria-hidden="true">○</span>Przyczyna kliniczna: nieustalona</strong>Sieć agentów organizuje badania. Potwierdzenie przyczyny u pacjentów nadal wymaga odpowiednich danych.</div>
   </aside>
-  <footer><span id="model-note">Model: oczekiwanie na odczyt.</span><span>Odczyt statusu co najmniej co 60 s · czas polski · tylko publiczne materiały</span></footer>
+  <footer><a href="/queue-review">Rejestr oceny publikacji według PMID i DOI (JSON)</a><span id="model-note">Model: oczekiwanie na odczyt.</span><span>Odczyt statusu co najmniej co 60 s · czas polski · tylko publiczne materiały</span></footer>
 </main>
 <script>
 "use strict";
@@ -76,7 +80,7 @@
   };
   const AUTOMATIC_STATES={no_new_task:"Brak nowego zadania",valid_draft:"Szkic zapisany",handler_error:"Błąd automatycznej kontroli",free_plan_not_confirmed:"Plan niepotwierdzony",blocked_awaiting_review:"Wymaga sprawdzenia",interrupted_awaiting_review:"Przerwano — do oceny",attempt_in_progress:"Próba już trwa",task_capacity_reached:"Limit zapisanych zadań",state_changed_during_selection:"Stan zmienił się podczas kontroli",daily_limit_or_concurrent_reservation:"Limit lub równoległa rezerwacja",unrecognized_step_result:"Nieznany wynik — do sprawdzenia"};
   const FIELD_NAMES = {
-    summary:"Podsumowanie",limitations:"Ograniczenia",next_action:"Następny krok",next_actions:"Następne kroki",
+    limitation_to_check:"Ograniczenie do sprawdzenia",alternative_to_check:"Alternatywne wyjaśnienie do sprawdzenia",records:"Weryfikacja publikacji",identity_check:"Kontrola tożsamości",required_material:"Potrzebny materiał",summary:"Podsumowanie",limitations:"Ograniczenia",next_action:"Następny krok",next_actions:"Następne kroki",
     test_plan:"Propozycja testu",review:"Recenzja",question:"Pytanie",objective:"Cel",factor:"Czynnik",mediator:"Mediator",
     endpoint:"Punkt końcowy",phase:"Faza mechanizmu",rival:"Konkurencyjne wyjaśnienie",rival_explanation:"Konkurencyjne wyjaśnienie",
     competing_explanation:"Konkurencyjne wyjaśnienie",falsifier:"Warunek obalenia",falsification:"Warunek obalenia",
@@ -131,22 +135,29 @@
     for(const key of ["test_plan","review"])for(const sub of ["sources","source_refs","source_ids","source_id"]){const part=record(output[key]);if(part[sub]!==undefined)add(part[sub]);}
     return rows.slice(0,25);
   }
-  function renderSources(output,parent){
-    const sources=sourceRows(output);if(!sources.length)return;const group=node("div","sources");group.append(node("span","field-label","Wskazane materiały i zakres"));
-    for(const source of sources){const row=node("div","source");const title=string(source.source_id,string(source.id,string(source.title,"Materiał bez identyfikatora")));const url=publicUrl(string(source.url,string(source.href)));
+  function renderSources(output,parent,frozen,laterReviews){
+    const ids=new Set([...list(output.evidence_ids),...Object.keys(record(output.records))]);
+    const sources=[...frozen.filter(e=>ids.has(e.id)),...sourceRows(output)];if(!sources.length)return;const group=node("div","sources");group.append(node("span","field-label","Wskazane materiały i zakres"));
+    for(const source of sources){const row=node("div","source");const title=[source.id,source.title,source.doi].filter(Boolean).join(" · ") || "Materiał bez identyfikatora";const url=publicUrl(string(source.url,string(source.href)));
       if(url){const a=node("a","",title);a.href=url;a.target="_blank";a.rel="noopener noreferrer";row.append(a);}else row.append(node("span","",title));
       const scope=string(source.access_scope,string(source.source_scope,string(source.scope,"zakres niepodany; wymaga sprawdzenia")));
-      row.append(node("span","source-scope","Zakres: "+scope+" · sam wpis nie potwierdza twierdzenia"));group.append(row);
+      row.append(node("span","source-scope","Zakres: "+scope));
+      if(source.measurement){row.append(node("span","source-scope",source.locator+" · "+source.measurement));}
+      const review=laterReviews[source.id];
+      if(typeof review==="string" && /^\/queue-review\?pmid=\d+$/.test(review)){
+        const link=node("a","","Późniejsza ocena materiału i pomiarów");link.href=review;row.append(link);
+      }
+      group.append(row);
     }parent.append(group);
   }
-  function makeDraft(role){
+  function makeDraft(role,frozen,laterReviews){
     const result=record(role.output);const card=node("article","draft");const name=ROLE_MAP.get(role.role)?.name || "Rola nieokreślona";card.append(node("h4","",name+" · "+status(role.status)[0]));
     if(!Object.keys(result).length){card.append(node("p","",role.status==="error"?"Ta próba nie dostarczyła zapisanego szkicu.":"Brak zapisanego wyniku tej roli."));return card;}
-    const ordered=["summary","test_plan","review","proposal","software_proposal","limitations","next_action","next_actions"];
+    const ordered=["records","summary","test_plan","review","proposal","software_proposal","limitations","next_action","next_actions"];
     let shown=0;
     for(const key of ordered){if(result[key]===undefined)continue;card.append(node("span","field-label",fieldLabel(key)));renderValue(result[key],card);shown++;}
     if(!shown){for(const [key,value] of Object.entries(result).slice(0,15)){if(["sources","source_refs","source_ids","source_id"].includes(key))continue;card.append(node("span","field-label",fieldLabel(key)));renderValue(value,card);}}
-    renderSources(result,card);return card;
+    renderSources(result,card,frozen,laterReviews);return card;
   }
   function makeTask(task){
     const card=node("article","task");const roles=list(task.roles).map(record);const head=node("div","task-head");const left=node("div");left.append(node("h3","task-title",string(task.title,"Zadanie bez nazwy")),node("p","task-objective",string(task.objective,"Cel nie został podany w odczytanym stanie.")));
@@ -154,7 +165,7 @@
     const right=node("div");right.append(badge(task.status));const finished=roles.filter(r=>["valid_draft","completed"].includes(r.status)).length;right.append(node("div","task-progress",finished+" / "+ROLES.length+" szkiców zapisanych"));head.append(left,right);card.append(head);
     if(roles.length){const chips=node("div","task-role-list");for(const role of roles){const name=ROLE_MAP.get(role.role)?.name || "Nieokreślona rola";chips.append(badge(role.status,name+": "));}card.append(chips);}
     const outputs=roles.filter(role=>Object.keys(record(role.output)).length||role.status==="error");
-    if(outputs.length){const details=node("details");details.append(node("summary","","Zobacz propozycje i recenzje ("+outputs.length+")"));const drafts=node("div","drafts");drafts.append(node("p","draft-notice","Wyniki modelu — szkice do sprawdzenia, bez potwierdzenia przyczyny i bez wykonania opisanego doświadczenia."));for(const role of outputs)drafts.append(makeDraft(role));details.append(drafts);card.append(details);}
+    if(outputs.length){const details=node("details");details.append(node("summary","","Zobacz propozycje i recenzje ("+outputs.length+")"));const drafts=node("div","drafts");drafts.append(node("p","draft-notice","Wyniki modelu — szkice do sprawdzenia, bez potwierdzenia przyczyny i bez wykonania opisanego doświadczenia."));for(const role of outputs)drafts.append(makeDraft(role,list(task.frozen_sources),record(task.subsequent_project_reviews)));details.append(drafts);card.append(details);}
     return card;
   }
   function renderSnapshot(data){

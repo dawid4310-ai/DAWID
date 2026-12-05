@@ -1,6 +1,9 @@
 // Bibliographic input from the one existing monitor, never a second search.
 const BASE = 'https://raw.githubusercontent.com/dawid4310-ai/DAWID/main/.evar-state/';
-const SOURCE = 'https://github.com/dawid4310-ai/DAWID/blob/main/.evar-state/state/latest.json';
+import queueReview from './queue_review.json' with { type: 'json' };
+
+export { queueReview };
+const RECORDS_PER_DRAFT = 4;
 
 async function boundedJSON(url, maximum, fetcher) {
   const response = await fetcher(url, {
@@ -31,42 +34,89 @@ function text(value, maximum) {
   return typeof value === 'string' ? value.replace(/[\u0000-\u0008\u000b\u000c\u000e-\u001f]/g, '').trim().slice(0, maximum) : '';
 }
 
-export function metadataTask(latest) {
+function uniqueID(values, pattern) {
+  const unique = [...new Set(values.filter(Boolean))];
+  if (unique.length > 1 || unique.some(id => !pattern.test(id))) throw new Error('PublicIdentityConflict');
+  return unique[0] || '';
+}
+
+// v50 usually exports aliases, a PubMed URL and work_id, without top-level pmid/doi.
+function publication(row) {
+  const aliases = [...(Array.isArray(row?.aliases) ? row.aliases : []), row?.work_id].filter(v => typeof v === 'string');
+  const ids = prefix => aliases.filter(v => v.startsWith(prefix)).map(v => v.slice(prefix.length));
+  const pmid = uniqueID([String(row?.pmid ?? ''), ...ids('pmid:'), /^https:\/\/pubmed\.ncbi\.nlm\.nih\.gov\/(\d+)\/?$/.exec(row?.url)?.[1]], /^\d{1,12}$/);
+  if (!pmid) throw new Error('PublicMetadataMissingPMID');
+  const doi = uniqueID([row?.doi, ...ids('doi:')].filter(Boolean).map(v => String(v).trim().toLowerCase()), /^10\.\d{4,9}\/\S{1,250}$/);
+  const title = text(row?.title, 500);
+  if (!title) throw new Error('PublicMetadataMissingTitle');
+  return {pmid, doi: doi || null, title,
+    title_truncated: Boolean(row.title_may_be_truncated_by_helper || row.title.trim().length > 500),
+    source_file: '.evar-state/state/latest.json', locator: 'queue PMID ' + pmid,
+    material: null, measurement: null, identity_review_required: true};
+}
+
+function matchesPMID(row, pmid) {
+  return String(row.pmid) === pmid || (row.alternate_pmids ?? []).some(id => String(id) === pmid);
+}
+
+export function projectReview(source, register = queueReview.records) {
+  const pmid = source.pmid || null;
+  const doi = source.doi?.toLowerCase() || null;
+  if (!pmid && !doi) return null;
+  const matches = register.filter(row => {
+    const knownDOI = row.doi?.toLowerCase() || null;
+    if (doi && knownDOI && doi !== knownDOI) return false;
+    if (pmid && !matchesPMID(row, pmid)) return false;
+    // Without an exact primary PMID we require agreement on the DOI.
+    return (!!pmid && String(row.pmid) === pmid) || (!!doi && knownDOI === doi);
+  });
+  return matches.length === 1 ? matches[0] : null;
+}
+
+function identifierConflict(item, register) {
+  const related = register.filter(row => matchesPMID(row,item.pmid));
+  const known = [...new Set(related.map(row=>row.doi?.toLowerCase()).filter(Boolean))];
+  if (!item.doi || known.length === 0 || known.includes(item.doi)) return null;
+  return {registered_dois:known, queue_doi:item.doi};
+}
+
+export function metadataTask(latest, previousIDs = [], register = queueReview.records) {
   if (!Array.isArray(latest?.queue)) throw new Error('InvalidPublicMetadataQueue');
-  const records = latest.queue.slice(0, 30).map(row => ({
-    work_id: text(row?.work_id, 120), title: text(row?.title, 400),
-    doi: text(row?.doi, 180), pmid: text(row?.pmid, 30),
-    status: text(row?.status, 100), identity_review_required: true,
-  })).filter(row => row.title);
-  records.sort((a, b) => JSON.stringify(a).localeCompare(JSON.stringify(b), 'en'));
-  if (!records.length) return null;
-  const chosen = records.slice(0, 10);
+  const unavailable = new Set(previousIDs);
+  const unique = new Map();
+  for (const row of latest.queue) {
+    const item = publication(row);
+    const previous = unique.get(item.pmid);
+    if (previous && (item.doi !== previous.doi || item.title !== previous.title)) throw new Error('PublicIdentityConflict');
+    unique.set(item.pmid, item);
+  }
+  const eligible = [];
+  for (const item of unique.values()) {
+    if (unavailable.has(item.pmid) || projectReview(item,register)) continue;
+    item.identifier_conflict = identifierConflict(item,register);
+    eligible.push(item);
+  }
+  const chosen = eligible.sort((a,b) => Number(a.pmid) - Number(b.pmid)).slice(0, RECORDS_PER_DRAFT);
+  if (!chosen.length) return null;
   return {
-    schema_version: 1, task_id: 'metadata-batch-awaiting-identity',
-    title: 'Nowe metadane do oceny tożsamości i brakujących materiałów',
-    kind: 'evidence_review', phase: 'evidence_review', priority: 0,
+    schema_version: 1, task_id: 'bibliography-' + chosen.map(item => item.pmid).join('-'),
+    title: 'Weryfikacja bibliografii według PMID', kind: 'bibliographic_review', phase: 'bibliographic_review',
     public_only: true, clinical_cause_confirmed: false,
-    objective: 'Review bibliographic metadata supplied by the single existing PubMed monitor. Propose identity checks and the exact public measurement or supplement needed next. Do not infer a result, novelty, primary-source access or a causal mechanism from a title. Preserve unresolved identity. No new searches or article downloads.',
-    context: 'Metadata only; original queue may contain duplicates and unresolved identities. This packet contains at most ten candidates from the first thirty queue entries. All remaining entries stay unreviewed: an explicit coverage gap, not absence of evidence. No automatic backfill, experiments, raw reanalysis or new publications read in this task.',
-    evidence: chosen.map((row, index) => ({
-      id: `META_${index + 1}`, title: row.title, url: SOURCE,
-      access_level: 'metadata_only', supports_claim: false,
-      scope: 'Existing public monitor metadata; no article, abstract, figure or raw data accessed. Identity remains unverified.',
-      text: JSON.stringify(row),
+    objective: 'For each frozen PubMed record, select the identity check and the public material needed for further review.',
+    context: 'Bibliographic queue from the existing monitor. Only the listed identifiers belong to this task. No publication or measurement has been examined by these roles.',
+    evidence: chosen.map(item => ({
+      id: 'PMID_' + item.pmid, title: item.title, url: 'https://pubmed.ncbi.nlm.nih.gov/' + item.pmid + '/',
+      access_level: 'metadata_only', supports_claim: false, text: JSON.stringify(item),
+      scope: 'Stored queue entry. The link identifies the publication. Primary measurements require a separately inspected source and locator.',
     })),
-    requirements: [
-      'Keep metadata-only access and unresolved identity explicit.',
-      'Do not reopen v41-v49 or create a second PubMed query owner.',
-      'A proposed future test requires factor, mediator, phase, endpoint, rival, contrast, independent unit, measurements, falsifier and inconclusive result.',
-      'Every output is a draft; scientific gates and clinical-cause confirmation remain false.',
-    ],
+    requirements: ['Limit the assessment to identity and retrieval of source materials.'],
   };
 }
 
-export async function fetchMetadataTask(fetcher = fetch) {
+export async function fetchMetadataTask(fetcher = fetch, previousIDs = []) {
   const summary = await boundedJSON(BASE + 'public_summary.json', 6000, fetcher);
   if (!Number.isSafeInteger(summary?.queue_count) || summary.queue_count < 0) throw new Error('InvalidPublicMetadataSummary');
   if (summary.queue_count === 0) return null;
   const latest = await boundedJSON(BASE + 'state/latest.json', 180000, fetcher);
-  return metadataTask(latest);
+  return metadataTask(latest, previousIDs);
 }
