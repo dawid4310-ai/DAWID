@@ -35,3 +35,13 @@ Testy lokalne używają D1/SQLite oraz atrapy AI, bez nowych rzeczywistych wywo�
 Historia wcześniejszych problemów przygotowania, testów i autoryzacji pozostaje w dokumentacji projektu oraz build_records. Wcześniejszy stan „niewdrożone / 0 wywołań” opisuje przygotowanie, nie aktualne wdrożenie. Konfiguracja wskazuje rzeczywiste, oddzielne konto i D1.
 
 Źródła techniczne i zakres dostępu: `virtual_lab/agent_network/technical_sources.json`, w tym [oficjalna zmiana obsługi przekierowań](https://developers.cloudflare.com/changelog/post/2026-11-28-fetch-redirect-error/). Żaden test programu ani szkic agentów nie potwierdza przyczyny klinicznej.
+
+## Ocena publikacji z kolejki
+
+Panel udostępnia rejestr projektu pod `GET /queue-review`. Parametr `?pmid=` wybiera jeden wpis według identyfikatora z kolejki. Przy każdej publikacji zapisano identyfikatory, faktycznie dostępny materiał, lokalizację odczytu i zakres oceny. Osobno pozostaje status tożsamości względem niepełnego archiwum.
+
+W nowych zadaniach bibliograficznych każda rola wypełnia krótkie pola dla wszystkich przekazanych PMID. Formularz dopuszcza propozycję kontroli identyfikatora i wskazanie materiału potrzebnego do sprawdzenia. W jednym zadaniu mieści się do czterech publikacji, a następne zadanie może powstać dopiero w granicach istniejącego harmonogramu i budżetu. Agent otrzymuje konkretną listę identyfikatorów. Publiczne `frozen_sources` w `/status` pokazuje źródła z pakietu zapisanego w D1. Późniejsze oceny projektu są dołączone osobno w `subsequent_project_reviews`. W starym pakiecie część identyfikatorów PMID mogła pozostać pusta.
+
+Odrębne zadanie typu `measurement_review` musi mieć jawny wpis w zaufanej konfiguracji z identyfikatorem publikacji. Worker pobiera źródło, opis pomiaru i położenie tabeli lub wyniku z rejestru projektu z potwierdzoną zgodnością bibliograficzną oraz dostępem do pełnego tekstu, suplementu lub publicznych danych. Każda rola wskazuje ograniczenie do weryfikacji i konkurencyjne wyjaśnienie dla każdego źródła. Rejestr jest wynikiem przesiewu piśmiennictwa. Ocena gotowości do wniosku biologicznego lub klinicznego wymaga dalszej analizy.
+
+Dotychczasowe zadania i ich odpowiedzi pozostają w D1. Ukończone zadania nie są odtwarzane. Rozpoczęty dawny formularz bibliograficzny wymaga osobnej oceny, a rejestr kolejki eliminuje ponowne zlecenia dla już sprawdzonych publikacji. Przy innym DOI dla zapisanego PMID formularz wymaga wyjaśnienia konfliktu. Uznanie alternatywnego PMID wymaga zgodności DOI i jawnego przypisania alternatywnego identyfikatora w rejestrze projektu. Pojemność D1, limit zapytań modelowych i źródło metadanych są opisane powyżej.

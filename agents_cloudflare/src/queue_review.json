@@ -1,0 +1,862 @@
+{
+  "schema_version": 1,
+  "screened_on": "2026-12-05",
+  "scope": "Project screening of the fixed 30 public records. Results apply to inspected material only. Source-file locators distinguish full texts, supplements and abstracts. Prior archive incomplete.",
+  "selection_file": "https://github.com/dawid4310-ai/DAWID/tree/ba145889d426dc165e157d59f4e753bbf6985480/.evar-state/state/metadata/20261201T235015859013Z",
+  "coverage_gap_outside_batch": 7,
+  "pubmed_abstracts": 29,
+  "clinical_cause_confirmed": false,
+  "records": [
+    {
+      "position": 1,
+      "pmid": "43107086",
+      "doi": "10.1016/j.jvscit.2026.102556",
+      "title": "Physician-modified endografts for type B aortic dissection with insufficient proximal landing zone.",
+      "verified_identity": true,
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43107086/",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13815364/",
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/43107086/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC13815364/",
+        "https://api.crossref.org/works/10.1016/j.jvscit.2026.102556"
+      ],
+      "has_pubmed_abstract": true,
+      "alternate_pmids": [],
+      "prior_index_match": "unresolved_in_incomplete_index",
+      "access_level": "full_text",
+      "access": "Pełny tekst JATS PMC i abstrakt",
+      "locator": "Pełny tekst XML, część Case series, Case 1 i Case 2, podpisy rycin 1–2, Conclusions.",
+      "measurements": "W serii trzech pacjentów po TEVAR z powodu rozwarstwienia typu B: u jednego zakrzepica światła rzekomego i zmiana wymiarów aorty po 6 miesiącach, u drugiego angio-TK po roku bez przecieku, u trzeciego utrata z obserwacji.",
+      "barrier": "W odczytanym materiale brak pomiarów ekspozycji na IS połączonych z odbudową funkcji bariery i oceną udziału AHR.",
+      "evar": "Pośredni przykład obrazowania po TEVAR. Odcinek piersiowy, rozwarstwienie i brak oznaczenia IS ograniczają wykorzystanie do pytania o AAA po EVAR.",
+      "barrier_pair_verified": false,
+      "clinical_pair_verified": false,
+      "limitations": "Trzy obserwacje, różna długość kontroli. W JATS nie znaleziono elementu supplementary-material. Nie przeprowadzano odczytu obrazów ani analizy danych indywidualnych.",
+      "access_notes": []
+    },
+    {
+      "position": 2,
+      "pmid": "43098646",
+      "doi": "10.1053/j.semvascsurg.2026.11.002",
+      "title": "A trans-Atlantic, expert-based Delphi consensus document on the management of patients with abdominal aortic aneurysms.",
+      "verified_identity": true,
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43098646/",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43098646/",
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/43098646/",
+        "https://api.crossref.org/works/10.1053/j.semvascsurg.2026.11.002",
+        "https://www.sciencedirect.com/science/article/pii/S0895796726000864",
+        "https://api.elsevier.com/content/article/PII:S0895796726000864?httpAccept=text/xml",
+        "https://doi.org/10.48620/102903"
+      ],
+      "has_pubmed_abstract": true,
+      "alternate_pmids": [],
+      "prior_index_match": "unresolved_in_incomplete_index",
+      "access_level": "abstract",
+      "access": "Metadane i abstrakt PubMed",
+      "locator": "Abstrakt, Methods i Results: opis 3 rund i odpowiedzi na scenariusz kontroli po EVAR.",
+      "measurements": "Głosy 25 ekspertów europejskich i 25 amerykańskich m.in. o kontroli duplex po prawidłowym angio-TK.",
+      "barrier": "W odczytanym materiale brak pomiarów ekspozycji na IS połączonych z odbudową funkcji bariery i oceną udziału AHR.",
+      "evar": "Przeciek i jego brak są cechami hipotetycznego scenariusza głosowania. Nie opisano pomiaru u uczestników po EVAR.",
+      "barrier_pair_verified": false,
+      "clinical_pair_verified": false,
+      "limitations": "Oceniono materiał powiązany z rekordem; pełnego tekstu i suplementów nie zweryfikowano.",
+      "access_notes": [
+        "Strona wydawcy: 403",
+        "API wydawcy: kod 200; brak treści artykułu w odpowiedzi coredata.",
+        "Miejsce otwartego dostępu według OpenAlex: 200 (strona informacyjna, bez odczytu dokumentu)."
+      ]
+    },
+    {
+      "position": 3,
+      "pmid": "43098645",
+      "doi": "10.1053/j.semvascsurg.2026.09.002",
+      "title": "Future directions in aorto-iliac aneurysm repair and integration of artificial intelligence.",
+      "verified_identity": true,
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43098645/",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43098645/",
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/43098645/",
+        "https://api.crossref.org/works/10.1053/j.semvascsurg.2026.09.002",
+        "https://www.sciencedirect.com/science/article/pii/S0895796726000748/pdf"
+      ],
+      "has_pubmed_abstract": true,
+      "alternate_pmids": [],
+      "prior_index_match": "unresolved_in_incomplete_index",
+      "access_level": "abstract",
+      "access": "Metadane i abstrakt PubMed",
+      "locator": "Abstrakt, zdania o zautomatyzowanej analizie obrazów i późnych powikłaniach.",
+      "measurements": "Przegląd zastosowań AI w ocenie anatomii, przewidywaniu wzrostu i wykrywaniu powikłań.",
+      "barrier": "W odczytanym materiale brak pomiarów ekspozycji na IS połączonych z odbudową funkcji bariery i oceną udziału AHR.",
+      "evar": "Źródło wtórne. Brak wskazanej kohorty z oznaczeniem IS i obserwacją przecieku.",
+      "barrier_pair_verified": false,
+      "clinical_pair_verified": false,
+      "limitations": "Oceniono materiał powiązany z rekordem; pełnego tekstu i suplementów nie zweryfikowano.",
+      "access_notes": [
+        "Miejsce otwartego dostępu według OpenAlex: 403."
+      ]
+    },
+    {
+      "position": 4,
+      "pmid": "43098642",
+      "doi": "10.1053/j.semvascsurg.2026.06.006",
+      "title": "Conversion to open repair: Epidemiology, strategies, and outcomes.",
+      "verified_identity": true,
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43098642/",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43098642/",
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/43098642/",
+        "https://api.crossref.org/works/10.1053/j.semvascsurg.2026.06.006"
+      ],
+      "has_pubmed_abstract": true,
+      "alternate_pmids": [],
+      "prior_index_match": "unresolved_in_incomplete_index",
+      "access_level": "abstract",
+      "access": "Metadane i abstrakt PubMed",
+      "locator": "Abstrakt, część o wskazaniach do konwersji i zbiorczych wynikach po operacji.",
+      "measurements": "Przegląd wskazań do konwersji po EVAR i wyników po operacji. Autorzy wymieniają przeciek Ia jako częsty powód planowej konwersji.",
+      "barrier": "W odczytanym materiale brak pomiarów ekspozycji na IS połączonych z odbudową funkcji bariery i oceną udziału AHR.",
+      "evar": "Selekcja pacjentów do konwersji. Wzmianka o powikłaniach nerkowych nie dostarcza wyniku oznaczenia IS.",
+      "barrier_pair_verified": false,
+      "clinical_pair_verified": false,
+      "limitations": "Oceniono materiał powiązany z rekordem; pełnego tekstu i suplementów nie zweryfikowano.",
+      "access_notes": []
+    },
+    {
+      "position": 5,
+      "pmid": "43098641",
+      "doi": "10.1053/j.semvascsurg.2026.07.002",
+      "title": "Challenges and new insights on estimating the effect of reintervention after EVAR.",
+      "verified_identity": true,
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43098641/",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43098641/",
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/43098641/",
+        "https://api.crossref.org/works/10.1053/j.semvascsurg.2026.07.002",
+        "https://www.sciencedirect.com/science/article/pii/S0895796726000475",
+        "https://api.elsevier.com/content/article/PII:S0895796726000475?httpAccept=text/xml"
+      ],
+      "has_pubmed_abstract": true,
+      "alternate_pmids": [],
+      "prior_index_match": "unresolved_in_incomplete_index",
+      "access_level": "abstract",
+      "access": "Metadane i abstrakt PubMed",
+      "locator": "Abstrakt, opis rejestru VQI, zmiennej czasowej i punktu końcowego.",
+      "measurements": "Retrospektywna analiza reinterwencji do 2 lat po EVAR jako ekspozycji zmiennej w czasie i śmiertelności ogólnej jako wyniku. Przeciek omówiono jako możliwy czynnik zmieniający się w obserwacji.",
+      "barrier": "W odczytanym materiale brak pomiarów ekspozycji na IS połączonych z odbudową funkcji bariery i oceną udziału AHR.",
+      "evar": "W odczytanym opisie brakuje pomiaru IS poprzedzającego rozpoznanie przecieku. Metody przydatne do rozważenia zakłócenia zależnego od czasu, bez oszacowania poszukiwanego związku.",
+      "barrier_pair_verified": false,
+      "clinical_pair_verified": false,
+      "limitations": "Oceniono materiał powiązany z rekordem; pełnego tekstu i suplementów nie zweryfikowano.",
+      "access_notes": [
+        "Strona wydawcy: 403",
+        "API wydawcy: kod 200; brak treści artykułu w odpowiedzi coredata."
+      ]
+    },
+    {
+      "position": 6,
+      "pmid": "43098640",
+      "doi": "10.1053/j.semvascsurg.2026.07.001",
+      "title": "Reintervention after endovascular infrarenal aortic aneurysm repair: Outcomes and implications for long-term success.",
+      "verified_identity": true,
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43098640/",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43098640/",
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/43098640/"
+      ],
+      "has_pubmed_abstract": true,
+      "alternate_pmids": [],
+      "prior_index_match": "unresolved_in_incomplete_index",
+      "access_level": "abstract",
+      "access": "Metadane i abstrakt PubMed",
+      "locator": "Abstrakt, część o przyczynach późnego niepowodzenia i czynnikach reinterwencji.",
+      "measurements": "Przegląd dotyczący reinterwencji po EVAR, niewydolności uszczelnienia i przecieków typu II/III; omawia także brak regresji worka.",
+      "barrier": "W odczytanym materiale brak pomiarów ekspozycji na IS połączonych z odbudową funkcji bariery i oceną udziału AHR.",
+      "evar": "Wyniki wtórne. W abstrakcie brak powiązania stężenia IS z obrazowaniem u tej samej osoby.",
+      "barrier_pair_verified": false,
+      "clinical_pair_verified": false,
+      "limitations": "Oceniono materiał powiązany z rekordem; pełnego tekstu i suplementów nie zweryfikowano.",
+      "access_notes": []
+    },
+    {
+      "position": 7,
+      "pmid": "43098639",
+      "doi": "10.1053/j.semvascsurg.2026.03.006",
+      "title": "Medicare claims data accurately identify reinterventions following endovascular AAA repair.",
+      "verified_identity": true,
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43098639/",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13812648/",
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/43098639/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC13812648/",
+        "https://api.crossref.org/works/10.1053/j.semvascsurg.2026.03.006",
+        "https://pmc.ncbi.nlm.nih.gov/articles/instance/13812648/bin/NIHMS2167075-supplement-1.docx",
+        "https://www.sciencedirect.com/science/article/pii/S0895796726000256",
+        "https://api.elsevier.com/content/article/PII:S0895796726000256?httpAccept=text/xml"
+      ],
+      "has_pubmed_abstract": true,
+      "alternate_pmids": [],
+      "prior_index_match": "unresolved_in_incomplete_index",
+      "access_level": "full_text",
+      "access": "Pełny tekst autorski HTML PMC i abstrakt; zidentyfikowano link do suplementu",
+      "locator": "Pełny tekst PMC, Methods: Patients and Data Sources oraz Code Selection; Results: Patient cohort, tabela 1 i Reinterventions-chart review.",
+      "measurements": "Po planowym EVAR: dokumentacja w 4 ośrodkach, 504 pacjentów i 305 osób z powiązanymi danymi Medicare. Reinterwencje zweryfikowano z dokumentacją. Tabela 1 podaje kategorię kreatyniny, m.in. >1,8 mg/dl/dializa/brak informacji.",
+      "barrier": "W odczytanym materiale brak pomiarów ekspozycji na IS połączonych z odbudową funkcji bariery i oceną udziału AHR.",
+      "evar": "Kody obejmują zabiegi z wielu przyczyn, w tym z powodu przecieków. Zdarzenie proceduralne nie określa początku i utrzymywania przecieku. Brak chemicznego oznaczenia IS w opisie zmiennych i tabeli 1.",
+      "barrier_pair_verified": false,
+      "clinical_pair_verified": false,
+      "limitations": "Suplement opisano jako wykaz kodów; próba pobrania wskazanego DOCX zwróciła HTML. Nie zweryfikowano zawartości pliku.",
+      "access_notes": [
+        "Strona wydawcy: 403",
+        "API wydawcy: kod 200; brak treści artykułu w odpowiedzi coredata."
+      ]
+    },
+    {
+      "position": 8,
+      "pmid": "43098638",
+      "doi": "10.1053/j.semvascsurg.2026.07.005",
+      "title": "Compliance with follow-up after endovascular aneurysm repair.",
+      "verified_identity": true,
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43098638/",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43098638/",
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/43098638/",
+        "https://api.crossref.org/works/10.1053/j.semvascsurg.2026.07.005",
+        "https://www.sciencedirect.com/science/article/pii/S0895796726000505/pdf"
+      ],
+      "has_pubmed_abstract": true,
+      "alternate_pmids": [],
+      "prior_index_match": "unresolved_in_incomplete_index",
+      "access_level": "abstract",
+      "access": "Metadane i abstrakt PubMed",
+      "locator": "Abstrakt, fragmenty o terminach angio-TK, przestrzeganiu kontroli i ryzyku nefrotoksyczności kontrastu.",
+      "measurements": "Przegląd schematów kontroli i przestrzegania zaleceń obrazowych po EVAR.",
+      "barrier": "W odczytanym materiale brak pomiarów ekspozycji na IS połączonych z odbudową funkcji bariery i oceną udziału AHR.",
+      "evar": "Pomocniczo dla planowania obserwacji i możliwego błędu wykrywania. Brak podanej serii chemicznych pomiarów IS.",
+      "barrier_pair_verified": false,
+      "clinical_pair_verified": false,
+      "limitations": "Oceniono materiał powiązany z rekordem; pełnego tekstu i suplementów nie zweryfikowano.",
+      "access_notes": [
+        "Miejsce otwartego dostępu według OpenAlex: 403."
+      ]
+    },
+    {
+      "position": 9,
+      "pmid": "43098637",
+      "doi": "10.1053/j.semvascsurg.2026.09.008",
+      "title": "Contemporary endovascular management of iliac artery aneurysms: Bell-bottom, internal iliac exclusion, and branch preservation techniques.",
+      "verified_identity": true,
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43098637/",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43098637/",
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/43098637/",
+        "https://api.crossref.org/works/10.1053/j.semvascsurg.2026.09.008",
+        "https://www.sciencedirect.com/science/article/pii/S0895796726000803/pdf"
+      ],
+      "has_pubmed_abstract": true,
+      "alternate_pmids": [],
+      "prior_index_match": "unresolved_in_incomplete_index",
+      "access_level": "abstract",
+      "access": "Metadane i abstrakt PubMed",
+      "locator": "Abstrakt, fragmenty o drożności tętnicy biodrowej i zastosowaniu rekonstrukcji przy przecieku Ib.",
+      "measurements": "Przegląd technik dystalnego uszczelnienia i zachowania perfuzji przy tętniakach biodrowych. Przeciek Ib wymieniono jako wskazanie do zabiegu.",
+      "barrier": "W odczytanym materiale brak pomiarów ekspozycji na IS połączonych z odbudową funkcji bariery i oceną udziału AHR.",
+      "evar": "Dane o technice i drożności kończyn stentgraftu. W abstrakcie brak ekspozycji na IS.",
+      "barrier_pair_verified": false,
+      "clinical_pair_verified": false,
+      "limitations": "Oceniono materiał powiązany z rekordem; pełnego tekstu i suplementów nie zweryfikowano.",
+      "access_notes": [
+        "Miejsce otwartego dostępu według OpenAlex: 403."
+      ]
+    },
+    {
+      "position": 10,
+      "pmid": "43098636",
+      "doi": "10.1053/j.semvascsurg.2026.07.006",
+      "title": "Active aneurysm sac management at time of implant.",
+      "verified_identity": true,
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43098636/",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43098636/",
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/43098636/",
+        "https://api.crossref.org/works/10.1053/j.semvascsurg.2026.07.006",
+        "https://www.sciencedirect.com/science/article/pii/S0895796726000517",
+        "https://api.elsevier.com/content/article/PII:S0895796726000517?httpAccept=text/xml"
+      ],
+      "has_pubmed_abstract": true,
+      "alternate_pmids": [],
+      "prior_index_match": "unresolved_in_incomplete_index",
+      "access_level": "abstract",
+      "access": "Metadane i abstrakt PubMed",
+      "locator": "Abstrakt, część o zmianie wymiarów worka, pomiarze ciśnienia podczas implantacji i embolizacji.",
+      "measurements": "Przegląd mechanicznych metod postępowania z workiem tętniaka, w tym monitorowania ciśnienia i embolizacji.",
+      "barrier": "W odczytanym materiale brak pomiarów ekspozycji na IS połączonych z odbudową funkcji bariery i oceną udziału AHR.",
+      "evar": "Wskazówka dotycząca konkurencyjnych mechanizmów i pomiarów. Brak zgłoszonego oznaczenia IS lub protokołu łączącego je z ujawnieniem przecieku.",
+      "barrier_pair_verified": false,
+      "clinical_pair_verified": false,
+      "limitations": "Oceniono materiał powiązany z rekordem; pełnego tekstu i suplementów nie zweryfikowano.",
+      "access_notes": [
+        "Strona wydawcy: 403",
+        "API wydawcy: kod 200; brak treści artykułu w odpowiedzi coredata."
+      ]
+    },
+    {
+      "position": 11,
+      "pmid": "43098635",
+      "doi": "10.1053/j.semvascsurg.2026.06.005",
+      "title": "Racial and sex-based disparities in aortoiliac aneurysm repairs and trials.",
+      "verified_identity": true,
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43098635/",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43098635/",
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/43098635/",
+        "https://api.crossref.org/works/10.1053/j.semvascsurg.2026.06.005"
+      ],
+      "has_pubmed_abstract": true,
+      "alternate_pmids": [],
+      "prior_index_match": "unresolved_in_incomplete_index",
+      "access_level": "abstract",
+      "access": "Metadane i abstrakt PubMed",
+      "locator": "Abstrakt, zakres narracyjnego przeglądu nierówności i reprezentacji w badaniach.",
+      "measurements": "Przegląd płci i pochodzenia, dostępu do interwencji AAA i wyników okołooperacyjnych oraz długoterminowych.",
+      "barrier": "W odczytanym materiale brak pomiarów ekspozycji na IS połączonych z odbudową funkcji bariery i oceną udziału AHR.",
+      "evar": "W abstrakcie brak pomiaru IS z obrazowaniem przecieku.",
+      "barrier_pair_verified": false,
+      "clinical_pair_verified": false,
+      "limitations": "Oceniono materiał powiązany z rekordem; pełnego tekstu i suplementów nie zweryfikowano.",
+      "access_notes": []
+    },
+    {
+      "position": 12,
+      "pmid": "43098634",
+      "doi": "10.1053/j.semvascsurg.2026.07.011",
+      "title": "Open versus endovascular repair of infrarenal aortic aneurysms: What is the most recent evidence?",
+      "verified_identity": true,
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43098634/",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43098634/",
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/43098634/",
+        "https://api.crossref.org/works/10.1053/j.semvascsurg.2026.07.011"
+      ],
+      "has_pubmed_abstract": true,
+      "alternate_pmids": [],
+      "prior_index_match": "unresolved_in_incomplete_index",
+      "access_level": "abstract",
+      "access": "Metadane i abstrakt PubMed",
+      "locator": "Abstrakt, część porównująca przeżycie i reinterwencje po EVAR oraz operacji otwartej.",
+      "measurements": "Synteza badań dotyczących śmiertelności, przeżycia oraz reinterwencji po EVAR i operacji otwartej.",
+      "barrier": "W odczytanym materiale brak pomiarów ekspozycji na IS połączonych z odbudową funkcji bariery i oceną udziału AHR.",
+      "evar": "Publikacja zestawia wyniki różnych strategii leczenia. Abstrakt nie opisuje oznaczeń IS.",
+      "barrier_pair_verified": false,
+      "clinical_pair_verified": false,
+      "limitations": "Oceniono materiał powiązany z rekordem; pełnego tekstu i suplementów nie zweryfikowano.",
+      "access_notes": []
+    },
+    {
+      "position": 13,
+      "pmid": "43098633",
+      "doi": "10.1053/j.semvascsurg.2026.07.007",
+      "title": "The evidence behind centralization of aortic care: A scoping review.",
+      "verified_identity": true,
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43098633/",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43098633/",
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/43098633/",
+        "https://api.crossref.org/works/10.1053/j.semvascsurg.2026.07.007",
+        "https://pure.au.dk/portal/en/publications/c3a96d9b-98ab-4611-9433-7d6fa32b5f7f"
+      ],
+      "has_pubmed_abstract": true,
+      "alternate_pmids": [],
+      "prior_index_match": "unresolved_in_incomplete_index",
+      "access_level": "abstract",
+      "access": "Metadane i abstrakt PubMed",
+      "locator": "Abstrakt, fragment o liczbie zabiegów w ośrodku, śmiertelności i failure to rescue.",
+      "measurements": "Przegląd zależności między skalą działalności ośrodka i wynikami leczenia po operacji otwartej oraz EVAR.",
+      "barrier": "W odczytanym materiale brak pomiarów ekspozycji na IS połączonych z odbudową funkcji bariery i oceną udziału AHR.",
+      "evar": "Zestawienie wyników organizacji opieki. W abstrakcie brak powiązanego pomiaru IS i przecieku.",
+      "barrier_pair_verified": false,
+      "clinical_pair_verified": false,
+      "limitations": "Oceniono materiał powiązany z rekordem; pełnego tekstu i suplementów nie zweryfikowano.",
+      "access_notes": [
+        "Miejsce otwartego dostępu według OpenAlex: 200 (strona informacyjna, bez odczytu dokumentu)."
+      ]
+    },
+    {
+      "position": 14,
+      "pmid": "43098630",
+      "doi": "10.1053/j.semvascsurg.2026.11.001",
+      "title": "Aortoiliac aneurysms: Often overlooked, but never forgotten.",
+      "verified_identity": true,
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43098630/",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43098630/",
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/43098630/",
+        "https://api.crossref.org/works/10.1053/j.semvascsurg.2026.11.001",
+        "https://www.sciencedirect.com/science/article/pii/S0895796726000852",
+        "https://api.elsevier.com/content/article/PII:S0895796726000852?httpAccept=text/xml"
+      ],
+      "has_pubmed_abstract": false,
+      "alternate_pmids": [],
+      "prior_index_match": "unresolved_in_incomplete_index",
+      "access_level": "metadata_only",
+      "access": "Metadane PubMed, Crossref i wydawcy, brak abstraktu",
+      "locator": "Rekord PubMed: PublicationType = Editorial, brak Abstract; publiczny rekord wydawcy XML: coredata.",
+      "measurements": "Brak opisu metod i pomiarów w dostępnym rekordzie redakcyjnym.",
+      "barrier": "Treść artykułu pozostaje nierozstrzygnięta.",
+      "evar": "Treść merytoryczna nierozstrzygnięta. Niedostępny w tym odczycie artykuł i brak abstraktu uniemożliwiają rozstrzygnięcie na podstawie materiału.",
+      "barrier_pair_verified": false,
+      "clinical_pair_verified": false,
+      "limitations": "Strona wydawcy zwróciła HTTP 403, publiczne API XML tylko coredata. Na tej podstawie nie można wykluczyć informacji w pełnym tekście.",
+      "access_notes": [
+        "Strona wydawcy: 403",
+        "API wydawcy: kod 200; brak treści artykułu w odpowiedzi coredata."
+      ]
+    },
+    {
+      "position": 15,
+      "pmid": "43110352",
+      "doi": "10.1016/j.avsg.2026.11.027",
+      "title": "The Impact of Artificial Intelligence on the Surveillance and Management of Aortic, Carotid, and Peripheral Arterial Diseases: A Systematic Review.",
+      "verified_identity": true,
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43110352/",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43110352/",
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/43110352/",
+        "https://api.crossref.org/works/10.1016/j.avsg.2026.11.027",
+        "https://www.sciencedirect.com/science/article/pii/S0890509626008381",
+        "https://www.annalsofvascularsurgery.com/article/S0890-5096(26)00838-1/pdf"
+      ],
+      "has_pubmed_abstract": true,
+      "alternate_pmids": [],
+      "prior_index_match": "unresolved_in_incomplete_index",
+      "access_level": "abstract",
+      "access": "Metadane i abstrakt PubMed",
+      "locator": "Abstrakt, Methods i Results: 22 prace, segmentacja worka i skrzepliny oraz wyniki predykcji.",
+      "measurements": "Przegląd systematyczny obejmujący modele wykrywania i prognozowania powikłań naczyniowych, pomiaru worka i segmentacji skrzepliny; przytoczone AUC dotyczą różnych zadań.",
+      "barrier": "W odczytanym materiale brak pomiarów ekspozycji na IS połączonych z odbudową funkcji bariery i oceną udziału AHR.",
+      "evar": "Wskazówka dotycząca pomiaru obrazowego. W abstrakcie brak chronologicznie powiązanego oznaczenia IS u pacjentów.",
+      "barrier_pair_verified": false,
+      "clinical_pair_verified": false,
+      "limitations": "Oceniono materiał powiązany z rekordem; pełnego tekstu i suplementów nie zweryfikowano.",
+      "access_notes": [
+        "Strona wydawcy: 403",
+        "Miejsce otwartego dostępu według OpenAlex: 403."
+      ]
+    },
+    {
+      "position": 16,
+      "pmid": "43110323",
+      "doi": "10.1016/j.ejvs.2026.11.048",
+      "title": "Sex Related Outcomes after Endovascular Repair of Complex and Thoraco-abdominal Aortic Aneurysms: The SERENA Study.",
+      "verified_identity": true,
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43110323/",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43110323/",
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/43110323/"
+      ],
+      "has_pubmed_abstract": true,
+      "alternate_pmids": [],
+      "prior_index_match": "unresolved_in_incomplete_index",
+      "access_level": "abstract",
+      "access": "Abstrakt NCBI; treści pełnego artykułu i suplementów nie zweryfikowano.",
+      "locator": "Abstrakt, Methods i Results",
+      "measurements": "Retrospektywna seria 403 zabiegów złożonego EVAR. Zdarzenia aortalne i śmiertelność do 5 lat. Ujęto płeć, średnicę tętniaka i niewydolność nerek.",
+      "barrier": "W odczytanym zakresie brak oznaczonej ekspozycji IS z czynnościową naprawą bariery i oceną udziału AHR.",
+      "evar": "Opisano złożony wynik aortalny, bez potwierdzonego pomiaru IS i datowanego przecieku u tych samych osób.",
+      "barrier_pair_verified": false,
+      "clinical_pair_verified": false,
+      "limitations": "Niewydolność nerek jest odrębnym czynnikiem. Abstrakt nie podaje danych osobniczych dla IS.",
+      "access_notes": [
+        "Strona wydawcy HTTP 403"
+      ]
+    },
+    {
+      "position": 17,
+      "pmid": "43109896",
+      "doi": "10.1177/15266028261509157",
+      "title": "Prognostic Value of Sealing Length and Stent Migration for Secondary Type 1 Endoleak After TEVAR for Descending Thoracic Aortic Aneurysms.",
+      "verified_identity": true,
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43109896/",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43109896/",
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/43109896/"
+      ],
+      "has_pubmed_abstract": true,
+      "alternate_pmids": [],
+      "prior_index_match": "unresolved_in_incomplete_index",
+      "access_level": "abstract",
+      "access": "Abstrakt NCBI; treści pełnego artykułu i suplementów nie zweryfikowano.",
+      "locator": "Abstrakt, Methods i Results",
+      "measurements": "57 pacjentów po TEVAR tętniaka aorty zstępującej. W seryjnych CTA mierzono przyleganie stentgraftu i jego pozycję; odnotowano 7 późnych przecieków Ia i 9 Ib.",
+      "barrier": "W odczytanym zakresie brak oznaczonej ekspozycji IS z czynnościową naprawą bariery i oceną udziału AHR.",
+      "evar": "Seryjne obrazowanie uwzględnia CTA przed rozpoznaniem przecieku. Dane wspierają ocenę geometrycznego wyjaśnienia dla typu I w aorcie piersiowej; w abstrakcie brak chemicznego oznaczenia IS.",
+      "barrier_pair_verified": false,
+      "clinical_pair_verified": false,
+      "limitations": "Anatomiczne miejsce i typ zabiegu ograniczają odniesienie do brzusznego EVAR. Pełnego tekstu nie zweryfikowano.",
+      "access_notes": [
+        "Strona wydawcy HTTP 403"
+      ]
+    },
+    {
+      "position": 18,
+      "pmid": "43103627",
+      "doi": "10.1016/j.avsg.2026.11.008",
+      "title": "Long-Term Durability and Outcomes of Thoracic Endovascular Aortic Repair for Blunt Thoracic Aortic Injury: A Single-Institution Experience with Extended Radiographic Follow-Up.",
+      "verified_identity": true,
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43103627/",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43103627/",
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/43103627/"
+      ],
+      "has_pubmed_abstract": true,
+      "alternate_pmids": [],
+      "prior_index_match": "unresolved_in_incomplete_index",
+      "access_level": "abstract",
+      "access": "Abstrakt NCBI; treści pełnego artykułu i suplementów nie zweryfikowano.",
+      "locator": "Abstrakt, Methods i Results",
+      "measurements": "46 chorych po urazie aorty piersiowej i TEVAR. Kontrolne TK dostępne dla 31 osób; w ocenionych badaniach nie zaobserwowano przecieków ani migracji.",
+      "barrier": "W odczytanym zakresie brak oznaczonej ekspozycji IS z czynnościową naprawą bariery i oceną udziału AHR.",
+      "evar": "Częściowy wynik obrazowania po urazie. Abstrakt nie wiąże go z ekspozycją na IS.",
+      "barrier_pair_verified": false,
+      "clinical_pair_verified": false,
+      "limitations": "Brak pełnego obrazowania całej serii. Obserwacja po urazie aorty piersiowej.",
+      "access_notes": [
+        "Strona wydawcy HTTP 403"
+      ]
+    },
+    {
+      "position": 19,
+      "pmid": "43102541",
+      "doi": "10.1186/s42155-026-00809-1",
+      "title": "Intraoperative aneurysm sac embolization using an N-butyl-2-cyanoacrylate-Lipiodol-ethanol mixture during emergency endovascular repair of ruptured abdominal aortic aneurysm: initial clinical experience.",
+      "verified_identity": true,
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43102541/",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13815117/",
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/43102541/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC13815117/"
+      ],
+      "has_pubmed_abstract": true,
+      "alternate_pmids": [],
+      "prior_index_match": "unresolved_in_incomplete_index",
+      "access_level": "full_text",
+      "access": "Pełny tekst HTML wydawcy i JATS PMC; opis suplementu wideo.",
+      "locator": "PMC13815117, Materials and methods §Sec2, Results §Sec3, tabela 1; Supplementary Information §Sec6 i opis MOESM1",
+      "measurements": "4 chorych z pękniętym AAA poddano EVAR z embolizacją worka. U 2 przed embolizacją widoczny typ II, w jednym przypadku równocześnie typ IV. W 1. dobie u ocalałych przecieków nie wykryto. TK z kontrastem sięgała 35 mies. u 2 osób i 24 mies. u 1. Dalsze wymiary worka i wyniki podano osobno.",
+      "barrier": "W odczytanym zakresie brak oznaczonej ekspozycji IS z czynnościową naprawą bariery i oceną udziału AHR.",
+      "evar": "Częściowy, bezpośrednio udokumentowany kliniczny wynik. Tekst i tabela podają harmonogram obrazowania i ekspozycję na interwencję. Nie przedstawiono sparowanego wyniku IS przed przeciekiem.",
+      "barrier_pair_verified": false,
+      "clinical_pair_verified": false,
+      "limitations": "Opis pliku MP4 przedstawia angiografię przypadku 2; filmu nie analizowano klatka po klatce. Brak grupy kontrolnej. Przy niewydolności nerek pacjent miał później TK bez kontrastu.",
+      "access_notes": [
+        "Strona wydawcy HTTP 200"
+      ]
+    },
+    {
+      "position": 20,
+      "pmid": "43098508",
+      "doi": "10.1016/j.ejvs.2026.11.044",
+      "title": "Outcomes for Open, Endovascular, and Hybrid Treatment for Non-A Non-B Aortic Dissections: A Systematic Review and Meta-Analysis.",
+      "verified_identity": true,
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43098508/",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43098508/",
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/43098508/"
+      ],
+      "has_pubmed_abstract": true,
+      "alternate_pmids": [],
+      "prior_index_match": "unresolved_in_incomplete_index",
+      "access_level": "abstract",
+      "access": "Abstrakt NCBI; treści pełnego artykułu i suplementów nie zweryfikowano.",
+      "locator": "Abstrakt, Methods i Results",
+      "measurements": "Synteza obserwacyjnych serii rozwarstwienia aorty non-A non-B: 18 badań, 1062 osoby, zgrupowane odsetki zdarzeń, w tym przecieków dla leczenia endowaskularnego i hybrydowego.",
+      "barrier": "W odczytanym zakresie brak oznaczonej ekspozycji IS z czynnościową naprawą bariery i oceną udziału AHR.",
+      "evar": "Wyniki zbiorcze z innych populacji i strategii. Abstrakt nie przedstawia par IS–przeciek.",
+      "barrier_pair_verified": false,
+      "clinical_pair_verified": false,
+      "limitations": "Dane wtórne; brak porównania między metodami i brak powiązania osobniczego z ekspozycją.",
+      "access_notes": [
+        "Strona wydawcy HTTP 403"
+      ]
+    },
+    {
+      "position": 21,
+      "pmid": "43098261",
+      "doi": "10.1016/j.avsg.2026.11.028",
+      "title": "Challenges and Management Strategies for Endovascular Repair of Infrarenal Abdominal Aortic Aneurysm in Patients with Hostile Iliac Artery Anatomy: A Literature Review.",
+      "verified_identity": true,
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43098261/",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43098261/",
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/43098261/"
+      ],
+      "has_pubmed_abstract": true,
+      "alternate_pmids": [],
+      "prior_index_match": "unresolved_in_incomplete_index",
+      "access_level": "abstract",
+      "access": "Abstrakt NCBI; treści pełnego artykułu i suplementów nie zweryfikowano.",
+      "locator": "Abstrakt przeglądu",
+      "measurements": "Przegląd anatomii tętnic biodrowych, technik dostępu i dystalnego uszczelnienia w EVAR; omówiono m.in. ryzyko typu Ib.",
+      "barrier": "W odczytanym zakresie brak oznaczonej ekspozycji IS z czynnościową naprawą bariery i oceną udziału AHR.",
+      "evar": "Kontekst technicznego mechanizmu przecieku. W abstrakcie nie ma pierwotnego pomiaru IS powiązanego z przeciekiem.",
+      "barrier_pair_verified": false,
+      "clinical_pair_verified": false,
+      "limitations": "Przegląd piśmiennictwa.",
+      "access_notes": [
+        "Strona wydawcy HTTP 403"
+      ]
+    },
+    {
+      "position": 22,
+      "pmid": "43097511",
+      "doi": "10.1159/000551833",
+      "title": "Expression of Circulating MicroRNA before and after Abdominal Aneurysm Repair.",
+      "verified_identity": true,
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43097511/",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13262996/",
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/43097511/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC13262996/",
+        "https://pmc-oa-opendata.s3.amazonaws.com/PMC13262996.1/Supplementary_material-Suppl.1-s1.docx"
+      ],
+      "has_pubmed_abstract": true,
+      "alternate_pmids": [
+        "41920782"
+      ],
+      "prior_index_match": "DOI in archived PDF URL",
+      "access_level": "full_text",
+      "access": "Pełny JATS PMC z wcześniejszym PMID, abstrakt bieżącego PMID i odczyt DOCX z tabelą suplementarną.",
+      "locator": "PMC13262996 §s2-1 Study Design, §s2-2 Sample Processing, §s3 Results i ryc. 2–4 (podpisy), §s13 Data Availability; publiczny DOCX SD1, Supplementary Table 1",
+      "measurements": "39 osób, w tym 22 po EVAR i 17 po OSR. Krew przed zabiegiem, w 3. dniu, po 3 mies. i po roku. Metody: osocze EDTA, przechowywanie w −80°C, RT-qPCR czterech miRNA. U 10 osób po EVAR stwierdzono typ II, 9 po raz pierwszy w 3. dniu, 1 po 3 mies., u 2 utrzymywał się do roku. Tabela suplementarna podaje kolejno 9, 4 i 2 obecne przecieki. Wychwycono eksploracyjną różnicę miR-15a w 3. dniu; porównanie czterech miRNA EVAR i OSR nie wykazało różnic między grupami.",
+      "barrier": "W odczytanym zakresie brak oznaczonej ekspozycji IS z czynnościową naprawą bariery i oceną udziału AHR.",
+      "evar": "Najbliższy projektowo wzór: te same osoby, przedoperacyjna próbka i datowane przecieki typu II. Zmierzono miRNA. W metodach, wynikach i tabeli suplementu brak oznaczeń IS. Publicznie nie ma powiązanych osobniczych pomiarów IS.",
+      "barrier_pair_verified": false,
+      "clinical_pair_verified": false,
+      "limitations": "Abstrakt mówi o surowicy, metody o osoczu EDTA. Suplement zawiera zbiorcze CKD (4/22 EVAR), leki i powikłania; liczebności obserwowanych osób się zmieniają. Dane według autorów w ośrodku; brak potwierdzenia, że pozostały próbki dostępne do oznaczeń. Ekspresja miRNA w 3. dniu nie ustanawia przyczyny.",
+      "access_notes": [
+        "Strona wydawcy HTTP 403"
+      ],
+      "supplement_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13262996.1/Supplementary_material-Suppl.1-s1.docx",
+      "supplement_locator": "Supplementary Table 1, Comorbidity i T1/T2/T3 Complications",
+      "supplement_access": "Odczyt wszystkich komórek tabeli DOCX; wcześniejsza próba pobrania ogólnego archiwum suplementów z Europe PMC zakończyła się limitem czasu."
+    },
+    {
+      "position": 23,
+      "pmid": "43086048",
+      "doi": "10.3760/cma.j.cn112139-20260721-00318",
+      "title": "[Mid-term outcomes and prognostic factors after endovascular abdominal aortic aneurysm repair in patients aged 80 years or older].",
+      "verified_identity": true,
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43086048/",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43086048/",
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/43086048/"
+      ],
+      "has_pubmed_abstract": true,
+      "alternate_pmids": [],
+      "prior_index_match": "unresolved_in_incomplete_index",
+      "access_level": "abstract",
+      "access": "Abstrakt NCBI; treści pełnego artykułu i suplementów nie zweryfikowano.",
+      "locator": "Abstrakt angielski, Methods i Results",
+      "measurements": "105 chorych ≥80 lat po planowym EVAR; 95 z obserwacją. Mierzono m.in. kruchość, średnicę AAA, parametr mięśnia lędźwiowego i stosunek RDW do albuminy. Oceniono śmiertelność i zdarzenia złożone.",
+      "barrier": "W odczytanym zakresie brak oznaczonej ekspozycji IS z czynnościową naprawą bariery i oceną udziału AHR.",
+      "evar": "W odczycie nie przedstawiono datowanego IS przed przeciekiem ani wyników dla takiej pary.",
+      "barrier_pair_verified": false,
+      "clinical_pair_verified": false,
+      "limitations": "Albumina i RDW są odrębnymi pomiarami. DOI zapisany w NCBI; resolver DOI zwrócił 404.",
+      "access_notes": [
+        "Strona wydawcy HTTP 404"
+      ]
+    },
+    {
+      "position": 24,
+      "pmid": "43086047",
+      "doi": "10.3760/cma.j.cn112139-20260802-00331",
+      "title": "[Interpretation of updates to the 2026 edition of the European Society for Vascular Surgery guidelines on descending thoracic and thoraco-abdominal aortic diseases].",
+      "verified_identity": true,
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43086047/",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43086047/",
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/43086047/"
+      ],
+      "has_pubmed_abstract": true,
+      "alternate_pmids": [],
+      "prior_index_match": "unresolved_in_incomplete_index",
+      "access_level": "abstract",
+      "access": "Abstrakt NCBI; treści pełnego artykułu i suplementów nie zweryfikowano.",
+      "locator": "Abstrakt angielski",
+      "measurements": "Omówienie zmian w wytycznych dotyczących chorób aorty piersiowej i piersiowo-brzusznej, w tym klasyfikacji przecieków.",
+      "barrier": "W odczytanym zakresie brak oznaczonej ekspozycji IS z czynnościową naprawą bariery i oceną udziału AHR.",
+      "evar": "Źródło wtórne. W abstrakcie nie przedstawiono badanej kohorty z IS i przeciekiem.",
+      "barrier_pair_verified": false,
+      "clinical_pair_verified": false,
+      "limitations": "DOI zapisany w NCBI; resolver DOI zwrócił 404.",
+      "access_notes": [
+        "Strona wydawcy HTTP 404"
+      ]
+    },
+    {
+      "position": 25,
+      "pmid": "43094241",
+      "doi": "10.1002/ccd.71065",
+      "title": "Impact of Intravascular Ultrasound on Contrast Volume and Radiation Exposure in Endovascular Aortic Repair: A Retrospective Cohort Study.",
+      "verified_identity": true,
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43094241/",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43094241/",
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/43094241/"
+      ],
+      "has_pubmed_abstract": true,
+      "alternate_pmids": [],
+      "prior_index_match": "unresolved_in_incomplete_index",
+      "access_level": "abstract",
+      "access": "Abstrakt NCBI; treści pełnego artykułu i suplementów nie zweryfikowano.",
+      "locator": "Abstrakt, Methods i Results",
+      "measurements": "95 infrarenalnych EVAR. Kontrast, dawka promieniowania, technika IVUS; eksploracyjnie przecieki typu I/III w 30 dni: 2/68 w grupie IVUS i 2/24 w grupie bez IVUS.",
+      "barrier": "W odczytanym zakresie brak oznaczonej ekspozycji IS z czynnościową naprawą bariery i oceną udziału AHR.",
+      "evar": "Częściowy wynik po EVAR. Brak potwierdzenia oznaczeń IS przed zdarzeniem.",
+      "barrier_pair_verified": false,
+      "clinical_pair_verified": false,
+      "limitations": "Mało zdarzeń. Grupa IVUS liczyła 71, wyniki przecieku raportowano dla 68; różnicy populacji nie uzupełniano.",
+      "access_notes": [
+        "Strona wydawcy HTTP 403"
+      ]
+    },
+    {
+      "position": 26,
+      "pmid": "43085534",
+      "doi": "10.1016/j.avsg.2026.11.007",
+      "title": "Validation and Establishment of the Contrast Volume Prediction Model: For Optimizing Renal Efficiency in EVAR (the FORE-EVAR calculator).",
+      "verified_identity": true,
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43085534/",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43085534/",
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/43085534/"
+      ],
+      "has_pubmed_abstract": true,
+      "alternate_pmids": [],
+      "prior_index_match": "unresolved_in_incomplete_index",
+      "access_level": "abstract",
+      "access": "Abstrakt NCBI; treści pełnego artykułu i suplementów nie zweryfikowano.",
+      "locator": "Abstrakt, Methods i Results",
+      "measurements": "Model FORE-EVAR prognozuje ostre uszkodzenie nerek związane z kontrastem, na podstawie 49 417 zabiegów, z walidacją czasową u 7112 chorych. Oceniono przewidywanie ryzyka i zalecaną objętość kontrastu.",
+      "barrier": "W odczytanym zakresie brak oznaczonej ekspozycji IS z czynnościową naprawą bariery i oceną udziału AHR.",
+      "evar": "Dotyczy wyniku nerkowego. W odczycie brak chemicznego IS i ocenionej relacji z późniejszym przeciekiem.",
+      "barrier_pair_verified": false,
+      "clinical_pair_verified": false,
+      "limitations": "Kontrast i prognoza CA-AKI nie określają stężenia IS.",
+      "access_notes": [
+        "Strona wydawcy HTTP 403"
+      ]
+    },
+    {
+      "position": 27,
+      "pmid": "43085423",
+      "doi": "10.1177/15385744261513613",
+      "title": "From Bladder to Aorta: Mycobacterium bovis Endograft Infection Following Intravesical BCG Therapy.",
+      "verified_identity": true,
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43085423/",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43085423/",
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/43085423/"
+      ],
+      "has_pubmed_abstract": true,
+      "alternate_pmids": [],
+      "prior_index_match": "unresolved_in_incomplete_index",
+      "access_level": "abstract",
+      "access": "Abstrakt NCBI; treści pełnego artykułu i suplementów nie zweryfikowano.",
+      "locator": "Abstrakt opisu przypadku",
+      "measurements": "Opis jednego pacjenta po FEVAR z zakażeniem endoprotezy M. bovis; obrazowanie zbiorników okołoaortalnych i badanie mikrobiologiczne aspiratu.",
+      "barrier": "W odczytanym zakresie brak oznaczonej ekspozycji IS z czynnościową naprawą bariery i oceną udziału AHR.",
+      "evar": "Abstrakt nie podaje serii pomiarów IS ani datowanych przecieków odpowiadających pytaniu.",
+      "barrier_pair_verified": false,
+      "clinical_pair_verified": false,
+      "limitations": "Pojedynczy przypadek dotyczący zakażenia.",
+      "access_notes": [
+        "Strona wydawcy HTTP 403"
+      ]
+    },
+    {
+      "position": 28,
+      "pmid": "43081388",
+      "doi": "10.65868/EKRF1849",
+      "title": "[Complex aortic aneurysm repair using 3D-printed templates for physician-modified endografts].",
+      "verified_identity": true,
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43081388/",
+      "source_url": "https://lakartidningen.se/vetenskap/kirurgmodifierade-stentgraft-behandling-av-aortaaneurysm/",
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/43081388/",
+        "https://lakartidningen.se/vetenskap/kirurgmodifierade-stentgraft-behandling-av-aortaaneurysm/"
+      ],
+      "has_pubmed_abstract": true,
+      "alternate_pmids": [],
+      "prior_index_match": "unresolved_in_incomplete_index",
+      "access_level": "full_text",
+      "access": "Pełny tekst szwedzki HTML wydawcy i abstrakt NCBI.",
+      "locator": "Pełny HTML Läkartidningen; tekst przy ryc. 4 i akapit o 30-dniowych powikłaniach",
+      "measurements": "Szablon 3D i metoda analogowa modyfikacji endograftów: po 16 chorych. W 30 dni w grupie 3D brak typu I/III, w grupie analogowej po jednym zdarzeniu typu I i III. Oceniono też czasy zabiegu, fluoroskopię i objętość kontrastu.",
+      "barrier": "W odczytanym zakresie brak oznaczonej ekspozycji IS z czynnościową naprawą bariery i oceną udziału AHR.",
+      "evar": "Częściowy wynik po procedurze. Artykuł nie opisuje oznaczeń IS.",
+      "barrier_pair_verified": false,
+      "clinical_pair_verified": false,
+      "limitations": "Kolejne w czasie kohorty i możliwy efekt doświadczenia operatorów. Nie oceniano obrazów indywidualnych.",
+      "access_notes": [
+        "Strona wydawcy HTTP 200"
+      ]
+    },
+    {
+      "position": 29,
+      "pmid": "43078341",
+      "doi": "10.1016/j.avsg.2026.11.010",
+      "title": "Impact of BeFlared Bridging Stent Graft on Fluoroscopy and Procedure Time for Fenestrated Endovascular Aneurysm Repair.",
+      "verified_identity": true,
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43078341/",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43078341/",
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/43078341/"
+      ],
+      "has_pubmed_abstract": true,
+      "alternate_pmids": [],
+      "prior_index_match": "unresolved_in_incomplete_index",
+      "access_level": "abstract",
+      "access": "Abstrakt NCBI; treści pełnego artykułu i suplementów nie zweryfikowano.",
+      "locator": "Abstrakt, Methods i Results",
+      "measurements": "48 osób i 177 naczyń docelowych po FEVAR. Rodzaj stentu łączącego, czas fluoroskopii, dawka promieniowania, kontrast, kontrolna CTA i ocena 30-dniowa. Nie obserwowano przecieków związanych ze stentem.",
+      "barrier": "W odczytanym zakresie brak oznaczonej ekspozycji IS z czynnościową naprawą bariery i oceną udziału AHR.",
+      "evar": "Częściowa obserwacja przecieków o określonej etiologii technicznej, bez ekspozycji IS w abstrakcie.",
+      "barrier_pair_verified": false,
+      "clinical_pair_verified": false,
+      "limitations": "Pacjent i naczynie docelowe stanowią różne jednostki. Wyniku dla stentu nie rozszerzano na wszystkie rodzaje przecieku.",
+      "access_notes": [
+        "Strona wydawcy HTTP 403"
+      ]
+    },
+    {
+      "position": 30,
+      "pmid": "43088122",
+      "doi": "10.3390/bioengineering13111399",
+      "title": "Hemodynamic Effects of Renal Artery Orientation and Partial Ostial Coverage After Endovascular Aneurysm Repair: A 4D Flow MRI-Informed Computational Study.",
+      "verified_identity": true,
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43088122/",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13799431/",
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/43088122/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC13799431/"
+      ],
+      "has_pubmed_abstract": true,
+      "alternate_pmids": [],
+      "prior_index_match": "unresolved_in_incomplete_index",
+      "access_level": "full_text",
+      "access": "Pełny tekst JATS PMC i abstrakt NCBI.",
+      "locator": "PMC13799431, Methods 2.1, 2.4–2.5 i Results 3.1–3.4; Data Availability Statement",
+      "measurements": "Anatomia jednego pacjenta z przedoperacyjnej CTA i pomiary 4D flow MRI; 9 obliczeniowych wariantów orientacji i pokrycia ujścia nerki. Predykcje rozkładu przepływu i naprężeń ścinających.",
+      "barrier": "W odczytanym zakresie brak oznaczonej ekspozycji IS z czynnościową naprawą bariery i oceną udziału AHR.",
+      "evar": "Brak pary oznaczonego IS i późniejszego przecieku. Przepływ w nerce i parametry CFD nie identyfikują takiej zależności.",
+      "barrier_pair_verified": false,
+      "clinical_pair_verified": false,
+      "limitations": "MRI przedoperacyjne. Dla bazowego wariantu jedynie jakościowe porównanie MRI–CFD. Dane na wniosek do autorów.",
+      "access_notes": [
+        "Strona wydawcy HTTP 403"
+      ]
+    }
+  ]
+}
