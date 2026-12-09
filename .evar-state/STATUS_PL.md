@@ -4,18 +4,18 @@ To publiczna mapa roboczych hipotez i kolejka bibliografii. Sugestie tematów ni
 
 | Pole | Wartość |
 |---|---|
-| Zapis UTC | 2026\-12\-08T14:20:45\.628266\+00:00 |
+| Zapis UTC | 2026\-12\-09T01:18:48\.559628\+00:00 |
 | Kod zakończenia cyklu | 0 |
 | Wersja modelu | m20261129T184212276133Z |
 | Hipotezy | 18 |
 | Zdrowie | ok |
 | Status monitora | review\_required\_incomplete\_duplicate\_scan |
-| Następny dopuszczalny dzień | 2026\-12\-09 |
+| Następny dopuszczalny dzień | 2026\-12\-16 |
 | Macro F1 reguły sugestii | 0\.49007936507936506 |
 | Coverage | 0\.8571428571428571 |
 | Kolejka | 30 |
 | Nierozstrzygnięte w kolejce | 30 |
-| Oczekujące kontrole PMID | 30 |
+| Oczekujące kontrole PMID | 46 |
 
 Terminy GitHub mogą być opóźnione lub pominięte. Wiek tego zapisu nie potwierdza bieżącej dostępności. Liczniki pending i kolejki mogą opisywać te same rekordy.
 
@@ -235,7 +235,7 @@ Terminy GitHub mogą być opóźnione lub pominięte. Wiek tego zapisu nie potwi
 
 ## Oczekujące tożsamości
 
-Identyfikatory z niepełnej kontroli, nie lista nowych niezależnych badań: 43107086, 43098646, 43098645, 43098642, 43098641, 43098640, 43098639, 43098638, 43098637, 43098636, 43098635, 43098634, 43098633, 43098630, 43110352, 43110323, 43109896, 43103627, 43102541, 43098508, 43098261, 43097511, 43086048, 43086047, 43094241, 43085534, 43085423, 43081388, 43078341, 43088122.
+Identyfikatory z niepełnej kontroli, nie lista nowych niezależnych badań: 43107086, 43098646, 43098645, 43098642, 43098641, 43098640, 43098639, 43098638, 43098637, 43098636, 43098635, 43098634, 43098633, 43098630, 43110352, 43110323, 43109896, 43103627, 43102541, 43098508, 43098261, 43097511, 43086048, 43086047, 43094241, 43085534, 43085423, 43081388, 43078341, 43088122, 43141455, 43141444, 43141067, 43134778, 43140013, 43142340, 43139225, 43127719, 43127708, 43135532, 43131279, 43151056, 43140696, 43121305, 43115956, 43114380.
 
 ## Hipotezy i potrzebne pomiary
 

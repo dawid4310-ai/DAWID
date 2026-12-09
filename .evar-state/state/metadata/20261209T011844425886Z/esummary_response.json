@@ -1,0 +1,489 @@
+{
+  "database": "pubmed",
+  "endpoint": "esummary",
+  "ok": true,
+  "source": "ncbi-pubmed-bibliographic-metadata",
+  "sources": [
+    {
+      "kind": "metadata_lookup",
+      "supports_claim": false,
+      "title": "NCBI PubMed bibliographic metadata",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&id=43141455%2C43141444%2C43141067%2C43134778%2C43140013%2C43142340%2C43139225%2C43127719%2C43127708%2C43135532%2C43131279%2C43151056%2C43140696%2C43121305%2C43115956%2C43114380&retmode=json"
+    }
+  ],
+  "summary": {
+    "43114380": {
+      "articleids": [
+        {
+          "idtype": "pubmed",
+          "idtypen": 1,
+          "value": "43114380"
+        },
+        {
+          "idtype": "pmc",
+          "idtypen": 8,
+          "value": "PMC13818046"
+        },
+        {
+          "idtype": "pmcid",
+          "idtypen": 5,
+          "value": "pmc-id: PMC13818046;"
+        },
+        {
+          "idtype": "doi",
+          "idtypen": 3,
+          "value": "10.1186/s13019-026-04676-8"
+        },
+        {
+          "idtype": "pii",
+          "idtypen": 4,
+          "value": "10.1186/s13019-026-04676-8"
+        }
+      ],
+      "pubdate": "2026 Sep 9",
+      "pubtype": [
+        "Journal Article",
+        "Case Reports"
+      ],
+      "title": "Physician-modified endograft with a temporary aneurysm sac perfusion branch for late endograft failure 11 years after EVAR."
+    },
+    "43115956": {
+      "articleids": [
+        {
+          "idtype": "pubmed",
+          "idtypen": 1,
+          "value": "43115956"
+        },
+        {
+          "idtype": "pmc",
+          "idtypen": 8,
+          "value": "PMC13819547"
+        },
+        {
+          "idtype": "pmcid",
+          "idtypen": 5,
+          "value": "pmc-id: PMC13819547;"
+        },
+        {
+          "idtype": "doi",
+          "idtypen": 3,
+          "value": "10.2478/abm-2026-0038"
+        },
+        {
+          "idtype": "pii",
+          "idtypen": 4,
+          "value": "abm-2026-0038"
+        }
+      ],
+      "pubdate": "2026 Oct",
+      "pubtype": [
+        "Journal Article"
+      ],
+      "title": "Endovascular aortic arch repair with 3 inner branches: a case series."
+    },
+    "43121305": {
+      "articleids": [
+        {
+          "idtype": "pubmed",
+          "idtypen": 1,
+          "value": "43121305"
+        },
+        {
+          "idtype": "pmc",
+          "idtypen": 8,
+          "value": "PMC13819993"
+        },
+        {
+          "idtype": "pmcid",
+          "idtypen": 5,
+          "value": "pmc-id: PMC13819993;"
+        },
+        {
+          "idtype": "doi",
+          "idtypen": 3,
+          "value": "10.3389/fcvm.2026.1997189"
+        }
+      ],
+      "pubdate": "2026",
+      "pubtype": [
+        "Journal Article"
+      ],
+      "title": "A calcification-modified Stanford classification for type B aortic dissection: anatomical features, post-TEVAR outcomes and prognostic associations."
+    },
+    "43127708": {
+      "articleids": [
+        {
+          "idtype": "pubmed",
+          "idtypen": 1,
+          "value": "43127708"
+        },
+        {
+          "idtype": "doi",
+          "idtypen": 3,
+          "value": "10.1177/15266028261505595"
+        }
+      ],
+      "pubdate": "2026 Dec 2",
+      "pubtype": [
+        "Journal Article"
+      ],
+      "title": "Performance and Safety of the GORE EXCLUDER Conformable Endoprosthesis for Short-Neck Abdominal Aortic Aneurysms."
+    },
+    "43127719": {
+      "articleids": [
+        {
+          "idtype": "pubmed",
+          "idtypen": 1,
+          "value": "43127719"
+        },
+        {
+          "idtype": "doi",
+          "idtypen": 3,
+          "value": "10.1177/15266028261509054"
+        }
+      ],
+      "pubdate": "2026 Dec 2",
+      "pubtype": [
+        "Journal Article"
+      ],
+      "title": "Early Clinical Results of Endovascular Aneurysm Repair Using the TREO Stent Graft in Japanese Patients: 12-Month Results From the TREASURE Registry."
+    },
+    "43131279": {
+      "articleids": [
+        {
+          "idtype": "pubmed",
+          "idtypen": 1,
+          "value": "43131279"
+        },
+        {
+          "idtype": "doi",
+          "idtypen": 3,
+          "value": "10.25270/jic/26.00411"
+        }
+      ],
+      "pubdate": "2026 Nov 24",
+      "pubtype": [
+        "Journal Article"
+      ],
+      "title": "Snare-assisted intraneurysmal rendezvous for crossing complex aortic coarctation with multiple aneurysms."
+    },
+    "43134778": {
+      "articleids": [
+        {
+          "idtype": "pubmed",
+          "idtypen": 1,
+          "value": "43134778"
+        },
+        {
+          "idtype": "pmc",
+          "idtypen": 8,
+          "value": "PMC13830944"
+        },
+        {
+          "idtype": "pmcid",
+          "idtypen": 5,
+          "value": "pmc-id: PMC13830944;"
+        },
+        {
+          "idtype": "doi",
+          "idtypen": 3,
+          "value": "10.1016/j.jvscit.2026.102571"
+        },
+        {
+          "idtype": "pii",
+          "idtypen": 4,
+          "value": "S2468-4287(26)00455-7"
+        }
+      ],
+      "pubdate": "2027 Feb",
+      "pubtype": [
+        "Case Reports",
+        "Journal Article"
+      ],
+      "title": "Hybrid-staged technique for juxtarenal abdominal aortic aneurysm repair with aberrant renal-visceral anatomy."
+    },
+    "43135532": {
+      "articleids": [
+        {
+          "idtype": "pubmed",
+          "idtypen": 1,
+          "value": "43135532"
+        },
+        {
+          "idtype": "pmc",
+          "idtypen": 8,
+          "value": "PMC13833357"
+        },
+        {
+          "idtype": "pmcid",
+          "idtypen": 5,
+          "value": "pmc-id: PMC13833357;"
+        },
+        {
+          "idtype": "doi",
+          "idtypen": 3,
+          "value": "10.21037/acs-2026-0411"
+        },
+        {
+          "idtype": "pii",
+          "idtypen": 4,
+          "value": "acs-15-6-84"
+        }
+      ],
+      "pubdate": "2026 Nov 30",
+      "pubtype": [
+        "Journal Article"
+      ],
+      "title": "Short- and mid-term outcomes of the off-the-shelf G-Branch endograft for chronic post-dissection thoracoabdominal aortic aneurysm: a single-center retrospective study."
+    },
+    "43139225": {
+      "articleids": [
+        {
+          "idtype": "pubmed",
+          "idtypen": 1,
+          "value": "43139225"
+        },
+        {
+          "idtype": "doi",
+          "idtypen": 3,
+          "value": "10.1016/j.jvir.2026.109219"
+        },
+        {
+          "idtype": "pii",
+          "idtypen": 4,
+          "value": "S1051-0443(26)01230-3"
+        }
+      ],
+      "pubdate": "2026 Dec 4",
+      "pubtype": [
+        "Journal Article"
+      ],
+      "title": "Pilot Study of Multi-Branch AOrtic Reconstruction with the G-iliac System (BAO-G) for Complex Aortic Aneurysms: Short- and Mid-term Results of BAO-G-01."
+    },
+    "43140013": {
+      "articleids": [
+        {
+          "idtype": "pubmed",
+          "idtypen": 1,
+          "value": "43140013"
+        },
+        {
+          "idtype": "pmc",
+          "idtypen": 8,
+          "value": "PMC13839042"
+        },
+        {
+          "idtype": "pmcid",
+          "idtypen": 5,
+          "value": "pmc-id: PMC13839042;"
+        },
+        {
+          "idtype": "doi",
+          "idtypen": 3,
+          "value": "10.1186/s42155-026-00810-8"
+        },
+        {
+          "idtype": "pii",
+          "idtypen": 4,
+          "value": "10.1186/s42155-026-00810-8"
+        }
+      ],
+      "pubdate": "2026 Dec 5",
+      "pubtype": [
+        "Journal Article"
+      ],
+      "title": "Snare-assisted crossover guiding-system stabilization after aortoiliac reconstruction: a retrospective technical feasibility series."
+    },
+    "43140696": {
+      "articleids": [
+        {
+          "idtype": "pubmed",
+          "idtypen": 1,
+          "value": "43140696"
+        },
+        {
+          "idtype": "pmc",
+          "idtypen": 8,
+          "value": "PMC13833797"
+        },
+        {
+          "idtype": "pmcid",
+          "idtypen": 5,
+          "value": "pmc-id: PMC13833797;"
+        },
+        {
+          "idtype": "doi",
+          "idtypen": 3,
+          "value": "10.3389/fsurg.2026.2049083"
+        }
+      ],
+      "pubdate": "2026",
+      "pubtype": [
+        "Editorial"
+      ],
+      "title": "Editorial: Advances in endovascular aortic aneurysm repair."
+    },
+    "43141067": {
+      "articleids": [
+        {
+          "idtype": "pubmed",
+          "idtypen": 1,
+          "value": "43141067"
+        },
+        {
+          "idtype": "pmc",
+          "idtypen": 8,
+          "value": "PMC13835058"
+        },
+        {
+          "idtype": "pmcid",
+          "idtypen": 5,
+          "value": "pmc-id: PMC13835058;"
+        },
+        {
+          "idtype": "doi",
+          "idtypen": 3,
+          "value": "10.1016/j.jvscit.2026.102540"
+        },
+        {
+          "idtype": "pii",
+          "idtypen": 4,
+          "value": "S2468-4287(26)00424-7"
+        }
+      ],
+      "pubdate": "2027 Feb",
+      "pubtype": [
+        "Case Reports",
+        "Journal Article"
+      ],
+      "title": "A novel ipsilateral approach for secondary iliac branch endoprosthesis implantation after previous endovascular aneurysm repair."
+    },
+    "43141444": {
+      "articleids": [
+        {
+          "idtype": "pubmed",
+          "idtypen": 1,
+          "value": "43141444"
+        },
+        {
+          "idtype": "pmc",
+          "idtypen": 8,
+          "value": "PMC13835061"
+        },
+        {
+          "idtype": "pmcid",
+          "idtypen": 5,
+          "value": "pmc-id: PMC13835061;"
+        },
+        {
+          "idtype": "doi",
+          "idtypen": 3,
+          "value": "10.1016/j.jvscit.2026.102563"
+        },
+        {
+          "idtype": "pii",
+          "idtypen": 4,
+          "value": "S2468-4287(26)00447-8"
+        }
+      ],
+      "pubdate": "2027 Feb",
+      "pubtype": [
+        "Case Reports",
+        "Journal Article"
+      ],
+      "title": "Extensive false-lumen embolization using a novel large-diameter shape-memory polymer during endovascular repair of a dissected abdominal aortic aneurysm."
+    },
+    "43141455": {
+      "articleids": [
+        {
+          "idtype": "pubmed",
+          "idtypen": 1,
+          "value": "43141455"
+        },
+        {
+          "idtype": "pmc",
+          "idtypen": 8,
+          "value": "PMC13835062"
+        },
+        {
+          "idtype": "pmcid",
+          "idtypen": 5,
+          "value": "pmc-id: PMC13835062;"
+        },
+        {
+          "idtype": "doi",
+          "idtypen": 3,
+          "value": "10.1016/j.jvscit.2026.102561"
+        },
+        {
+          "idtype": "pii",
+          "idtypen": 4,
+          "value": "S2468-4287(26)00445-4"
+        }
+      ],
+      "pubdate": "2027 Feb",
+      "pubtype": [
+        "Case Reports",
+        "Journal Article"
+      ],
+      "title": "Endovascular management of a giant celiac artery aneurysm with a tapered covered stent and coil embolization."
+    },
+    "43142340": {
+      "articleids": [
+        {
+          "idtype": "pubmed",
+          "idtypen": 1,
+          "value": "43142340"
+        },
+        {
+          "idtype": "doi",
+          "idtypen": 3,
+          "value": "10.1016/j.jaccas.2026.111786"
+        },
+        {
+          "idtype": "pii",
+          "idtypen": 4,
+          "value": "S2666-0849(26)04945-4"
+        }
+      ],
+      "pubdate": "2026 Dec 4",
+      "pubtype": [
+        "Case Reports",
+        "Journal Article"
+      ],
+      "title": "Loop-Assisted Parallel Wiring for Renal Artery Aneurysm Exclusion in an Adolescent With Fibromuscular Dysplasia."
+    },
+    "43151056": {
+      "articleids": [
+        {
+          "idtype": "pubmed",
+          "idtypen": 1,
+          "value": "43151056"
+        },
+        {
+          "idtype": "pmc",
+          "idtypen": 8,
+          "value": "PMC13841425"
+        },
+        {
+          "idtype": "pmcid",
+          "idtypen": 5,
+          "value": "pmc-id: PMC13841425;"
+        },
+        {
+          "idtype": "doi",
+          "idtypen": 3,
+          "value": "10.3389/fcvm.2026.1884080"
+        }
+      ],
+      "pubdate": "2026",
+      "pubtype": [
+        "Journal Article"
+      ],
+      "title": "Efficacy and safety of endovascular aneurysm repair for abdominal aortic aneurysms with hostile proximal neck anatomy: a single-center retrospective cohort study."
+    }
+  },
+  "warnings": [
+    "Titles and identifiers only; no article review or causal evidence."
+  ]
+}

@@ -1,0 +1,236 @@
+{
+  "origin": "prospective_pubmed_metadata",
+  "records": [
+    {
+      "access": "metadata_only",
+      "doi": "10.1016/j.jvscit.2026.102561",
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "pmid": "43141455",
+      "pubdate": "2027 Feb",
+      "publication_types": [
+        "Case Reports",
+        "Journal Article"
+      ],
+      "title": "Endovascular management of a giant celiac artery aneurysm with a tapered covered stent and coil embolization.",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43141455/"
+    },
+    {
+      "access": "metadata_only",
+      "doi": "10.1016/j.jvscit.2026.102563",
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "pmid": "43141444",
+      "pubdate": "2027 Feb",
+      "publication_types": [
+        "Case Reports",
+        "Journal Article"
+      ],
+      "title": "Extensive false-lumen embolization using a novel large-diameter shape-memory polymer during endovascular repair of a dissected abdominal aortic aneurysm.",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43141444/"
+    },
+    {
+      "access": "metadata_only",
+      "doi": "10.1016/j.jvscit.2026.102540",
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "pmid": "43141067",
+      "pubdate": "2027 Feb",
+      "publication_types": [
+        "Case Reports",
+        "Journal Article"
+      ],
+      "title": "A novel ipsilateral approach for secondary iliac branch endoprosthesis implantation after previous endovascular aneurysm repair.",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43141067/"
+    },
+    {
+      "access": "metadata_only",
+      "doi": "10.1016/j.jvscit.2026.102571",
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "pmid": "43134778",
+      "pubdate": "2027 Feb",
+      "publication_types": [
+        "Case Reports",
+        "Journal Article"
+      ],
+      "title": "Hybrid-staged technique for juxtarenal abdominal aortic aneurysm repair with aberrant renal-visceral anatomy.",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43134778/"
+    },
+    {
+      "access": "metadata_only",
+      "doi": "10.1186/s42155-026-00810-8",
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "pmid": "43140013",
+      "pubdate": "2026 Dec 5",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "title": "Snare-assisted crossover guiding-system stabilization after aortoiliac reconstruction: a retrospective technical feasibility series.",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43140013/"
+    },
+    {
+      "access": "metadata_only",
+      "doi": "10.1016/j.jaccas.2026.111786",
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "pmid": "43142340",
+      "pubdate": "2026 Dec 4",
+      "publication_types": [
+        "Case Reports",
+        "Journal Article"
+      ],
+      "title": "Loop-Assisted Parallel Wiring for Renal Artery Aneurysm Exclusion in an Adolescent With Fibromuscular Dysplasia.",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43142340/"
+    },
+    {
+      "access": "metadata_only",
+      "doi": "10.1016/j.jvir.2026.109219",
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "pmid": "43139225",
+      "pubdate": "2026 Dec 4",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "title": "Pilot Study of Multi-Branch AOrtic Reconstruction with the G-iliac System (BAO-G) for Complex Aortic Aneurysms: Short- and Mid-term Results of BAO-G-01.",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43139225/"
+    },
+    {
+      "access": "metadata_only",
+      "doi": "10.1177/15266028261509054",
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "pmid": "43127719",
+      "pubdate": "2026 Dec 2",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "title": "Early Clinical Results of Endovascular Aneurysm Repair Using the TREO Stent Graft in Japanese Patients: 12-Month Results From the TREASURE Registry.",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43127719/"
+    },
+    {
+      "access": "metadata_only",
+      "doi": "10.1177/15266028261505595",
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "pmid": "43127708",
+      "pubdate": "2026 Dec 2",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "title": "Performance and Safety of the GORE EXCLUDER Conformable Endoprosthesis for Short-Neck Abdominal Aortic Aneurysms.",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43127708/"
+    },
+    {
+      "access": "metadata_only",
+      "doi": "10.21037/acs-2026-0411",
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "pmid": "43135532",
+      "pubdate": "2026 Nov 30",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "title": "Short- and mid-term outcomes of the off-the-shelf G-Branch endograft for chronic post-dissection thoracoabdominal aortic aneurysm: a single-center retrospective study.",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43135532/"
+    },
+    {
+      "access": "metadata_only",
+      "doi": "10.25270/jic/26.00411",
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "pmid": "43131279",
+      "pubdate": "2026 Nov 24",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "title": "Snare-assisted intraneurysmal rendezvous for crossing complex aortic coarctation with multiple aneurysms.",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43131279/"
+    },
+    {
+      "access": "metadata_only",
+      "doi": "10.3389/fcvm.2026.1884080",
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "pmid": "43151056",
+      "pubdate": "2026",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "title": "Efficacy and safety of endovascular aneurysm repair for abdominal aortic aneurysms with hostile proximal neck anatomy: a single-center retrospective cohort study.",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43151056/"
+    },
+    {
+      "access": "metadata_only",
+      "doi": "10.3389/fsurg.2026.2049083",
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "pmid": "43140696",
+      "pubdate": "2026",
+      "publication_types": [
+        "Editorial"
+      ],
+      "title": "Editorial: Advances in endovascular aortic aneurysm repair.",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43140696/"
+    },
+    {
+      "access": "metadata_only",
+      "doi": "10.3389/fcvm.2026.1997189",
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "pmid": "43121305",
+      "pubdate": "2026",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "title": "A calcification-modified Stanford classification for type B aortic dissection: anatomical features, post-TEVAR outcomes and prognostic associations.",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43121305/"
+    },
+    {
+      "access": "metadata_only",
+      "doi": "10.2478/abm-2026-0038",
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "pmid": "43115956",
+      "pubdate": "2026 Oct",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "title": "Endovascular aortic arch repair with 3 inner branches: a case series.",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43115956/"
+    },
+    {
+      "access": "metadata_only",
+      "doi": "10.1186/s13019-026-04676-8",
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "pmid": "43114380",
+      "pubdate": "2026 Sep 9",
+      "publication_types": [
+        "Journal Article",
+        "Case Reports"
+      ],
+      "title": "Physician-modified endograft with a temporary aneurysm sac perfusion branch for late endograft failure 11 years after EVAR.",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43114380/"
+    }
+  ],
+  "schema_version": 1
+}
