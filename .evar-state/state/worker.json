@@ -3,133 +3,140 @@
     "continuous_evidence/active_model.json": {
       "sha256": "457914af370b67e65c20c038360a54df69c03ad93259eded32bf3b5ba2171d1d",
       "stat": [
-        1796247106837526834,
+        1796827680831071482,
         224
       ]
     },
     "continuous_evidence/hypotheses.json": {
       "sha256": "3746000847d94540452dc2feda5bda41d012ff29accba0a878a585d665c8ee61",
       "stat": [
-        1796247106837526834,
+        1796827680831071482,
         16238
       ]
     },
     "continuous_evidence/incoming/pubmed_20261201T235015859013Z.json": {
       "sha256": "0a23083ce5fee9a8a4f222b1258c969397b3c8cfc1d7fb0b51c6b911d35ba4e7",
       "stat": [
-        1796247114547279727,
+        1796827688164881710,
         16349
+      ]
+    },
+    "continuous_evidence/incoming/pubmed_20261209T011844425886Z.json": {
+      "sha256": "deccffdd92e0f191c09cd353a91c6aec16efdfb0af9ec7f875b5fa6de269a419",
+      "stat": [
+        1796827688165626985,
+        8773
       ]
     },
     "literature_v2/clinical_sources.json": {
       "sha256": "8f824b63f5e7e43974acc6efe9ab4e9029e7729802770db2117f6fc87ffb514c",
       "stat": [
-        1796247106838662693,
+        1796827680833502429,
         2109
       ]
     },
     "literature_v2/materials_sources.json": {
       "sha256": "c772d1e4def718de7cf7afe94b37e63cd6a3b1d6c56268d851f520415085edaa",
       "stat": [
-        1796247106840030313,
+        1796827680834008426,
         2254
       ]
     },
     "literature_v3/manufacturing_sources.json": {
       "sha256": "a4098d9a6fa12f2a6d95036a964e756b6c0c033c83b78c40da51580eab7e361f",
       "stat": [
-        1796247106840030313,
+        1796827680834008426,
         1780
       ]
     },
     "literature_v4/blood_models_sources.json": {
       "sha256": "f76e3fffe291c647fafabee67e15f61fa05a35b9198b76a92c1e7906204cfa96",
       "stat": [
-        1796247106840030313,
+        1796827680834008426,
         1608
       ]
     },
     "literature_v4/optical_sources.json": {
       "sha256": "ebad5b6b076f0e3373b7be3c1ee14d6ab5aef221b4033ddb4cf9e16ae99057b2",
       "stat": [
-        1796247106840166856,
+        1796827680834184367,
         1853
       ]
     },
     "literature_v46/exposure_clinical_sources.json": {
       "sha256": "5c0aa4b74a4af5e6b8dadc25433fe8356afbd31608c51e1524f6d4b7d814f543",
       "stat": [
-        1796247106840166856,
+        1796827680834184367,
         1532
       ]
     },
     "literature_v46/hemostasis_sources.json": {
       "sha256": "b1665825d2cea86c52f32b5827e4ffc35c7ba3d95bf4e27a46a934de5d7131de",
       "stat": [
-        1796247106840246544,
+        1796827680834294174,
         1946
       ]
     },
     "literature_v46/wall_sources.json": {
       "sha256": "f126cc5cf25a485a91a9c250e2f7ec166019e4d667dcd2e034ff0207cd7f605c",
       "stat": [
-        1796247106840246544,
+        1796827680834294174,
         1141
       ]
     },
     "literature_v48/measurement_gate.json": {
       "sha256": "301228afdf895630d26b6569b00b364e4da14e1c5424e086360fc6860208ccc4",
       "stat": [
-        1796247106840246544,
+        1796827680834294174,
         2100
       ]
     },
     "literature_v48/sources.json": {
       "sha256": "0d093f31d4d7ce99f3782184835840eea1934c5f8ee68fccdf2a69dcf52b4a29",
       "stat": [
-        1796247106840388535,
+        1796827680834440249,
         1345
       ]
     },
     "literature_v49/measurement_gate.json": {
       "sha256": "8edf253bed386a3c6760d8e6cc9317089fe9833d1be974cd18244af60c9ec61a",
       "stat": [
-        1796247106840388535,
+        1796827680834440249,
         2824
       ]
     },
     "literature_v49/sources.json": {
       "sha256": "5c708f5ba29630fc81c6675b999d1dbd4c05b9ce228020ccdd4854931eaab4b3",
       "stat": [
-        1796247106840498669,
+        1796827680834549786,
         1616
       ]
     },
     "literature_v5/transport_sources.json": {
       "sha256": "c4575f8f1399037024430471097813eb3fe53a6fc12cb98dd34a01fa1ce9ad16",
       "stat": [
-        1796247106840498669,
+        1796827680834549786,
         1341
       ]
     },
     "literature_v6/contact_mechanics_sources.json": {
       "sha256": "f762cb3bf2998520335e69cbf8656f64000c691cdf59822d662ffa25cc06273b",
       "stat": [
-        1796247106840498669,
+        1796827680834549786,
         1339
       ]
     },
     "literature_v7/sources.json": {
       "sha256": "f587004e3bf0e2f0bdac018d98c531be37b34249767b1e007c6fc76a7e578266",
       "stat": [
-        1796247106840498669,
+        1796827680834549786,
         1081
       ]
     },
     "literature_v8/sources.json": {
       "sha256": "ad7856e7f27b4a3c4a06e050c9d80a50c915335761b7f55ff2877dba49244a9e",
       "stat": [
-        1796247106840498669,
+        1796827680834549786,
         1299
       ]
     }
@@ -399,8 +406,8 @@
     "title:zenith aaa endovascular graft summary of safety and effectiveness data p020018",
     "title:zenith aaa endovascular graft summary safety effectiveness data p020018"
   ],
-  "last_analysis_utc": "2026-12-02T21:31:54.723627+00:00",
-  "latest_run": "20261202T213154723439Z",
+  "last_analysis_utc": "2026-12-09T14:48:08.377170+00:00",
+  "latest_run": "20261209T144808376967Z",
   "model_retraining_required": false,
   "model_version": "m20261129T184212276133Z"
 }
