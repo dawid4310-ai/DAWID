@@ -13,19 +13,19 @@
     }
   ],
   "duplicate_check_scope": "project_text_identifier_export_not_live_archive",
-  "last_attempt": "continuous_evidence/state/metadata/20261209T011844425886Z",
-  "last_attempt_date_local": "2026-12-09",
+  "last_attempt": "continuous_evidence/state/metadata/20261216T065801244515Z",
+  "last_attempt_date_local": "2026-12-16",
   "last_completed_at_utc": "2026-12-09T01:18:48.516935+00:00",
   "last_count": 16,
   "last_new_record_count": 16,
   "last_query": "((EVAR[Title/Abstract] OR \"endovascular aneurysm repair\"[Title/Abstract] OR endoleak*[Title/Abstract] OR \"aneurysm sac\"[Title/Abstract]) OR ((\"indoxyl sulfate\"[Title/Abstract] OR \"indoxyl sulphate\"[Title/Abstract] OR indoxylsulfate[Title/Abstract] OR indoxylsulphate[Title/Abstract] OR indican[Title/Abstract]) AND endothelial[Title/Abstract] AND (barrier*[Title/Abstract] OR permeab*[Title/Abstract] OR repair*[Title/Abstract]))) AND (\"2026/12/01\"[Date - Entrez] : \"2026/12/08\"[Date - Entrez])",
-  "last_status": "review_required_incomplete_duplicate_scan",
+  "last_status": "attempt_reserved",
   "last_window_end_utc": "2026-12-08",
   "last_window_start_utc": "2026-12-01",
   "max_queries": 1,
   "max_records": 30,
   "minimum_days": 7,
-  "next_eligible_date_local": "2026-12-16",
+  "next_eligible_date_local": "2026-12-23",
   "next_window_start_utc": "2026-12-09",
   "pending_identity_checks": [
     {
