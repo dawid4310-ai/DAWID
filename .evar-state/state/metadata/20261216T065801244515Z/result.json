@@ -1,0 +1,481 @@
+{
+  "checked_sources": [
+    {
+      "kind": "metadata_lookup",
+      "supports_claim": false,
+      "title": "NCBI PubMed bibliographic metadata",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=%28%28EVAR%5BTitle%2FAbstract%5D+OR+%22endovascular+aneurysm+repair%22%5BTitle%2FAbstract%5D+OR+endoleak%2A%5BTitle%2FAbstract%5D+OR+%22aneurysm+sac%22%5BTitle%2FAbstract%5D%29+OR+%28%28%22indoxyl+sulfate%22%5BTitle%2FAbstract%5D+OR+%22indoxyl+sulphate%22%5BTitle%2FAbstract%5D+OR+indoxylsulfate%5BTitle%2FAbstract%5D+OR+indoxylsulphate%5BTitle%2FAbstract%5D+OR+indican%5BTitle%2FAbstract%5D%29+AND+endothelial%5BTitle%2FAbstract%5D+AND+%28barrier%2A%5BTitle%2FAbstract%5D+OR+permeab%2A%5BTitle%2FAbstract%5D+OR+repair%2A%5BTitle%2FAbstract%5D%29%29%29+AND+%28%222026%2F12%2F09%22%5BDate+-+Entrez%5D+%3A+%222026%2F12%2F15%22%5BDate+-+Entrez%5D%29&retmode=json&retmax=30&sort=pub+date"
+    }
+  ],
+  "clinical_cause_confirmed": false,
+  "count": 31,
+  "duplicate_checks_complete": false,
+  "new_metadata": [
+    {
+      "access": "metadata_only",
+      "doi": "10.1016/j.jvscit.2026.102624",
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "pmid": "43182602",
+      "pubdate": "2027 Feb",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "title": "Selective use of extracorporeal circulatory support during open surgical conversion with endovascular aneurysm repair explantation.",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43182602/"
+    },
+    {
+      "access": "metadata_only",
+      "doi": "10.1016/j.jvscit.2026.102597",
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "pmid": "43182587",
+      "pubdate": "2027 Feb",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "title": "Translating small and highly specific procedural needs into physical tools through clinician-artificial intelligence dialog and three-dimensional printing.",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43182587/"
+    },
+    {
+      "access": "metadata_only",
+      "doi": "10.1016/j.jvscit.2026.102604",
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "pmid": "43169151",
+      "pubdate": "2027 Feb",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "title": "Overlay-grid technique improves physician-modified endograft fenestration marking efficiency and prevents strut interference compared with conventional coordinate transfer.",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43169151/"
+    },
+    {
+      "access": "metadata_only",
+      "doi": "10.1016/j.jvscit.2026.102583",
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "pmid": "43156807",
+      "pubdate": "2027 Feb",
+      "publication_types": [
+        "Case Reports",
+        "Journal Article"
+      ],
+      "title": "De novo antegrade type B aortic dissection 7 years after endovascular aneurysm repair: Catastrophic graft thrombosis and visceral malperfusion.",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43156807/"
+    },
+    {
+      "access": "metadata_only",
+      "doi": "10.1016/j.jvs.2026.08.028",
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "pmid": "43193105",
+      "pubdate": "2027 Jan",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "title": "Type 2 endoleaks and sac behavior-does size matter?",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43193105/"
+    },
+    {
+      "access": "metadata_only",
+      "doi": "10.1093/jscr/rjag1033",
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "pmid": "43189845",
+      "pubdate": "2026 Dec",
+      "publication_types": [
+        "Case Reports",
+        "Journal Article"
+      ],
+      "title": "Endovascular repair of a nonanastomotic pseudoaneurysm of an extra-anatomical left subclavian artery bypass graft.",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43189845/"
+    },
+    {
+      "access": "metadata_only",
+      "doi": "10.1016/j.ejvs.2026.12.026",
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "pmid": "43186961",
+      "pubdate": "2026 Dec 14",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "title": "Outcomes after infrarenal abdominal aortic aneurysm repair with different endografts: UK National Vascular Registry cohort study.",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43186961/"
+    },
+    {
+      "access": "metadata_only",
+      "doi": "10.1177/15385744261518174",
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "pmid": "43185867",
+      "pubdate": "2026 Dec 14",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "title": "Robotic-Assisted Aneurysm Sac Decompression of a Type V Endoleak: Case Report and Literature Review.",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43185867/"
+    },
+    {
+      "access": "metadata_only",
+      "doi": "10.1177/15266028261514425",
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "pmid": "43182735",
+      "pubdate": "2026 Dec 14",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "title": "Comparative Outcomes of Standard Endovascular Repair, FEVAR, and Open Explantation for Type IA Endoleaks After EVAR.",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43182735/"
+    },
+    {
+      "access": "metadata_only",
+      "doi": "10.1177/15266028261512971",
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "pmid": "43182707",
+      "pubdate": "2026 Dec 14",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "title": "The Solaris Stent-Graft in Branched Aortic Repair: High Technical Success Undermined by Early Structural Failure.",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43182707/"
+    },
+    {
+      "access": "metadata_only",
+      "doi": "10.1177/15385744261518170",
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "pmid": "43182180",
+      "pubdate": "2026 Dec 13",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "title": "Branched Endovascular Repair of Abdominal Aortic Aneurysm in a Patient With a Congenital Pelvic Kidney - A Case Report.",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43182180/"
+    },
+    {
+      "access": "metadata_only",
+      "doi": "10.1177/15385744261516736",
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "pmid": "43179584",
+      "pubdate": "2026 Dec 12",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "title": "Modified Endovascular Repair of Ruptured Spontaneous Isolated Infrarenal Aortic Dissection Using an Aortic Cuff and Sequential Iliac Limb Extensions in Hostile Aortoiliac Anatomy.",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43179584/"
+    },
+    {
+      "access": "metadata_only",
+      "doi": "10.1177/15266028261509143",
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "pmid": "43177797",
+      "pubdate": "2026 Dec 12",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "title": "Sandwich EVAR Technique for Endovascular Treatment of Aortic Pathology in Narrow Aortic Bifurcation: A Single-Center Experience.",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43177797/"
+    },
+    {
+      "access": "metadata_only",
+      "doi": "10.1016/j.jvs.2026.10.069",
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "pmid": "43172420",
+      "pubdate": "2026 Dec 11",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "title": "A Twenty-Five Year Comparison of Medicare Reimbursement Trends Between Endovascular and Open Surgical Interventions for Common Vascular Diseases.",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43172420/"
+    },
+    {
+      "access": "metadata_only",
+      "doi": "10.1016/j.jaccas.2026.111791",
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "pmid": "43170741",
+      "pubdate": "2026 Dec 10",
+      "publication_types": [
+        "Case Reports",
+        "Journal Article"
+      ],
+      "title": "Off-the-Shelf Branched Endovascular Repair of Kommerell Diverticulum in a Right-Sided Aortic Arch.",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43170741/"
+    },
+    {
+      "access": "metadata_only",
+      "doi": "10.1016/j.avsg.2026.11.045",
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "pmid": "43166866",
+      "pubdate": "2026 Dec 10",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "title": "Age- and Diameter-Stratified Outcomes After Elective Abdominal Aortic Aneurysm Repair in Women.",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43166866/"
+    },
+    {
+      "access": "metadata_only",
+      "doi": "10.1016/j.avsg.2026.11.048",
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "pmid": "43166864",
+      "pubdate": "2026 Dec 10",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "title": "Impact of door-to-intervention time in patients with a ruptured abdominal aortic aneurysm.",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43166864/"
+    },
+    {
+      "access": "metadata_only",
+      "doi": "10.1016/j.avsg.2026.11.049",
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "pmid": "43166863",
+      "pubdate": "2026 Dec 10",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "title": "Artificial Intelligence in Abdominal Aortic Aneurysm Assessment and Surveillance After Endovascular Repair: A Systematic Review and Domain-Specific Meta-analysis.",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43166863/"
+    },
+    {
+      "access": "metadata_only",
+      "doi": "10.1016/j.avsg.2026.11.044",
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "pmid": "43166862",
+      "pubdate": "2026 Dec 10",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "title": "Conditional Survival After Abdominal Aortic Aneurysm Repair: A Landmark-Based Analysis of Long-Term Mortality.",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43166862/"
+    },
+    {
+      "access": "metadata_only",
+      "doi": "10.1016/j.jvs.2026.11.046",
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "pmid": "43166843",
+      "pubdate": "2026 Dec 10",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "title": "Volumetric Aortic Sac Surveillance Improves Prediction of Reintervention After Endovascular Aneurysm Repair.",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43166843/"
+    },
+    {
+      "access": "metadata_only",
+      "doi": "10.1016/j.jvs.2026.11.054",
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "pmid": "43166840",
+      "pubdate": "2026 Dec 10",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "title": "Long-term Outcomes of Aneurysm Sac Enlargement ≥10 mm After Endovascular Aneurysm Repair and the Role of Open Conversion.",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43166840/"
+    },
+    {
+      "access": "metadata_only",
+      "doi": "10.5758/vsi.260131",
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "pmid": "43154539",
+      "pubdate": "2026 Dec 9",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "title": "Internal Iliac Artery Diameter and Type Ic Endoleak after Iliac Branch Device Placement.",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43154539/"
+    },
+    {
+      "access": "metadata_only",
+      "doi": "10.3390/jcm15239509",
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "pmid": "43175457",
+      "pubdate": "2026 Dec 3",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "title": "Aneurysm Extent and Distribution as Determinants of Survival After Complex Endovascular Aortic Repair.",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43175457/"
+    },
+    {
+      "access": "metadata_only",
+      "doi": "10.1097/RC9.0000000000001167",
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "pmid": "43157518",
+      "pubdate": "2026 Dec",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "title": "Delayed type Ia endoleak after EVAR for complex aorto-iliac aneurysmal disease with bilateral internal iliac artery aneurysms: successful repair with a proximal aortic cuff - a case report.",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43157518/"
+    },
+    {
+      "access": "metadata_only",
+      "doi": "10.3390/jcm15239362",
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "pmid": "43175314",
+      "pubdate": "2026 Nov 28",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "title": "MISACE Technique for Mitigating Spinal Cord Ischemia and Enhancing Aortic Remodeling in Thoracoabdominal Post-Dissecting Aortic Aneurysms.",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43175314/"
+    },
+    {
+      "access": "metadata_only",
+      "doi": "10.3389/fcvm.2026.2058122",
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "pmid": "43178849",
+      "pubdate": "2026",
+      "publication_types": [
+        "Published Erratum"
+      ],
+      "title": "Correction: Real-world data on aortic endografts: Gore Together aortic registry protocol.",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43178849/"
+    },
+    {
+      "access": "metadata_only",
+      "doi": "10.3389/fcvm.2026.2004895",
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "pmid": "43178270",
+      "pubdate": "2026",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "title": "Aortic branch preservation during TEVAR using fenestration and chimney techniques: a single center series.",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43178270/"
+    },
+    {
+      "access": "metadata_only",
+      "doi": "10.7759/cureus.119366",
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "pmid": "43163512",
+      "pubdate": "2026 Nov",
+      "publication_types": [
+        "Case Reports",
+        "Journal Article"
+      ],
+      "title": "Use of Physician-Made Bovine Pericardium Graft to Treat Infection After Endovascular Repair of Abdominal Aortic Aneurysm: A Case Report.",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43163512/"
+    },
+    {
+      "access": "metadata_only",
+      "doi": "10.25259/SNI_1038_2026",
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "pmid": "43157533",
+      "pubdate": "2026",
+      "publication_types": [
+        "Case Reports",
+        "Journal Article"
+      ],
+      "title": "Utility of the Leonis Mova steerable microcatheter for coil embolization of a wide-neck aneurysm.",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43157533/"
+    },
+    {
+      "access": "metadata_only",
+      "doi": "10.1186/s12872-026-06512-2",
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "pmid": "43167577",
+      "pubdate": "2026 Sep 22",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "title": "Outcomes and computational analysis of visceral branches in thoracoabdominal aortic aneurysm endovascular repair: a single-center study.",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43167577/"
+    }
+  ],
+  "query": "((EVAR[Title/Abstract] OR \"endovascular aneurysm repair\"[Title/Abstract] OR endoleak*[Title/Abstract] OR \"aneurysm sac\"[Title/Abstract]) OR ((\"indoxyl sulfate\"[Title/Abstract] OR \"indoxyl sulphate\"[Title/Abstract] OR indoxylsulfate[Title/Abstract] OR indoxylsulphate[Title/Abstract] OR indican[Title/Abstract]) AND endothelial[Title/Abstract] AND (barrier*[Title/Abstract] OR permeab*[Title/Abstract] OR repair*[Title/Abstract]))) AND (\"2026/12/09\"[Date - Entrez] : \"2026/12/15\"[Date - Entrez])",
+  "returned_ids": [
+    "43182602",
+    "43182587",
+    "43169151",
+    "43156807",
+    "43193105",
+    "43189845",
+    "43186961",
+    "43185867",
+    "43182735",
+    "43182707",
+    "43182180",
+    "43179584",
+    "43177797",
+    "43172420",
+    "43170741",
+    "43166866",
+    "43166864",
+    "43166863",
+    "43166862",
+    "43166843",
+    "43166840",
+    "43154539",
+    "43175457",
+    "43157518",
+    "43175314",
+    "43178849",
+    "43178270",
+    "43163512",
+    "43157533",
+    "43167577"
+  ],
+  "sources": [],
+  "status": "review_required_incomplete_duplicate_scan",
+  "truncated_window": true,
+  "window": [
+    "2026-12-09",
+    "2026-12-15"
+  ]
+}
