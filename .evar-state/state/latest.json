@@ -1,7 +1,7 @@
 {
   "calibration_allowed": false,
   "changed_files": [
-    "continuous_evidence/incoming/pubmed_20261209T011844425886Z.json"
+    "continuous_evidence/incoming/pubmed_20261216T065801244515Z.json"
   ],
   "clinical_cause_confirmed": false,
   "hypotheses": [
@@ -884,6 +884,145 @@
     },
     {
       "aliases": [
+        "doi:10.1016/j.avsg.2026.11.044",
+        "pmid:43166862",
+        "title:conditional survival after abdominal aortic aneurysm repair a landmark based analysis of long term mortality"
+      ],
+      "calibration_allowed": false,
+      "clinical_cause_confirmed": false,
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "input_kind": "title_only",
+      "labels": [],
+      "provenance": [
+        {
+          "access": "metadata_only_unless_separately_reviewed",
+          "file": "pubmed_20261216T065801244515Z.json",
+          "row": 18
+        }
+      ],
+      "publication_date": "2026 Dec 10",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "reason": "Pełna tożsamość nierozstrzygnięta; nie uznano rekordu za nową publikację. Sieć nie wskazała dostatecznie wyraźnego tematu; przegląd ręczny.",
+      "status": "manual_identity_review_required",
+      "suggestions": [],
+      "title": "Conditional Survival After Abdominal Aortic Aneurysm Repair: A Landmark-Based Analysis of Long-Term Mortality.",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43166862/",
+      "vocabulary_coverage": 0.6153846153846154,
+      "work_id": "doi:10.1016/j.avsg.2026.11.044"
+    },
+    {
+      "aliases": [
+        "doi:10.1016/j.avsg.2026.11.045",
+        "pmid:43166866",
+        "title:age and diameter stratified outcomes after elective abdominal aortic aneurysm repair in women"
+      ],
+      "calibration_allowed": false,
+      "clinical_cause_confirmed": false,
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "input_kind": "title_only",
+      "labels": [],
+      "provenance": [
+        {
+          "access": "metadata_only_unless_separately_reviewed",
+          "file": "pubmed_20261216T065801244515Z.json",
+          "row": 15
+        }
+      ],
+      "publication_date": "2026 Dec 10",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "reason": "Pełna tożsamość nierozstrzygnięta; nie uznano rekordu za nową publikację. Eksperymentalna sugestia tematu; niezweryfikowana etykieta i nie dowód przyczyny.",
+      "status": "manual_identity_review_required",
+      "suggestions": [
+        {
+          "score": 0.39532396202447145,
+          "topic": "Uszczelnienie i kontakt"
+        }
+      ],
+      "title": "Age- and Diameter-Stratified Outcomes After Elective Abdominal Aortic Aneurysm Repair in Women.",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43166866/",
+      "vocabulary_coverage": 0.45454545454545453,
+      "work_id": "doi:10.1016/j.avsg.2026.11.045"
+    },
+    {
+      "aliases": [
+        "doi:10.1016/j.avsg.2026.11.048",
+        "pmid:43166864",
+        "title:impact of door to intervention time in patients with a ruptured abdominal aortic aneurysm"
+      ],
+      "calibration_allowed": false,
+      "clinical_cause_confirmed": false,
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "input_kind": "title_only",
+      "labels": [],
+      "provenance": [
+        {
+          "access": "metadata_only_unless_separately_reviewed",
+          "file": "pubmed_20261216T065801244515Z.json",
+          "row": 16
+        }
+      ],
+      "publication_date": "2026 Dec 10",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "reason": "Pełna tożsamość nierozstrzygnięta; nie uznano rekordu za nową publikację. Sieć nie wskazała dostatecznie wyraźnego tematu; przegląd ręczny.",
+      "status": "manual_identity_review_required",
+      "suggestions": [],
+      "title": "Impact of door-to-intervention time in patients with a ruptured abdominal aortic aneurysm.",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43166864/",
+      "vocabulary_coverage": 0.4444444444444444,
+      "work_id": "doi:10.1016/j.avsg.2026.11.048"
+    },
+    {
+      "aliases": [
+        "doi:10.1016/j.avsg.2026.11.049",
+        "pmid:43166863",
+        "title:artificial intelligence in abdominal aortic aneurysm assessment and surveillance after endovascular repair a systematic review and domain specific meta analysis"
+      ],
+      "calibration_allowed": false,
+      "clinical_cause_confirmed": false,
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "input_kind": "title_only",
+      "labels": [],
+      "provenance": [
+        {
+          "access": "metadata_only_unless_separately_reviewed",
+          "file": "pubmed_20261216T065801244515Z.json",
+          "row": 17
+        }
+      ],
+      "publication_date": "2026 Dec 10",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "reason": "Pełna tożsamość nierozstrzygnięta; nie uznano rekordu za nową publikację. Eksperymentalna sugestia tematu; niezweryfikowana etykieta i nie dowód przyczyny.",
+      "status": "manual_identity_review_required",
+      "suggestions": [
+        {
+          "score": 0.3918013505318076,
+          "topic": "Uszczelnienie i kontakt"
+        }
+      ],
+      "title": "Artificial Intelligence in Abdominal Aortic Aneurysm Assessment and Surveillance After Endovascular Repair: A Systematic Review and Domain-Specific Meta-analysis.",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43166863/",
+      "vocabulary_coverage": 0.5,
+      "work_id": "doi:10.1016/j.avsg.2026.11.049"
+    },
+    {
+      "aliases": [
         "doi:10.1016/j.ejvs.2026.11.044",
         "pmid:43098508",
         "title:outcomes for open endovascular and hybrid treatment for non a non b aortic dissections a systematic review and meta analysis"
@@ -949,6 +1088,43 @@
     },
     {
       "aliases": [
+        "doi:10.1016/j.ejvs.2026.12.026",
+        "pmid:43186961",
+        "title:outcomes after infrarenal abdominal aortic aneurysm repair with different endografts uk national vascular registry cohort study"
+      ],
+      "calibration_allowed": false,
+      "clinical_cause_confirmed": false,
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "input_kind": "title_only",
+      "labels": [],
+      "provenance": [
+        {
+          "access": "metadata_only_unless_separately_reviewed",
+          "file": "pubmed_20261216T065801244515Z.json",
+          "row": 6
+        }
+      ],
+      "publication_date": "2026 Dec 14",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "reason": "Pełna tożsamość nierozstrzygnięta; nie uznano rekordu za nową publikację. Eksperymentalna sugestia tematu; niezweryfikowana etykieta i nie dowód przyczyny.",
+      "status": "manual_identity_review_required",
+      "suggestions": [
+        {
+          "score": 0.43449994720387414,
+          "topic": "Uszczelnienie i kontakt"
+        }
+      ],
+      "title": "Outcomes after infrarenal abdominal aortic aneurysm repair with different endografts: UK National Vascular Registry cohort study.",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43186961/",
+      "vocabulary_coverage": 0.5,
+      "work_id": "doi:10.1016/j.ejvs.2026.12.026"
+    },
+    {
+      "aliases": [
         "doi:10.1016/j.jaccas.2026.111786",
         "pmid:43142340",
         "title:loop assisted parallel wiring for renal artery aneurysm exclusion in an adolescent with fibromuscular dysplasia"
@@ -982,6 +1158,44 @@
     },
     {
       "aliases": [
+        "doi:10.1016/j.jaccas.2026.111791",
+        "pmid:43170741",
+        "title:off the shelf branched endovascular repair of kommerell diverticulum in a right sided aortic arch"
+      ],
+      "calibration_allowed": false,
+      "clinical_cause_confirmed": false,
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "input_kind": "title_only",
+      "labels": [],
+      "provenance": [
+        {
+          "access": "metadata_only_unless_separately_reviewed",
+          "file": "pubmed_20261216T065801244515Z.json",
+          "row": 14
+        }
+      ],
+      "publication_date": "2026 Dec 10",
+      "publication_types": [
+        "Case Reports",
+        "Journal Article"
+      ],
+      "reason": "Pełna tożsamość nierozstrzygnięta; nie uznano rekordu za nową publikację. Eksperymentalna sugestia tematu; niezweryfikowana etykieta i nie dowód przyczyny.",
+      "status": "manual_identity_review_required",
+      "suggestions": [
+        {
+          "score": 0.5331753176425685,
+          "topic": "Uszczelnienie i kontakt"
+        }
+      ],
+      "title": "Off-the-Shelf Branched Endovascular Repair of Kommerell Diverticulum in a Right-Sided Aortic Arch.",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43170741/",
+      "vocabulary_coverage": 0.2727272727272727,
+      "work_id": "doi:10.1016/j.jaccas.2026.111791"
+    },
+    {
+      "aliases": [
         "doi:10.1016/j.jvir.2026.109219",
         "pmid:43139225",
         "title:pilot study of multi branch aortic reconstruction with the g iliac system bao g for complex aortic aneurysms short and mid term results of bao g 01"
@@ -1011,6 +1225,149 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43139225/",
       "vocabulary_coverage": 0.4,
       "work_id": "doi:10.1016/j.jvir.2026.109219"
+    },
+    {
+      "aliases": [
+        "doi:10.1016/j.jvs.2026.08.028",
+        "pmid:43193105",
+        "title:type 2 endoleaks and sac behavior does size matter"
+      ],
+      "calibration_allowed": false,
+      "clinical_cause_confirmed": false,
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "input_kind": "title_only",
+      "labels": [],
+      "provenance": [
+        {
+          "access": "metadata_only_unless_separately_reviewed",
+          "file": "pubmed_20261216T065801244515Z.json",
+          "row": 4
+        }
+      ],
+      "publication_date": "2027 Jan",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "reason": "Pełna tożsamość nierozstrzygnięta; nie uznano rekordu za nową publikację. Eksperymentalna sugestia tematu; niezweryfikowana etykieta i nie dowód przyczyny.",
+      "status": "manual_identity_review_required",
+      "suggestions": [
+        {
+          "score": 0.6399050784026143,
+          "topic": "Przepływ, ciśnienie i pomiar"
+        }
+      ],
+      "title": "Type 2 endoleaks and sac behavior-does size matter?",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43193105/",
+      "vocabulary_coverage": 0.42857142857142855,
+      "work_id": "doi:10.1016/j.jvs.2026.08.028"
+    },
+    {
+      "aliases": [
+        "doi:10.1016/j.jvs.2026.10.069",
+        "pmid:43172420",
+        "title:a twenty five year comparison of medicare reimbursement trends between endovascular and open surgical interventions for common vascular diseases"
+      ],
+      "calibration_allowed": false,
+      "clinical_cause_confirmed": false,
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "input_kind": "title_only",
+      "labels": [],
+      "provenance": [
+        {
+          "access": "metadata_only_unless_separately_reviewed",
+          "file": "pubmed_20261216T065801244515Z.json",
+          "row": 13
+        }
+      ],
+      "publication_date": "2026 Dec 11",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "reason": "Pełna tożsamość nierozstrzygnięta; nie uznano rekordu za nową publikację. Eksperymentalna sugestia tematu; niezweryfikowana etykieta i nie dowód przyczyny.",
+      "status": "manual_identity_review_required",
+      "suggestions": [
+        {
+          "score": 0.48980295920556327,
+          "topic": "Przepływ, ciśnienie i pomiar"
+        }
+      ],
+      "title": "A Twenty-Five Year Comparison of Medicare Reimbursement Trends Between Endovascular and Open Surgical Interventions for Common Vascular Diseases.",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43172420/",
+      "vocabulary_coverage": 0.26666666666666666,
+      "work_id": "doi:10.1016/j.jvs.2026.10.069"
+    },
+    {
+      "aliases": [
+        "doi:10.1016/j.jvs.2026.11.046",
+        "pmid:43166843",
+        "title:volumetric aortic sac surveillance improves prediction of reintervention after endovascular aneurysm repair"
+      ],
+      "calibration_allowed": false,
+      "clinical_cause_confirmed": false,
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "input_kind": "title_only",
+      "labels": [],
+      "provenance": [
+        {
+          "access": "metadata_only_unless_separately_reviewed",
+          "file": "pubmed_20261216T065801244515Z.json",
+          "row": 19
+        }
+      ],
+      "publication_date": "2026 Dec 10",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "reason": "Pełna tożsamość nierozstrzygnięta; nie uznano rekordu za nową publikację. Sieć nie wskazała dostatecznie wyraźnego tematu; przegląd ręczny.",
+      "status": "manual_identity_review_required",
+      "suggestions": [],
+      "title": "Volumetric Aortic Sac Surveillance Improves Prediction of Reintervention After Endovascular Aneurysm Repair.",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43166843/",
+      "vocabulary_coverage": 0.5454545454545454,
+      "work_id": "doi:10.1016/j.jvs.2026.11.046"
+    },
+    {
+      "aliases": [
+        "doi:10.1016/j.jvs.2026.11.054",
+        "pmid:43166840",
+        "title:long term outcomes of aneurysm sac enlargement 10 mm after endovascular aneurysm repair and the role of open conversion"
+      ],
+      "calibration_allowed": false,
+      "clinical_cause_confirmed": false,
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "input_kind": "title_only",
+      "labels": [],
+      "provenance": [
+        {
+          "access": "metadata_only_unless_separately_reviewed",
+          "file": "pubmed_20261216T065801244515Z.json",
+          "row": 20
+        }
+      ],
+      "publication_date": "2026 Dec 10",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "reason": "Pełna tożsamość nierozstrzygnięta; nie uznano rekordu za nową publikację. Eksperymentalna sugestia tematu; niezweryfikowana etykieta i nie dowód przyczyny.",
+      "status": "manual_identity_review_required",
+      "suggestions": [
+        {
+          "score": 0.692349459650827,
+          "topic": "Przepływ, ciśnienie i pomiar"
+        }
+      ],
+      "title": "Long-term Outcomes of Aneurysm Sac Enlargement ≥10 mm After Endovascular Aneurysm Repair and the Role of Open Conversion.",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43166840/",
+      "vocabulary_coverage": 0.7142857142857143,
+      "work_id": "doi:10.1016/j.jvs.2026.11.054"
     },
     {
       "aliases": [
@@ -1105,7 +1462,7 @@
       "status": "manual_identity_review_required",
       "suggestions": [
         {
-          "score": 0.35819799481461156,
+          "score": 0.3581979948146116,
           "topic": "Pokrycie i konstrukcja"
         }
       ],
@@ -1190,6 +1547,145 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43134778/",
       "vocabulary_coverage": 0.4166666666666667,
       "work_id": "doi:10.1016/j.jvscit.2026.102571"
+    },
+    {
+      "aliases": [
+        "doi:10.1016/j.jvscit.2026.102583",
+        "pmid:43156807",
+        "title:de novo antegrade type b aortic dissection 7 years after endovascular aneurysm repair catastrophic graft thrombosis and visceral malperfusion"
+      ],
+      "calibration_allowed": false,
+      "clinical_cause_confirmed": false,
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "input_kind": "title_only",
+      "labels": [],
+      "provenance": [
+        {
+          "access": "metadata_only_unless_separately_reviewed",
+          "file": "pubmed_20261216T065801244515Z.json",
+          "row": 3
+        }
+      ],
+      "publication_date": "2027 Feb",
+      "publication_types": [
+        "Case Reports",
+        "Journal Article"
+      ],
+      "reason": "Pełna tożsamość nierozstrzygnięta; nie uznano rekordu za nową publikację. Eksperymentalna sugestia tematu; niezweryfikowana etykieta i nie dowód przyczyny.",
+      "status": "manual_identity_review_required",
+      "suggestions": [
+        {
+          "score": 0.3894130335879063,
+          "topic": "Uszczelnienie i kontakt"
+        }
+      ],
+      "title": "De novo antegrade type B aortic dissection 7 years after endovascular aneurysm repair: Catastrophic graft thrombosis and visceral malperfusion.",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43156807/",
+      "vocabulary_coverage": 0.5,
+      "work_id": "doi:10.1016/j.jvscit.2026.102583"
+    },
+    {
+      "aliases": [
+        "doi:10.1016/j.jvscit.2026.102597",
+        "pmid:43182587",
+        "title:translating small and highly specific procedural needs into physical tools through clinician artificial intelligence dialog and three dimensional printing"
+      ],
+      "calibration_allowed": false,
+      "clinical_cause_confirmed": false,
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "input_kind": "title_only",
+      "labels": [],
+      "provenance": [
+        {
+          "access": "metadata_only_unless_separately_reviewed",
+          "file": "pubmed_20261216T065801244515Z.json",
+          "row": 1
+        }
+      ],
+      "publication_date": "2027 Feb",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "reason": "Pełna tożsamość nierozstrzygnięta; nie uznano rekordu za nową publikację. Za mało znanych słów; przegląd ręczny.",
+      "status": "manual_identity_review_required",
+      "suggestions": [],
+      "title": "Translating small and highly specific procedural needs into physical tools through clinician-artificial intelligence dialog and three-dimensional printing.",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43182587/",
+      "vocabulary_coverage": 0.11764705882352941,
+      "work_id": "doi:10.1016/j.jvscit.2026.102597"
+    },
+    {
+      "aliases": [
+        "doi:10.1016/j.jvscit.2026.102604",
+        "pmid:43169151",
+        "title:overlay grid technique improves physician modified endograft fenestration marking efficiency and prevents strut interference compared with conventional coordinate transfer"
+      ],
+      "calibration_allowed": false,
+      "clinical_cause_confirmed": false,
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "input_kind": "title_only",
+      "labels": [],
+      "provenance": [
+        {
+          "access": "metadata_only_unless_separately_reviewed",
+          "file": "pubmed_20261216T065801244515Z.json",
+          "row": 2
+        }
+      ],
+      "publication_date": "2027 Feb",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "reason": "Pełna tożsamość nierozstrzygnięta; nie uznano rekordu za nową publikację. Za mało znanych słów; przegląd ręczny.",
+      "status": "manual_identity_review_required",
+      "suggestions": [],
+      "title": "Overlay-grid technique improves physician-modified endograft fenestration marking efficiency and prevents strut interference compared with conventional coordinate transfer.",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43169151/",
+      "vocabulary_coverage": 0.11764705882352941,
+      "work_id": "doi:10.1016/j.jvscit.2026.102604"
+    },
+    {
+      "aliases": [
+        "doi:10.1016/j.jvscit.2026.102624",
+        "pmid:43182602",
+        "title:selective use of extracorporeal circulatory support during open surgical conversion with endovascular aneurysm repair explantation"
+      ],
+      "calibration_allowed": false,
+      "clinical_cause_confirmed": false,
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "input_kind": "title_only",
+      "labels": [],
+      "provenance": [
+        {
+          "access": "metadata_only_unless_separately_reviewed",
+          "file": "pubmed_20261216T065801244515Z.json",
+          "row": 0
+        }
+      ],
+      "publication_date": "2027 Feb",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "reason": "Pełna tożsamość nierozstrzygnięta; nie uznano rekordu za nową publikację. Eksperymentalna sugestia tematu; niezweryfikowana etykieta i nie dowód przyczyny.",
+      "status": "manual_identity_review_required",
+      "suggestions": [
+        {
+          "score": 0.467986232673624,
+          "topic": "Przepływ, ciśnienie i pomiar"
+        }
+      ],
+      "title": "Selective use of extracorporeal circulatory support during open surgical conversion with endovascular aneurysm repair explantation.",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43182602/",
+      "vocabulary_coverage": 0.5384615384615384,
+      "work_id": "doi:10.1016/j.jvscit.2026.102624"
     },
     {
       "aliases": [
@@ -1285,7 +1781,7 @@
       "status": "manual_identity_review_required",
       "suggestions": [
         {
-          "score": 0.5713694774842258,
+          "score": 0.5713694774842261,
           "topic": "Przepływ, ciśnienie i pomiar"
         }
       ],
@@ -1637,6 +2133,76 @@
     },
     {
       "aliases": [
+        "doi:10.1093/jscr/rjag1033",
+        "pmid:43189845",
+        "title:endovascular repair of a nonanastomotic pseudoaneurysm of an extra anatomical left subclavian artery bypass graft"
+      ],
+      "calibration_allowed": false,
+      "clinical_cause_confirmed": false,
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "input_kind": "title_only",
+      "labels": [],
+      "provenance": [
+        {
+          "access": "metadata_only_unless_separately_reviewed",
+          "file": "pubmed_20261216T065801244515Z.json",
+          "row": 5
+        }
+      ],
+      "publication_date": "2026 Dec",
+      "publication_types": [
+        "Case Reports",
+        "Journal Article"
+      ],
+      "reason": "Pełna tożsamość nierozstrzygnięta; nie uznano rekordu za nową publikację. Sieć nie wskazała dostatecznie wyraźnego tematu; przegląd ręczny.",
+      "status": "manual_identity_review_required",
+      "suggestions": [],
+      "title": "Endovascular repair of a nonanastomotic pseudoaneurysm of an extra-anatomical left subclavian artery bypass graft.",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43189845/",
+      "vocabulary_coverage": 0.2727272727272727,
+      "work_id": "doi:10.1093/jscr/rjag1033"
+    },
+    {
+      "aliases": [
+        "doi:10.1097/rc9.0000000000001167",
+        "pmid:43157518",
+        "title:delayed type ia endoleak after evar for complex aorto iliac aneurysmal disease with bilateral internal iliac artery aneurysms successful repair with a proximal aortic cuff a case report"
+      ],
+      "calibration_allowed": false,
+      "clinical_cause_confirmed": false,
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "input_kind": "title_only",
+      "labels": [],
+      "provenance": [
+        {
+          "access": "metadata_only_unless_separately_reviewed",
+          "file": "pubmed_20261216T065801244515Z.json",
+          "row": 23
+        }
+      ],
+      "publication_date": "2026 Dec",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "reason": "Pełna tożsamość nierozstrzygnięta; nie uznano rekordu za nową publikację. Eksperymentalna sugestia tematu; niezweryfikowana etykieta i nie dowód przyczyny.",
+      "status": "manual_identity_review_required",
+      "suggestions": [
+        {
+          "score": 0.3933514754182686,
+          "topic": "Przepływ, ciśnienie i pomiar"
+        }
+      ],
+      "title": "Delayed type Ia endoleak after EVAR for complex aorto-iliac aneurysmal disease with bilateral internal iliac artery aneurysms: successful repair with a proximal aortic cuff - a case report.",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43157518/",
+      "vocabulary_coverage": 0.45454545454545453,
+      "work_id": "doi:10.1097/rc9.0000000000001167"
+    },
+    {
+      "aliases": [
         "doi:10.1159/000551833",
         "pmid:43097511",
         "title:expression of circulating microrna before and after abdominal aneurysm repair"
@@ -1732,7 +2298,7 @@
       "status": "manual_identity_review_required",
       "suggestions": [
         {
-          "score": 0.45346670251573434,
+          "score": 0.4534667025157343,
           "topic": "Pokrycie i konstrukcja"
         }
       ],
@@ -1741,6 +2307,43 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43127719/",
       "vocabulary_coverage": 0.4666666666666667,
       "work_id": "doi:10.1177/15266028261509054"
+    },
+    {
+      "aliases": [
+        "doi:10.1177/15266028261509143",
+        "pmid:43177797",
+        "title:sandwich evar technique for endovascular treatment of aortic pathology in narrow aortic bifurcation a single center experience"
+      ],
+      "calibration_allowed": false,
+      "clinical_cause_confirmed": false,
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "input_kind": "title_only",
+      "labels": [],
+      "provenance": [
+        {
+          "access": "metadata_only_unless_separately_reviewed",
+          "file": "pubmed_20261216T065801244515Z.json",
+          "row": 12
+        }
+      ],
+      "publication_date": "2026 Dec 12",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "reason": "Pełna tożsamość nierozstrzygnięta; nie uznano rekordu za nową publikację. Eksperymentalna sugestia tematu; niezweryfikowana etykieta i nie dowód przyczyny.",
+      "status": "manual_identity_review_required",
+      "suggestions": [
+        {
+          "score": 0.364297890818218,
+          "topic": "Przepływ, ciśnienie i pomiar"
+        }
+      ],
+      "title": "Sandwich EVAR Technique for Endovascular Treatment of Aortic Pathology in Narrow Aortic Bifurcation: A Single-Center Experience.",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43177797/",
+      "vocabulary_coverage": 0.5,
+      "work_id": "doi:10.1177/15266028261509143"
     },
     {
       "aliases": [
@@ -1776,6 +2379,80 @@
     },
     {
       "aliases": [
+        "doi:10.1177/15266028261512971",
+        "pmid:43182707",
+        "title:the solaris stent graft in branched aortic repair high technical success undermined by early structural failure"
+      ],
+      "calibration_allowed": false,
+      "clinical_cause_confirmed": false,
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "input_kind": "title_only",
+      "labels": [],
+      "provenance": [
+        {
+          "access": "metadata_only_unless_separately_reviewed",
+          "file": "pubmed_20261216T065801244515Z.json",
+          "row": 9
+        }
+      ],
+      "publication_date": "2026 Dec 14",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "reason": "Pełna tożsamość nierozstrzygnięta; nie uznano rekordu za nową publikację. Eksperymentalna sugestia tematu; niezweryfikowana etykieta i nie dowód przyczyny.",
+      "status": "manual_identity_review_required",
+      "suggestions": [
+        {
+          "score": 0.5780415469716723,
+          "topic": "Pokrycie i konstrukcja"
+        }
+      ],
+      "title": "The Solaris Stent-Graft in Branched Aortic Repair: High Technical Success Undermined by Early Structural Failure.",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43182707/",
+      "vocabulary_coverage": 0.46153846153846156,
+      "work_id": "doi:10.1177/15266028261512971"
+    },
+    {
+      "aliases": [
+        "doi:10.1177/15266028261514425",
+        "pmid:43182735",
+        "title:comparative outcomes of standard endovascular repair fevar and open explantation for type ia endoleaks after evar"
+      ],
+      "calibration_allowed": false,
+      "clinical_cause_confirmed": false,
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "input_kind": "title_only",
+      "labels": [],
+      "provenance": [
+        {
+          "access": "metadata_only_unless_separately_reviewed",
+          "file": "pubmed_20261216T065801244515Z.json",
+          "row": 8
+        }
+      ],
+      "publication_date": "2026 Dec 14",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "reason": "Pełna tożsamość nierozstrzygnięta; nie uznano rekordu za nową publikację. Eksperymentalna sugestia tematu; niezweryfikowana etykieta i nie dowód przyczyny.",
+      "status": "manual_identity_review_required",
+      "suggestions": [
+        {
+          "score": 0.6995818761967556,
+          "topic": "Przepływ, ciśnienie i pomiar"
+        }
+      ],
+      "title": "Comparative Outcomes of Standard Endovascular Repair, FEVAR, and Open Explantation for Type IA Endoleaks After EVAR.",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43182735/",
+      "vocabulary_coverage": 0.46153846153846156,
+      "work_id": "doi:10.1177/15266028261514425"
+    },
+    {
+      "aliases": [
         "doi:10.1177/15385744261513613",
         "pmid:43085423",
         "title:from bladder to aorta mycobacterium bovis endograft infection following intravesical bcg therapy"
@@ -1808,6 +2485,154 @@
     },
     {
       "aliases": [
+        "doi:10.1177/15385744261516736",
+        "pmid:43179584",
+        "title:modified endovascular repair of ruptured spontaneous isolated infrarenal aortic dissection using an aortic cuff and sequential iliac limb extensions in hostile aortoiliac anatomy"
+      ],
+      "calibration_allowed": false,
+      "clinical_cause_confirmed": false,
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "input_kind": "title_only",
+      "labels": [],
+      "provenance": [
+        {
+          "access": "metadata_only_unless_separately_reviewed",
+          "file": "pubmed_20261216T065801244515Z.json",
+          "row": 11
+        }
+      ],
+      "publication_date": "2026 Dec 12",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "reason": "Pełna tożsamość nierozstrzygnięta; nie uznano rekordu za nową publikację. Eksperymentalna sugestia tematu; niezweryfikowana etykieta i nie dowód przyczyny.",
+      "status": "manual_identity_review_required",
+      "suggestions": [
+        {
+          "score": 0.4600862251675985,
+          "topic": "Uszczelnienie i kontakt"
+        }
+      ],
+      "title": "Modified Endovascular Repair of Ruptured Spontaneous Isolated Infrarenal Aortic Dissection Using an Aortic Cuff and Sequential Iliac Limb Extensions in Hostile Aortoiliac Anatomy.",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43179584/",
+      "vocabulary_coverage": 0.29411764705882354,
+      "work_id": "doi:10.1177/15385744261516736"
+    },
+    {
+      "aliases": [
+        "doi:10.1177/15385744261518170",
+        "pmid:43182180",
+        "title:branched endovascular repair of abdominal aortic aneurysm in a patient with a congenital pelvic kidney a case report"
+      ],
+      "calibration_allowed": false,
+      "clinical_cause_confirmed": false,
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "input_kind": "title_only",
+      "labels": [],
+      "provenance": [
+        {
+          "access": "metadata_only_unless_separately_reviewed",
+          "file": "pubmed_20261216T065801244515Z.json",
+          "row": 10
+        }
+      ],
+      "publication_date": "2026 Dec 13",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "reason": "Pełna tożsamość nierozstrzygnięta; nie uznano rekordu za nową publikację. Eksperymentalna sugestia tematu; niezweryfikowana etykieta i nie dowód przyczyny.",
+      "status": "manual_identity_review_required",
+      "suggestions": [
+        {
+          "score": 0.4866464305277681,
+          "topic": "Uszczelnienie i kontakt"
+        }
+      ],
+      "title": "Branched Endovascular Repair of Abdominal Aortic Aneurysm in a Patient With a Congenital Pelvic Kidney - A Case Report.",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43182180/",
+      "vocabulary_coverage": 0.5833333333333334,
+      "work_id": "doi:10.1177/15385744261518170"
+    },
+    {
+      "aliases": [
+        "doi:10.1177/15385744261518174",
+        "pmid:43185867",
+        "title:robotic assisted aneurysm sac decompression of a type v endoleak case report and literature review"
+      ],
+      "calibration_allowed": false,
+      "clinical_cause_confirmed": false,
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "input_kind": "title_only",
+      "labels": [],
+      "provenance": [
+        {
+          "access": "metadata_only_unless_separately_reviewed",
+          "file": "pubmed_20261216T065801244515Z.json",
+          "row": 7
+        }
+      ],
+      "publication_date": "2026 Dec 14",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "reason": "Pełna tożsamość nierozstrzygnięta; nie uznano rekordu za nową publikację. Eksperymentalna sugestia tematu; niezweryfikowana etykieta i nie dowód przyczyny.",
+      "status": "manual_identity_review_required",
+      "suggestions": [
+        {
+          "score": 0.41139181860323715,
+          "topic": "Przepływ, ciśnienie i pomiar"
+        }
+      ],
+      "title": "Robotic-Assisted Aneurysm Sac Decompression of a Type V Endoleak: Case Report and Literature Review.",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43185867/",
+      "vocabulary_coverage": 0.36363636363636365,
+      "work_id": "doi:10.1177/15385744261518174"
+    },
+    {
+      "aliases": [
+        "doi:10.1186/s12872-026-06512-2",
+        "pmid:43167577",
+        "title:outcomes and computational analysis of visceral branches in thoracoabdominal aortic aneurysm endovascular repair a single center study"
+      ],
+      "calibration_allowed": false,
+      "clinical_cause_confirmed": false,
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "input_kind": "title_only",
+      "labels": [],
+      "provenance": [
+        {
+          "access": "metadata_only_unless_separately_reviewed",
+          "file": "pubmed_20261216T065801244515Z.json",
+          "row": 29
+        }
+      ],
+      "publication_date": "2026 Sep 22",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "reason": "Pełna tożsamość nierozstrzygnięta; nie uznano rekordu za nową publikację. Eksperymentalna sugestia tematu; niezweryfikowana etykieta i nie dowód przyczyny.",
+      "status": "manual_identity_review_required",
+      "suggestions": [
+        {
+          "score": 0.5058008219286941,
+          "topic": "Uszczelnienie i kontakt"
+        }
+      ],
+      "title": "Outcomes and computational analysis of visceral branches in thoracoabdominal aortic aneurysm endovascular repair: a single-center study.",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43167577/",
+      "vocabulary_coverage": 0.5833333333333334,
+      "work_id": "doi:10.1186/s12872-026-06512-2"
+    },
+    {
+      "aliases": [
         "doi:10.1186/s13019-026-04676-8",
         "pmid:43114380",
         "title:physician modified endograft with a temporary aneurysm sac perfusion branch for late endograft failure 11 years after evar"
@@ -1834,7 +2659,7 @@
       "status": "manual_identity_review_required",
       "suggestions": [
         {
-          "score": 0.664193345991274,
+          "score": 0.6641933459912738,
           "topic": "Przepływ, ciśnienie i pomiar"
         }
       ],
@@ -1908,7 +2733,7 @@
       "status": "manual_identity_review_required",
       "suggestions": [
         {
-          "score": 0.36571155960807833,
+          "score": 0.3657115596080782,
           "topic": "Przepływ, ciśnienie i pomiar"
         }
       ],
@@ -1989,6 +2814,39 @@
     },
     {
       "aliases": [
+        "doi:10.25259/sni_1038_2026",
+        "pmid:43157533",
+        "title:utility of the leonis mova steerable microcatheter for coil embolization of a wide neck aneurysm"
+      ],
+      "calibration_allowed": false,
+      "clinical_cause_confirmed": false,
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "input_kind": "title_only",
+      "labels": [],
+      "provenance": [
+        {
+          "access": "metadata_only_unless_separately_reviewed",
+          "file": "pubmed_20261216T065801244515Z.json",
+          "row": 28
+        }
+      ],
+      "publication_date": "2026",
+      "publication_types": [
+        "Case Reports",
+        "Journal Article"
+      ],
+      "reason": "Pełna tożsamość nierozstrzygnięta; nie uznano rekordu za nową publikację. Sieć nie wskazała dostatecznie wyraźnego tematu; przegląd ręczny.",
+      "status": "manual_identity_review_required",
+      "suggestions": [],
+      "title": "Utility of the Leonis Mova steerable microcatheter for coil embolization of a wide-neck aneurysm.",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43157533/",
+      "vocabulary_coverage": 0.2,
+      "work_id": "doi:10.25259/sni_1038_2026"
+    },
+    {
+      "aliases": [
         "doi:10.25270/jic/26.00411",
         "pmid:43131279",
         "title:snare assisted intraneurysmal rendezvous for crossing complex aortic coarctation with multiple aneurysms"
@@ -2046,7 +2904,7 @@
       "status": "manual_identity_review_required",
       "suggestions": [
         {
-          "score": 0.5204080000894228,
+          "score": 0.5204080000894227,
           "topic": "Uszczelnienie i kontakt"
         }
       ],
@@ -2087,6 +2945,70 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43121305/",
       "vocabulary_coverage": 0.2857142857142857,
       "work_id": "doi:10.3389/fcvm.2026.1997189"
+    },
+    {
+      "aliases": [
+        "doi:10.3389/fcvm.2026.2004895",
+        "pmid:43178270",
+        "title:aortic branch preservation during tevar using fenestration and chimney techniques a single center series"
+      ],
+      "calibration_allowed": false,
+      "clinical_cause_confirmed": false,
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "input_kind": "title_only",
+      "labels": [],
+      "provenance": [
+        {
+          "access": "metadata_only_unless_separately_reviewed",
+          "file": "pubmed_20261216T065801244515Z.json",
+          "row": 26
+        }
+      ],
+      "publication_date": "2026",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "reason": "Pełna tożsamość nierozstrzygnięta; nie uznano rekordu za nową publikację. Sieć nie wskazała dostatecznie wyraźnego tematu; przegląd ręczny.",
+      "status": "manual_identity_review_required",
+      "suggestions": [],
+      "title": "Aortic branch preservation during TEVAR using fenestration and chimney techniques: a single center series.",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43178270/",
+      "vocabulary_coverage": 0.45454545454545453,
+      "work_id": "doi:10.3389/fcvm.2026.2004895"
+    },
+    {
+      "aliases": [
+        "doi:10.3389/fcvm.2026.2058122",
+        "pmid:43178849",
+        "title:correction real world data on aortic endografts gore together aortic registry protocol"
+      ],
+      "calibration_allowed": false,
+      "clinical_cause_confirmed": false,
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "input_kind": "title_only",
+      "labels": [],
+      "provenance": [
+        {
+          "access": "metadata_only_unless_separately_reviewed",
+          "file": "pubmed_20261216T065801244515Z.json",
+          "row": 25
+        }
+      ],
+      "publication_date": "2026",
+      "publication_types": [
+        "Published Erratum"
+      ],
+      "reason": "Pełna tożsamość nierozstrzygnięta; nie uznano rekordu za nową publikację. Sieć nie wskazała dostatecznie wyraźnego tematu; przegląd ręczny.",
+      "status": "manual_identity_review_required",
+      "suggestions": [],
+      "title": "Correction: Real-world data on aortic endografts: Gore Together aortic registry protocol.",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43178849/",
+      "vocabulary_coverage": 0.4,
+      "work_id": "doi:10.3389/fcvm.2026.2058122"
     },
     {
       "aliases": [
@@ -2159,6 +3081,75 @@
     },
     {
       "aliases": [
+        "doi:10.3390/jcm15239362",
+        "pmid:43175314",
+        "title:misace technique for mitigating spinal cord ischemia and enhancing aortic remodeling in thoracoabdominal post dissecting aortic aneurysms"
+      ],
+      "calibration_allowed": false,
+      "clinical_cause_confirmed": false,
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "input_kind": "title_only",
+      "labels": [],
+      "provenance": [
+        {
+          "access": "metadata_only_unless_separately_reviewed",
+          "file": "pubmed_20261216T065801244515Z.json",
+          "row": 24
+        }
+      ],
+      "publication_date": "2026 Nov 28",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "reason": "Pełna tożsamość nierozstrzygnięta; nie uznano rekordu za nową publikację. Za mało znanych słów; przegląd ręczny.",
+      "status": "manual_identity_review_required",
+      "suggestions": [],
+      "title": "MISACE Technique for Mitigating Spinal Cord Ischemia and Enhancing Aortic Remodeling in Thoracoabdominal Post-Dissecting Aortic Aneurysms.",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43175314/",
+      "vocabulary_coverage": 0.07692307692307693,
+      "work_id": "doi:10.3390/jcm15239362"
+    },
+    {
+      "aliases": [
+        "doi:10.3390/jcm15239509",
+        "pmid:43175457",
+        "title:aneurysm extent and distribution as determinants of survival after complex endovascular aortic repair"
+      ],
+      "calibration_allowed": false,
+      "clinical_cause_confirmed": false,
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "input_kind": "title_only",
+      "labels": [],
+      "provenance": [
+        {
+          "access": "metadata_only_unless_separately_reviewed",
+          "file": "pubmed_20261216T065801244515Z.json",
+          "row": 22
+        }
+      ],
+      "publication_date": "2026 Dec 3",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "reason": "Pełna tożsamość nierozstrzygnięta; nie uznano rekordu za nową publikację. Eksperymentalna sugestia tematu; niezweryfikowana etykieta i nie dowód przyczyny.",
+      "status": "manual_identity_review_required",
+      "suggestions": [
+        {
+          "score": 0.4471246399203314,
+          "topic": "Uszczelnienie i kontakt"
+        }
+      ],
+      "title": "Aneurysm Extent and Distribution as Determinants of Survival After Complex Endovascular Aortic Repair.",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43175457/",
+      "vocabulary_coverage": 0.6,
+      "work_id": "doi:10.3390/jcm15239509"
+    },
+    {
+      "aliases": [
         "doi:10.3760/cma.j.cn112139-20260721-00318",
         "pmid:43086048",
         "title:mid term outcomes and prognostic factors after endovascular abdominal aortic aneurysm repair in patients aged 80 years or older"
@@ -2185,7 +3176,7 @@
       "status": "manual_identity_review_required",
       "suggestions": [
         {
-          "score": 0.39728841518065466,
+          "score": 0.3972884151806546,
           "topic": "Uszczelnienie i kontakt"
         }
       ],
@@ -2235,6 +3226,43 @@
     },
     {
       "aliases": [
+        "doi:10.5758/vsi.260131",
+        "pmid:43154539",
+        "title:internal iliac artery diameter and type ic endoleak after iliac branch device placement"
+      ],
+      "calibration_allowed": false,
+      "clinical_cause_confirmed": false,
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "input_kind": "title_only",
+      "labels": [],
+      "provenance": [
+        {
+          "access": "metadata_only_unless_separately_reviewed",
+          "file": "pubmed_20261216T065801244515Z.json",
+          "row": 21
+        }
+      ],
+      "publication_date": "2026 Dec 9",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "reason": "Pełna tożsamość nierozstrzygnięta; nie uznano rekordu za nową publikację. Eksperymentalna sugestia tematu; niezweryfikowana etykieta i nie dowód przyczyny.",
+      "status": "manual_identity_review_required",
+      "suggestions": [
+        {
+          "score": 0.5366700196256637,
+          "topic": "Przepływ, ciśnienie i pomiar"
+        }
+      ],
+      "title": "Internal Iliac Artery Diameter and Type Ic Endoleak after Iliac Branch Device Placement.",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43154539/",
+      "vocabulary_coverage": 0.2727272727272727,
+      "work_id": "doi:10.5758/vsi.260131"
+    },
+    {
+      "aliases": [
         "doi:10.65868/ekrf1849",
         "pmid:43081388",
         "title:complex aortic aneurysm repair using 3d printed templates for physician modified endografts"
@@ -2270,10 +3298,48 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43081388/",
       "vocabulary_coverage": 0.6,
       "work_id": "doi:10.65868/ekrf1849"
+    },
+    {
+      "aliases": [
+        "doi:10.7759/cureus.119366",
+        "pmid:43163512",
+        "title:use of physician made bovine pericardium graft to treat infection after endovascular repair of abdominal aortic aneurysm a case report"
+      ],
+      "calibration_allowed": false,
+      "clinical_cause_confirmed": false,
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "input_kind": "title_only",
+      "labels": [],
+      "provenance": [
+        {
+          "access": "metadata_only_unless_separately_reviewed",
+          "file": "pubmed_20261216T065801244515Z.json",
+          "row": 27
+        }
+      ],
+      "publication_date": "2026 Nov",
+      "publication_types": [
+        "Case Reports",
+        "Journal Article"
+      ],
+      "reason": "Pełna tożsamość nierozstrzygnięta; nie uznano rekordu za nową publikację. Eksperymentalna sugestia tematu; niezweryfikowana etykieta i nie dowód przyczyny.",
+      "status": "manual_identity_review_required",
+      "suggestions": [
+        {
+          "score": 0.3697908550153685,
+          "topic": "Uszczelnienie i kontakt"
+        }
+      ],
+      "title": "Use of Physician-Made Bovine Pericardium Graft to Treat Infection After Endovascular Repair of Abdominal Aortic Aneurysm: A Case Report.",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43163512/",
+      "vocabulary_coverage": 0.5625,
+      "work_id": "doi:10.7759/cureus.119366"
     }
   ],
   "removed_files": [],
-  "run_id": "20261209T144808376967Z",
+  "run_id": "20261216T175637118555Z",
   "schema_version": 1,
-  "updated_at_utc": "2026-12-09T14:48:08.377170+00:00"
+  "updated_at_utc": "2026-12-16T17:56:37.118706+00:00"
 }
