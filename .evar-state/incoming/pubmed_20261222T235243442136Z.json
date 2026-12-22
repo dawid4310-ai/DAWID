@@ -1,0 +1,191 @@
+{
+  "origin": "prospective_pubmed_metadata",
+  "records": [
+    {
+      "access": "metadata_only",
+      "doi": "10.1016/j.jvscit.2026.102613",
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "pmid": "43219587",
+      "pubdate": "2027 Feb",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "title": "Efficacy and safety of fenestrated endovascular abdominal aortic aneurysm repair without celiac artery fenestration stenting.",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43219587/"
+    },
+    {
+      "access": "metadata_only",
+      "doi": "10.1016/j.jvscit.2026.102628",
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "pmid": "43219451",
+      "pubdate": "2027 Feb",
+      "publication_types": [
+        "Case Reports",
+        "Journal Article"
+      ],
+      "title": "Endovascular management of a ruptured abdominal aortic aneurysm in the presence of a horseshoe kidney.",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43219451/"
+    },
+    {
+      "access": "metadata_only",
+      "doi": "10.1016/j.jvscit.2026.102606",
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "pmid": "43219440",
+      "pubdate": "2027 Feb",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "title": "Software applications to plan endovascular aortic interventions: A scoping review of capabilities, validation, and workflow integration.",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43219440/"
+    },
+    {
+      "access": "metadata_only",
+      "doi": "10.1016/j.jvscit.2026.102616",
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "pmid": "43214632",
+      "pubdate": "2027 Feb",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "title": "Mechanisms and prevention of incomplete polymer filling during ALTO stent graft deployment: Morphological analysis of aneurysm anatomy and centerline curvature.",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43214632/"
+    },
+    {
+      "access": "metadata_only",
+      "doi": "10.23736/S0021-9509.26.13900-7",
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "pmid": "43219338",
+      "pubdate": "2026 Dec 21",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "title": "Artificial intelligence and digital twin simulations for proximal sealing prediction in EVAR: a single-center experience with the Endoleak Risk Index.",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43219338/"
+    },
+    {
+      "access": "metadata_only",
+      "doi": "10.1080/17434440.2026.2783085",
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "pmid": "43212835",
+      "pubdate": "2026 Dec 18",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "title": "Quantitative assessment of Woven EndoBridge post-deployment geometry from clinical reconstructions.",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43212835/"
+    },
+    {
+      "access": "metadata_only",
+      "doi": "10.1177/15385744261520428",
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "pmid": "43210561",
+      "pubdate": "2026 Dec 18",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "title": "Reconstruction of The Aortic Arch With Two Off-The-Shelf Thoracic Branched Endoprostheses: A Case Report.",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43210561/"
+    },
+    {
+      "access": "metadata_only",
+      "doi": "10.1177/15266028261517219",
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "pmid": "43207554",
+      "pubdate": "2026 Dec 18",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "title": "Elegant Endovascular Treatment of the Giant Splenic Aneurysm.",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43207554/"
+    },
+    {
+      "access": "metadata_only",
+      "doi": "10.1510/mmcts.2026.142",
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "pmid": "43202534",
+      "pubdate": "2026 Dec 17",
+      "publication_types": [
+        "Journal Article",
+        "Case Reports",
+        "Video-Audio Media"
+      ],
+      "title": "Thoracoabdominal repair after fenestrated graft failure with superior mesenteric stent dislocation.",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43202534/"
+    },
+    {
+      "access": "metadata_only",
+      "doi": "10.3389/fsurg.2026.1973632",
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "pmid": "43213871",
+      "pubdate": "2026",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "title": "da Vinci SP retroperitoneal access for type II endoleak surgical repair-preclinical feasibility.",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43213871/"
+    },
+    {
+      "access": "metadata_only",
+      "doi": "10.4174/astr.2026.111.6.354",
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "pmid": "43195235",
+      "pubdate": "2026 Dec",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "title": "Primary and secondary endoanchor deployment for proximal stabilization during endovascular aneurysm repair in patients with hostile neck anatomy: a retrospective single-center cohort study.",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43195235/"
+    },
+    {
+      "access": "metadata_only",
+      "doi": "10.33029/1027-6661-2026-32-3-50-55",
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "pmid": "43204711",
+      "pubdate": "2026 Sep 28",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "title": "Preoperative mapping and selective embolization of aneurysm sac side branches before endovascular repair of abdominal aortic aneurysm.",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43204711/"
+    },
+    {
+      "access": "metadata_only",
+      "doi": "10.33029/1027-6661-2026-32-3-43-49",
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "pmid": "43204710",
+      "pubdate": "2026 Sep 28",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "title": "[Preoperative mapping and selective embolization of aneurysm sac side branches before endovascular repair of abdominal aortic aneurysm].",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43204710/"
+    }
+  ],
+  "schema_version": 1
+}

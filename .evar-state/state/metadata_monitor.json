@@ -24,18 +24,18 @@
   "duplicate_check_scope": "project_text_identifier_export_not_live_archive",
   "last_attempt": "continuous_evidence/state/metadata/20261222T235243442136Z",
   "last_attempt_date_local": "2026-12-23",
-  "last_completed_at_utc": "2026-12-16T06:58:05.242845+00:00",
-  "last_count": 31,
-  "last_new_record_count": 30,
-  "last_query": "((EVAR[Title/Abstract] OR \"endovascular aneurysm repair\"[Title/Abstract] OR endoleak*[Title/Abstract] OR \"aneurysm sac\"[Title/Abstract]) OR ((\"indoxyl sulfate\"[Title/Abstract] OR \"indoxyl sulphate\"[Title/Abstract] OR indoxylsulfate[Title/Abstract] OR indoxylsulphate[Title/Abstract] OR indican[Title/Abstract]) AND endothelial[Title/Abstract] AND (barrier*[Title/Abstract] OR permeab*[Title/Abstract] OR repair*[Title/Abstract]))) AND (\"2026/12/09\"[Date - Entrez] : \"2026/12/15\"[Date - Entrez])",
-  "last_status": "attempt_reserved",
-  "last_window_end_utc": "2026-12-15",
-  "last_window_start_utc": "2026-12-09",
+  "last_completed_at_utc": "2026-12-22T23:52:47.356437+00:00",
+  "last_count": 13,
+  "last_new_record_count": 13,
+  "last_query": "((EVAR[Title/Abstract] OR \"endovascular aneurysm repair\"[Title/Abstract] OR endoleak*[Title/Abstract] OR \"aneurysm sac\"[Title/Abstract]) OR ((\"indoxyl sulfate\"[Title/Abstract] OR \"indoxyl sulphate\"[Title/Abstract] OR indoxylsulfate[Title/Abstract] OR indoxylsulphate[Title/Abstract] OR indican[Title/Abstract]) AND endothelial[Title/Abstract] AND (barrier*[Title/Abstract] OR permeab*[Title/Abstract] OR repair*[Title/Abstract]))) AND (\"2026/12/16\"[Date - Entrez] : \"2026/12/21\"[Date - Entrez])",
+  "last_status": "review_required_incomplete_duplicate_scan",
+  "last_window_end_utc": "2026-12-21",
+  "last_window_start_utc": "2026-12-16",
   "max_queries": 1,
   "max_records": 30,
   "minimum_days": 7,
   "next_eligible_date_local": "2026-12-30",
-  "next_window_start_utc": "2026-12-16",
+  "next_window_start_utc": "2026-12-22",
   "pending_identity_checks": [
     {
       "doi": "10.1016/j.jvscit.2026.102556",
@@ -492,39 +492,100 @@
       "pmid": "43167577",
       "reason": "Nieukończona pełna kontrola tożsamości. DOI/tytuł służą jej rozstrzygnięciu i trasowaniu; rekord nie jest uznany za nową publikację.",
       "recorded_at_utc": "2026-12-16T06:58:05.241637+00:00"
+    },
+    {
+      "doi": "10.1016/j.jvscit.2026.102613",
+      "pmid": "43219587",
+      "reason": "Nieukończona pełna kontrola tożsamości. DOI/tytuł służą jej rozstrzygnięciu i trasowaniu; rekord nie jest uznany za nową publikację.",
+      "recorded_at_utc": "2026-12-22T23:52:47.332518+00:00"
+    },
+    {
+      "doi": "10.1016/j.jvscit.2026.102628",
+      "pmid": "43219451",
+      "reason": "Nieukończona pełna kontrola tożsamości. DOI/tytuł służą jej rozstrzygnięciu i trasowaniu; rekord nie jest uznany za nową publikację.",
+      "recorded_at_utc": "2026-12-22T23:52:47.334432+00:00"
+    },
+    {
+      "doi": "10.1016/j.jvscit.2026.102606",
+      "pmid": "43219440",
+      "reason": "Nieukończona pełna kontrola tożsamości. DOI/tytuł służą jej rozstrzygnięciu i trasowaniu; rekord nie jest uznany za nową publikację.",
+      "recorded_at_utc": "2026-12-22T23:52:47.336315+00:00"
+    },
+    {
+      "doi": "10.1016/j.jvscit.2026.102616",
+      "pmid": "43214632",
+      "reason": "Nieukończona pełna kontrola tożsamości. DOI/tytuł służą jej rozstrzygnięciu i trasowaniu; rekord nie jest uznany za nową publikację.",
+      "recorded_at_utc": "2026-12-22T23:52:47.338197+00:00"
+    },
+    {
+      "doi": "10.23736/S0021-9509.26.13900-7",
+      "pmid": "43219338",
+      "reason": "Nieukończona pełna kontrola tożsamości. DOI/tytuł służą jej rozstrzygnięciu i trasowaniu; rekord nie jest uznany za nową publikację.",
+      "recorded_at_utc": "2026-12-22T23:52:47.340057+00:00"
+    },
+    {
+      "doi": "10.1080/17434440.2026.2783085",
+      "pmid": "43212835",
+      "reason": "Nieukończona pełna kontrola tożsamości. DOI/tytuł służą jej rozstrzygnięciu i trasowaniu; rekord nie jest uznany za nową publikację.",
+      "recorded_at_utc": "2026-12-22T23:52:47.341871+00:00"
+    },
+    {
+      "doi": "10.1177/15385744261520428",
+      "pmid": "43210561",
+      "reason": "Nieukończona pełna kontrola tożsamości. DOI/tytuł służą jej rozstrzygnięciu i trasowaniu; rekord nie jest uznany za nową publikację.",
+      "recorded_at_utc": "2026-12-22T23:52:47.343700+00:00"
+    },
+    {
+      "doi": "10.1177/15266028261517219",
+      "pmid": "43207554",
+      "reason": "Nieukończona pełna kontrola tożsamości. DOI/tytuł służą jej rozstrzygnięciu i trasowaniu; rekord nie jest uznany za nową publikację.",
+      "recorded_at_utc": "2026-12-22T23:52:47.345614+00:00"
+    },
+    {
+      "doi": "10.1510/mmcts.2026.142",
+      "pmid": "43202534",
+      "reason": "Nieukończona pełna kontrola tożsamości. DOI/tytuł służą jej rozstrzygnięciu i trasowaniu; rekord nie jest uznany za nową publikację.",
+      "recorded_at_utc": "2026-12-22T23:52:47.347468+00:00"
+    },
+    {
+      "doi": "10.3389/fsurg.2026.1973632",
+      "pmid": "43213871",
+      "reason": "Nieukończona pełna kontrola tożsamości. DOI/tytuł służą jej rozstrzygnięciu i trasowaniu; rekord nie jest uznany za nową publikację.",
+      "recorded_at_utc": "2026-12-22T23:52:47.349362+00:00"
+    },
+    {
+      "doi": "10.4174/astr.2026.111.6.354",
+      "pmid": "43195235",
+      "reason": "Nieukończona pełna kontrola tożsamości. DOI/tytuł służą jej rozstrzygnięciu i trasowaniu; rekord nie jest uznany za nową publikację.",
+      "recorded_at_utc": "2026-12-22T23:52:47.351193+00:00"
+    },
+    {
+      "doi": "10.33029/1027-6661-2026-32-3-50-55",
+      "pmid": "43204711",
+      "reason": "Nieukończona pełna kontrola tożsamości. DOI/tytuł służą jej rozstrzygnięciu i trasowaniu; rekord nie jest uznany za nową publikację.",
+      "recorded_at_utc": "2026-12-22T23:52:47.353013+00:00"
+    },
+    {
+      "doi": "10.33029/1027-6661-2026-32-3-43-49",
+      "pmid": "43204710",
+      "reason": "Nieukończona pełna kontrola tożsamości. DOI/tytuł służą jej rozstrzygnięciu i trasowaniu; rekord nie jest uznany za nową publikację.",
+      "recorded_at_utc": "2026-12-22T23:52:47.354801+00:00"
     }
   ],
   "returned_ids": [
-    "43182602",
-    "43182587",
-    "43169151",
-    "43156807",
-    "43193105",
-    "43189845",
-    "43186961",
-    "43185867",
-    "43182735",
-    "43182707",
-    "43182180",
-    "43179584",
-    "43177797",
-    "43172420",
-    "43170741",
-    "43166866",
-    "43166864",
-    "43166863",
-    "43166862",
-    "43166843",
-    "43166840",
-    "43154539",
-    "43175457",
-    "43157518",
-    "43175314",
-    "43178849",
-    "43178270",
-    "43163512",
-    "43157533",
-    "43167577"
+    "43219587",
+    "43219451",
+    "43219440",
+    "43214632",
+    "43219338",
+    "43212835",
+    "43210561",
+    "43207554",
+    "43202534",
+    "43213871",
+    "43195235",
+    "43204711",
+    "43204710"
   ],
   "scope": "new_Date_Entrez_EVAR_endoleak_OR_IS_endothelial_barrier_metadata_only",
   "seen_dois": [
@@ -533,6 +594,6 @@
   "seen_pmids": [
     "42879359"
   ],
-  "truncated_window": true,
-  "unread_record_count": 1
+  "truncated_window": false,
+  "unread_record_count": 0
 }

@@ -1,0 +1,354 @@
+{
+  "database": "pubmed",
+  "endpoint": "esummary",
+  "ok": true,
+  "source": "ncbi-pubmed-bibliographic-metadata",
+  "sources": [
+    {
+      "kind": "metadata_lookup",
+      "supports_claim": false,
+      "title": "NCBI PubMed bibliographic metadata",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&id=43219587%2C43219451%2C43219440%2C43214632%2C43219338%2C43212835%2C43210561%2C43207554%2C43202534%2C43213871%2C43195235%2C43204711%2C43204710&retmode=json"
+    }
+  ],
+  "summary": {
+    "43195235": {
+      "articleids": [
+        {
+          "idtype": "pubmed",
+          "idtypen": 1,
+          "value": "43195235"
+        },
+        {
+          "idtype": "pmc",
+          "idtypen": 8,
+          "value": "PMC13870415"
+        },
+        {
+          "idtype": "pmcid",
+          "idtypen": 5,
+          "value": "pmc-id: PMC13870415;"
+        },
+        {
+          "idtype": "doi",
+          "idtypen": 3,
+          "value": "10.4174/astr.2026.111.6.354"
+        }
+      ],
+      "pubdate": "2026 Dec",
+      "pubtype": [
+        "Journal Article"
+      ],
+      "title": "Primary and secondary endoanchor deployment for proximal stabilization during endovascular aneurysm repair in patients with hostile neck anatomy: a retrospective single-center cohort study."
+    },
+    "43202534": {
+      "articleids": [
+        {
+          "idtype": "pubmed",
+          "idtypen": 1,
+          "value": "43202534"
+        },
+        {
+          "idtype": "doi",
+          "idtypen": 3,
+          "value": "10.1510/mmcts.2026.142"
+        }
+      ],
+      "pubdate": "2026 Dec 17",
+      "pubtype": [
+        "Journal Article",
+        "Case Reports",
+        "Video-Audio Media"
+      ],
+      "title": "Thoracoabdominal repair after fenestrated graft failure with superior mesenteric stent dislocation."
+    },
+    "43204710": {
+      "articleids": [
+        {
+          "idtype": "pubmed",
+          "idtypen": 1,
+          "value": "43204710"
+        },
+        {
+          "idtype": "doi",
+          "idtypen": 3,
+          "value": "10.33029/1027-6661-2026-32-3-43-49"
+        }
+      ],
+      "pubdate": "2026 Sep 28",
+      "pubtype": [
+        "Journal Article"
+      ],
+      "title": "[Preoperative mapping and selective embolization of aneurysm sac side branches before endovascular repair of abdominal aortic aneurysm]."
+    },
+    "43204711": {
+      "articleids": [
+        {
+          "idtype": "pubmed",
+          "idtypen": 1,
+          "value": "43204711"
+        },
+        {
+          "idtype": "doi",
+          "idtypen": 3,
+          "value": "10.33029/1027-6661-2026-32-3-50-55"
+        }
+      ],
+      "pubdate": "2026 Sep 28",
+      "pubtype": [
+        "Journal Article"
+      ],
+      "title": "Preoperative mapping and selective embolization of aneurysm sac side branches before endovascular repair of abdominal aortic aneurysm."
+    },
+    "43207554": {
+      "articleids": [
+        {
+          "idtype": "pubmed",
+          "idtypen": 1,
+          "value": "43207554"
+        },
+        {
+          "idtype": "doi",
+          "idtypen": 3,
+          "value": "10.1177/15266028261517219"
+        }
+      ],
+      "pubdate": "2026 Dec 18",
+      "pubtype": [
+        "Journal Article"
+      ],
+      "title": "Elegant Endovascular Treatment of the Giant Splenic Aneurysm."
+    },
+    "43210561": {
+      "articleids": [
+        {
+          "idtype": "pubmed",
+          "idtypen": 1,
+          "value": "43210561"
+        },
+        {
+          "idtype": "doi",
+          "idtypen": 3,
+          "value": "10.1177/15385744261520428"
+        }
+      ],
+      "pubdate": "2026 Dec 18",
+      "pubtype": [
+        "Journal Article"
+      ],
+      "title": "Reconstruction of The Aortic Arch With Two Off-The-Shelf Thoracic Branched Endoprostheses: A Case Report."
+    },
+    "43212835": {
+      "articleids": [
+        {
+          "idtype": "pubmed",
+          "idtypen": 1,
+          "value": "43212835"
+        },
+        {
+          "idtype": "doi",
+          "idtypen": 3,
+          "value": "10.1080/17434440.2026.2783085"
+        }
+      ],
+      "pubdate": "2026 Dec 18",
+      "pubtype": [
+        "Journal Article"
+      ],
+      "title": "Quantitative assessment of Woven EndoBridge post-deployment geometry from clinical reconstructions."
+    },
+    "43213871": {
+      "articleids": [
+        {
+          "idtype": "pubmed",
+          "idtypen": 1,
+          "value": "43213871"
+        },
+        {
+          "idtype": "pmc",
+          "idtypen": 8,
+          "value": "PMC13881753"
+        },
+        {
+          "idtype": "pmcid",
+          "idtypen": 5,
+          "value": "pmc-id: PMC13881753;"
+        },
+        {
+          "idtype": "doi",
+          "idtypen": 3,
+          "value": "10.3389/fsurg.2026.1973632"
+        }
+      ],
+      "pubdate": "2026",
+      "pubtype": [
+        "Journal Article"
+      ],
+      "title": "da Vinci SP retroperitoneal access for type II endoleak surgical repair-preclinical feasibility."
+    },
+    "43214632": {
+      "articleids": [
+        {
+          "idtype": "pubmed",
+          "idtypen": 1,
+          "value": "43214632"
+        },
+        {
+          "idtype": "pmc",
+          "idtypen": 8,
+          "value": "PMC13884126"
+        },
+        {
+          "idtype": "pmcid",
+          "idtypen": 5,
+          "value": "pmc-id: PMC13884126;"
+        },
+        {
+          "idtype": "doi",
+          "idtypen": 3,
+          "value": "10.1016/j.jvscit.2026.102616"
+        },
+        {
+          "idtype": "pii",
+          "idtypen": 4,
+          "value": "S2468-4287(26)00500-9"
+        }
+      ],
+      "pubdate": "2027 Feb",
+      "pubtype": [
+        "Journal Article"
+      ],
+      "title": "Mechanisms and prevention of incomplete polymer filling during ALTO stent graft deployment: Morphological analysis of aneurysm anatomy and centerline curvature."
+    },
+    "43219338": {
+      "articleids": [
+        {
+          "idtype": "pubmed",
+          "idtypen": 1,
+          "value": "43219338"
+        },
+        {
+          "idtype": "doi",
+          "idtypen": 3,
+          "value": "10.23736/S0021-9509.26.13900-7"
+        },
+        {
+          "idtype": "pii",
+          "idtypen": 4,
+          "value": "S0021-9509.26.13900-7"
+        }
+      ],
+      "pubdate": "2026 Dec 21",
+      "pubtype": [
+        "Journal Article"
+      ],
+      "title": "Artificial intelligence and digital twin simulations for proximal sealing prediction in EVAR: a single-center experience with the Endoleak Risk Index."
+    },
+    "43219440": {
+      "articleids": [
+        {
+          "idtype": "pubmed",
+          "idtypen": 1,
+          "value": "43219440"
+        },
+        {
+          "idtype": "pmc",
+          "idtypen": 8,
+          "value": "PMC13888871"
+        },
+        {
+          "idtype": "pmcid",
+          "idtypen": 5,
+          "value": "pmc-id: PMC13888871;"
+        },
+        {
+          "idtype": "doi",
+          "idtypen": 3,
+          "value": "10.1016/j.jvscit.2026.102606"
+        },
+        {
+          "idtype": "pii",
+          "idtypen": 4,
+          "value": "S2468-4287(26)00490-9"
+        }
+      ],
+      "pubdate": "2027 Feb",
+      "pubtype": [
+        "Journal Article"
+      ],
+      "title": "Software applications to plan endovascular aortic interventions: A scoping review of capabilities, validation, and workflow integration."
+    },
+    "43219451": {
+      "articleids": [
+        {
+          "idtype": "pubmed",
+          "idtypen": 1,
+          "value": "43219451"
+        },
+        {
+          "idtype": "pmc",
+          "idtypen": 8,
+          "value": "PMC13888866"
+        },
+        {
+          "idtype": "pmcid",
+          "idtypen": 5,
+          "value": "pmc-id: PMC13888866;"
+        },
+        {
+          "idtype": "doi",
+          "idtypen": 3,
+          "value": "10.1016/j.jvscit.2026.102628"
+        },
+        {
+          "idtype": "pii",
+          "idtypen": 4,
+          "value": "S2468-4287(26)00512-5"
+        }
+      ],
+      "pubdate": "2027 Feb",
+      "pubtype": [
+        "Case Reports",
+        "Journal Article"
+      ],
+      "title": "Endovascular management of a ruptured abdominal aortic aneurysm in the presence of a horseshoe kidney."
+    },
+    "43219587": {
+      "articleids": [
+        {
+          "idtype": "pubmed",
+          "idtypen": 1,
+          "value": "43219587"
+        },
+        {
+          "idtype": "pmc",
+          "idtypen": 8,
+          "value": "PMC13889289"
+        },
+        {
+          "idtype": "pmcid",
+          "idtypen": 5,
+          "value": "pmc-id: PMC13889289;"
+        },
+        {
+          "idtype": "doi",
+          "idtypen": 3,
+          "value": "10.1016/j.jvscit.2026.102613"
+        },
+        {
+          "idtype": "pii",
+          "idtypen": 4,
+          "value": "S2468-4287(26)00497-1"
+        }
+      ],
+      "pubdate": "2027 Feb",
+      "pubtype": [
+        "Journal Article"
+      ],
+      "title": "Efficacy and safety of fenestrated endovascular abdominal aortic aneurysm repair without celiac artery fenestration stenting."
+    }
+  },
+  "warnings": [
+    "Titles and identifiers only; no article review or causal evidence."
+  ]
+}
