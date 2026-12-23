@@ -1,7 +1,7 @@
 {
   "calibration_allowed": false,
   "changed_files": [
-    "continuous_evidence/incoming/pubmed_20261216T065801244515Z.json"
+    "continuous_evidence/incoming/pubmed_20261222T235243442136Z.json"
   ],
   "clinical_cause_confirmed": false,
   "hypotheses": [
@@ -941,7 +941,7 @@
       "status": "manual_identity_review_required",
       "suggestions": [
         {
-          "score": 0.39532396202447145,
+          "score": 0.3953239620244714,
           "topic": "Uszczelnienie i kontakt"
         }
       ],
@@ -1290,7 +1290,7 @@
       "status": "manual_identity_review_required",
       "suggestions": [
         {
-          "score": 0.48980295920556327,
+          "score": 0.4898029592055633,
           "topic": "Przepływ, ciśnienie i pomiar"
         }
       ],
@@ -1359,7 +1359,7 @@
       "status": "manual_identity_review_required",
       "suggestions": [
         {
-          "score": 0.692349459650827,
+          "score": 0.6923494596508271,
           "topic": "Przepływ, ciśnienie i pomiar"
         }
       ],
@@ -1462,7 +1462,7 @@
       "status": "manual_identity_review_required",
       "suggestions": [
         {
-          "score": 0.3581979948146116,
+          "score": 0.35819799481461156,
           "topic": "Pokrycie i konstrukcja"
         }
       ],
@@ -1652,6 +1652,117 @@
     },
     {
       "aliases": [
+        "doi:10.1016/j.jvscit.2026.102606",
+        "pmid:43219440",
+        "title:software applications to plan endovascular aortic interventions a scoping review of capabilities validation and workflow integration"
+      ],
+      "calibration_allowed": false,
+      "clinical_cause_confirmed": false,
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "input_kind": "title_only",
+      "labels": [],
+      "provenance": [
+        {
+          "access": "metadata_only_unless_separately_reviewed",
+          "file": "pubmed_20261222T235243442136Z.json",
+          "row": 2
+        }
+      ],
+      "publication_date": "2027 Feb",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "reason": "Pełna tożsamość nierozstrzygnięta; nie uznano rekordu za nową publikację. Eksperymentalna sugestia tematu; niezweryfikowana etykieta i nie dowód przyczyny.",
+      "status": "manual_identity_review_required",
+      "suggestions": [
+        {
+          "score": 0.5330699857601997,
+          "topic": "Uszczelnienie i kontakt"
+        }
+      ],
+      "title": "Software applications to plan endovascular aortic interventions: A scoping review of capabilities, validation, and workflow integration.",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43219440/",
+      "vocabulary_coverage": 0.16666666666666666,
+      "work_id": "doi:10.1016/j.jvscit.2026.102606"
+    },
+    {
+      "aliases": [
+        "doi:10.1016/j.jvscit.2026.102613",
+        "pmid:43219587",
+        "title:efficacy and safety of fenestrated endovascular abdominal aortic aneurysm repair without celiac artery fenestration stenting"
+      ],
+      "calibration_allowed": false,
+      "clinical_cause_confirmed": false,
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "input_kind": "title_only",
+      "labels": [],
+      "provenance": [
+        {
+          "access": "metadata_only_unless_separately_reviewed",
+          "file": "pubmed_20261222T235243442136Z.json",
+          "row": 0
+        }
+      ],
+      "publication_date": "2027 Feb",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "reason": "Pełna tożsamość nierozstrzygnięta; nie uznano rekordu za nową publikację. Eksperymentalna sugestia tematu; niezweryfikowana etykieta i nie dowód przyczyny.",
+      "status": "manual_identity_review_required",
+      "suggestions": [
+        {
+          "score": 0.48853121794900495,
+          "topic": "Uszczelnienie i kontakt"
+        }
+      ],
+      "title": "Efficacy and safety of fenestrated endovascular abdominal aortic aneurysm repair without celiac artery fenestration stenting.",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43219587/",
+      "vocabulary_coverage": 0.6153846153846154,
+      "work_id": "doi:10.1016/j.jvscit.2026.102613"
+    },
+    {
+      "aliases": [
+        "doi:10.1016/j.jvscit.2026.102616",
+        "pmid:43214632",
+        "title:mechanisms and prevention of incomplete polymer filling during alto stent graft deployment morphological analysis of aneurysm anatomy and centerline curvature"
+      ],
+      "calibration_allowed": false,
+      "clinical_cause_confirmed": false,
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "input_kind": "title_only",
+      "labels": [],
+      "provenance": [
+        {
+          "access": "metadata_only_unless_separately_reviewed",
+          "file": "pubmed_20261222T235243442136Z.json",
+          "row": 3
+        }
+      ],
+      "publication_date": "2027 Feb",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "reason": "Pełna tożsamość nierozstrzygnięta; nie uznano rekordu za nową publikację. Eksperymentalna sugestia tematu; niezweryfikowana etykieta i nie dowód przyczyny.",
+      "status": "manual_identity_review_required",
+      "suggestions": [
+        {
+          "score": 0.5360558815547865,
+          "topic": "Pokrycie i konstrukcja"
+        }
+      ],
+      "title": "Mechanisms and prevention of incomplete polymer filling during ALTO stent graft deployment: Morphological analysis of aneurysm anatomy and centerline curvature.",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43214632/",
+      "vocabulary_coverage": 0.5,
+      "work_id": "doi:10.1016/j.jvscit.2026.102616"
+    },
+    {
+      "aliases": [
         "doi:10.1016/j.jvscit.2026.102624",
         "pmid:43182602",
         "title:selective use of extracorporeal circulatory support during open surgical conversion with endovascular aneurysm repair explantation"
@@ -1686,6 +1797,44 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43182602/",
       "vocabulary_coverage": 0.5384615384615384,
       "work_id": "doi:10.1016/j.jvscit.2026.102624"
+    },
+    {
+      "aliases": [
+        "doi:10.1016/j.jvscit.2026.102628",
+        "pmid:43219451",
+        "title:endovascular management of a ruptured abdominal aortic aneurysm in the presence of a horseshoe kidney"
+      ],
+      "calibration_allowed": false,
+      "clinical_cause_confirmed": false,
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "input_kind": "title_only",
+      "labels": [],
+      "provenance": [
+        {
+          "access": "metadata_only_unless_separately_reviewed",
+          "file": "pubmed_20261222T235243442136Z.json",
+          "row": 1
+        }
+      ],
+      "publication_date": "2027 Feb",
+      "publication_types": [
+        "Case Reports",
+        "Journal Article"
+      ],
+      "reason": "Pełna tożsamość nierozstrzygnięta; nie uznano rekordu za nową publikację. Eksperymentalna sugestia tematu; niezweryfikowana etykieta i nie dowód przyczyny.",
+      "status": "manual_identity_review_required",
+      "suggestions": [
+        {
+          "score": 0.3678952774662073,
+          "topic": "Uszczelnienie i kontakt"
+        }
+      ],
+      "title": "Endovascular management of a ruptured abdominal aortic aneurysm in the presence of a horseshoe kidney.",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43219451/",
+      "vocabulary_coverage": 0.5555555555555556,
+      "work_id": "doi:10.1016/j.jvscit.2026.102628"
     },
     {
       "aliases": [
@@ -1781,7 +1930,7 @@
       "status": "manual_identity_review_required",
       "suggestions": [
         {
-          "score": 0.5713694774842261,
+          "score": 0.5713694774842258,
           "topic": "Przepływ, ciśnienie i pomiar"
         }
       ],
@@ -2133,6 +2282,43 @@
     },
     {
       "aliases": [
+        "doi:10.1080/17434440.2026.2783085",
+        "pmid:43212835",
+        "title:quantitative assessment of woven endobridge post deployment geometry from clinical reconstructions"
+      ],
+      "calibration_allowed": false,
+      "clinical_cause_confirmed": false,
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "input_kind": "title_only",
+      "labels": [],
+      "provenance": [
+        {
+          "access": "metadata_only_unless_separately_reviewed",
+          "file": "pubmed_20261222T235243442136Z.json",
+          "row": 5
+        }
+      ],
+      "publication_date": "2026 Dec 18",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "reason": "Pełna tożsamość nierozstrzygnięta; nie uznano rekordu za nową publikację. Eksperymentalna sugestia tematu; niezweryfikowana etykieta i nie dowód przyczyny.",
+      "status": "manual_identity_review_required",
+      "suggestions": [
+        {
+          "score": 0.4191470400854576,
+          "topic": "Przepływ, ciśnienie i pomiar"
+        }
+      ],
+      "title": "Quantitative assessment of Woven EndoBridge post-deployment geometry from clinical reconstructions.",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43212835/",
+      "vocabulary_coverage": 0.2222222222222222,
+      "work_id": "doi:10.1080/17434440.2026.2783085"
+    },
+    {
+      "aliases": [
         "doi:10.1093/jscr/rjag1033",
         "pmid:43189845",
         "title:endovascular repair of a nonanastomotic pseudoaneurysm of an extra anatomical left subclavian artery bypass graft"
@@ -2191,7 +2377,7 @@
       "status": "manual_identity_review_required",
       "suggestions": [
         {
-          "score": 0.3933514754182686,
+          "score": 0.39335147541826865,
           "topic": "Przepływ, ciśnienie i pomiar"
         }
       ],
@@ -2298,7 +2484,7 @@
       "status": "manual_identity_review_required",
       "suggestions": [
         {
-          "score": 0.4534667025157343,
+          "score": 0.45346670251573434,
           "topic": "Pokrycie i konstrukcja"
         }
       ],
@@ -2335,7 +2521,7 @@
       "status": "manual_identity_review_required",
       "suggestions": [
         {
-          "score": 0.364297890818218,
+          "score": 0.36429789081821806,
           "topic": "Przepływ, ciśnienie i pomiar"
         }
       ],
@@ -2441,7 +2627,7 @@
       "status": "manual_identity_review_required",
       "suggestions": [
         {
-          "score": 0.6995818761967556,
+          "score": 0.6995818761967557,
           "topic": "Przepływ, ciśnienie i pomiar"
         }
       ],
@@ -2450,6 +2636,38 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43182735/",
       "vocabulary_coverage": 0.46153846153846156,
       "work_id": "doi:10.1177/15266028261514425"
+    },
+    {
+      "aliases": [
+        "doi:10.1177/15266028261517219",
+        "pmid:43207554",
+        "title:elegant endovascular treatment of the giant splenic aneurysm"
+      ],
+      "calibration_allowed": false,
+      "clinical_cause_confirmed": false,
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "input_kind": "title_only",
+      "labels": [],
+      "provenance": [
+        {
+          "access": "metadata_only_unless_separately_reviewed",
+          "file": "pubmed_20261222T235243442136Z.json",
+          "row": 7
+        }
+      ],
+      "publication_date": "2026 Dec 18",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "reason": "Pełna tożsamość nierozstrzygnięta; nie uznano rekordu za nową publikację. Sieć nie wskazała dostatecznie wyraźnego tematu; przegląd ręczny.",
+      "status": "manual_identity_review_required",
+      "suggestions": [],
+      "title": "Elegant Endovascular Treatment of the Giant Splenic Aneurysm.",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43207554/",
+      "vocabulary_coverage": 0.5,
+      "work_id": "doi:10.1177/15266028261517219"
     },
     {
       "aliases": [
@@ -2510,7 +2728,7 @@
       "status": "manual_identity_review_required",
       "suggestions": [
         {
-          "score": 0.4600862251675985,
+          "score": 0.4600862251675984,
           "topic": "Uszczelnienie i kontakt"
         }
       ],
@@ -2596,6 +2814,38 @@
     },
     {
       "aliases": [
+        "doi:10.1177/15385744261520428",
+        "pmid:43210561",
+        "title:reconstruction of the aortic arch with two off the shelf thoracic branched endoprostheses a case report"
+      ],
+      "calibration_allowed": false,
+      "clinical_cause_confirmed": false,
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "input_kind": "title_only",
+      "labels": [],
+      "provenance": [
+        {
+          "access": "metadata_only_unless_separately_reviewed",
+          "file": "pubmed_20261222T235243442136Z.json",
+          "row": 6
+        }
+      ],
+      "publication_date": "2026 Dec 18",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "reason": "Pełna tożsamość nierozstrzygnięta; nie uznano rekordu za nową publikację. Sieć nie wskazała dostatecznie wyraźnego tematu; przegląd ręczny.",
+      "status": "manual_identity_review_required",
+      "suggestions": [],
+      "title": "Reconstruction of The Aortic Arch With Two Off-The-Shelf Thoracic Branched Endoprostheses: A Case Report.",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43210561/",
+      "vocabulary_coverage": 0.45454545454545453,
+      "work_id": "doi:10.1177/15385744261520428"
+    },
+    {
+      "aliases": [
         "doi:10.1186/s12872-026-06512-2",
         "pmid:43167577",
         "title:outcomes and computational analysis of visceral branches in thoracoabdominal aortic aneurysm endovascular repair a single center study"
@@ -2659,7 +2909,7 @@
       "status": "manual_identity_review_required",
       "suggestions": [
         {
-          "score": 0.6641933459912738,
+          "score": 0.664193345991274,
           "topic": "Przepływ, ciśnienie i pomiar"
         }
       ],
@@ -2733,7 +2983,7 @@
       "status": "manual_identity_review_required",
       "suggestions": [
         {
-          "score": 0.3657115596080782,
+          "score": 0.36571155960807833,
           "topic": "Przepływ, ciśnienie i pomiar"
         }
       ],
@@ -2742,6 +2992,45 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43140013/",
       "vocabulary_coverage": 0.23076923076923078,
       "work_id": "doi:10.1186/s42155-026-00810-8"
+    },
+    {
+      "aliases": [
+        "doi:10.1510/mmcts.2026.142",
+        "pmid:43202534",
+        "title:thoracoabdominal repair after fenestrated graft failure with superior mesenteric stent dislocation"
+      ],
+      "calibration_allowed": false,
+      "clinical_cause_confirmed": false,
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "input_kind": "title_only",
+      "labels": [],
+      "provenance": [
+        {
+          "access": "metadata_only_unless_separately_reviewed",
+          "file": "pubmed_20261222T235243442136Z.json",
+          "row": 8
+        }
+      ],
+      "publication_date": "2026 Dec 17",
+      "publication_types": [
+        "Journal Article",
+        "Case Reports",
+        "Video-Audio Media"
+      ],
+      "reason": "Pełna tożsamość nierozstrzygnięta; nie uznano rekordu za nową publikację. Eksperymentalna sugestia tematu; niezweryfikowana etykieta i nie dowód przyczyny.",
+      "status": "manual_identity_review_required",
+      "suggestions": [
+        {
+          "score": 0.5376361701727272,
+          "topic": "Pokrycie i konstrukcja"
+        }
+      ],
+      "title": "Thoracoabdominal repair after fenestrated graft failure with superior mesenteric stent dislocation.",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43202534/",
+      "vocabulary_coverage": 0.5,
+      "work_id": "doi:10.1510/mmcts.2026.142"
     },
     {
       "aliases": [
@@ -2774,6 +3063,43 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43135532/",
       "vocabulary_coverage": 0.35294117647058826,
       "work_id": "doi:10.21037/acs-2026-0411"
+    },
+    {
+      "aliases": [
+        "doi:10.23736/s0021-9509.26.13900-7",
+        "pmid:43219338",
+        "title:artificial intelligence and digital twin simulations for proximal sealing prediction in evar a single center experience with the endoleak risk index"
+      ],
+      "calibration_allowed": false,
+      "clinical_cause_confirmed": false,
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "input_kind": "title_only",
+      "labels": [],
+      "provenance": [
+        {
+          "access": "metadata_only_unless_separately_reviewed",
+          "file": "pubmed_20261222T235243442136Z.json",
+          "row": 4
+        }
+      ],
+      "publication_date": "2026 Dec 21",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "reason": "Pełna tożsamość nierozstrzygnięta; nie uznano rekordu za nową publikację. Eksperymentalna sugestia tematu; niezweryfikowana etykieta i nie dowód przyczyny.",
+      "status": "manual_identity_review_required",
+      "suggestions": [
+        {
+          "score": 0.4589534945949081,
+          "topic": "Przepływ, ciśnienie i pomiar"
+        }
+      ],
+      "title": "Artificial intelligence and digital twin simulations for proximal sealing prediction in EVAR: a single-center experience with the Endoleak Risk Index.",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43219338/",
+      "vocabulary_coverage": 0.26666666666666666,
+      "work_id": "doi:10.23736/s0021-9509.26.13900-7"
     },
     {
       "aliases": [
@@ -2879,6 +3205,66 @@
     },
     {
       "aliases": [
+        "doi:10.33029/1027-6661-2026-32-3-43-49",
+        "pmid:43204710",
+        "title:preoperative mapping and selective embolization of aneurysm sac side branches before endovascular repair of abdominal aortic aneurysm"
+      ],
+      "calibration_allowed": false,
+      "clinical_cause_confirmed": false,
+      "identity_conflict": true,
+      "identity_review_required": true,
+      "labels": [],
+      "provenance": [
+        {
+          "access": "metadata_only_unless_separately_reviewed",
+          "file": "pubmed_20261222T235243442136Z.json",
+          "row": 12
+        }
+      ],
+      "publication_date": "2026 Sep 28",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "reason": "Zbieżny tytuł przy różnych identyfikatorach: wymaga rozstrzygnięcia tożsamości.",
+      "status": "manual_identity_conflict",
+      "suggestions": [],
+      "title": "[Preoperative mapping and selective embolization of aneurysm sac side branches before endovascular repair of abdominal aortic aneurysm].",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43204710/",
+      "work_id": "doi:10.33029/1027-6661-2026-32-3-43-49"
+    },
+    {
+      "aliases": [
+        "doi:10.33029/1027-6661-2026-32-3-50-55",
+        "pmid:43204711",
+        "title:preoperative mapping and selective embolization of aneurysm sac side branches before endovascular repair of abdominal aortic aneurysm"
+      ],
+      "calibration_allowed": false,
+      "clinical_cause_confirmed": false,
+      "identity_conflict": true,
+      "identity_review_required": true,
+      "labels": [],
+      "provenance": [
+        {
+          "access": "metadata_only_unless_separately_reviewed",
+          "file": "pubmed_20261222T235243442136Z.json",
+          "row": 11
+        }
+      ],
+      "publication_date": "2026 Sep 28",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "reason": "Zbieżny tytuł przy różnych identyfikatorach: wymaga rozstrzygnięcia tożsamości.",
+      "status": "manual_identity_conflict",
+      "suggestions": [],
+      "title": "Preoperative mapping and selective embolization of aneurysm sac side branches before endovascular repair of abdominal aortic aneurysm.",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43204711/",
+      "work_id": "doi:10.33029/1027-6661-2026-32-3-50-55"
+    },
+    {
+      "aliases": [
         "doi:10.3389/fcvm.2026.1884080",
         "pmid:43151056",
         "title:efficacy and safety of endovascular aneurysm repair for abdominal aortic aneurysms with hostile proximal neck anatomy a single center retrospective cohort study"
@@ -2904,7 +3290,7 @@
       "status": "manual_identity_review_required",
       "suggestions": [
         {
-          "score": 0.5204080000894227,
+          "score": 0.5204080000894228,
           "topic": "Uszczelnienie i kontakt"
         }
       ],
@@ -3009,6 +3395,43 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43178849/",
       "vocabulary_coverage": 0.4,
       "work_id": "doi:10.3389/fcvm.2026.2058122"
+    },
+    {
+      "aliases": [
+        "doi:10.3389/fsurg.2026.1973632",
+        "pmid:43213871",
+        "title:da vinci sp retroperitoneal access for type ii endoleak surgical repair preclinical feasibility"
+      ],
+      "calibration_allowed": false,
+      "clinical_cause_confirmed": false,
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "input_kind": "title_only",
+      "labels": [],
+      "provenance": [
+        {
+          "access": "metadata_only_unless_separately_reviewed",
+          "file": "pubmed_20261222T235243442136Z.json",
+          "row": 9
+        }
+      ],
+      "publication_date": "2026",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "reason": "Pełna tożsamość nierozstrzygnięta; nie uznano rekordu za nową publikację. Eksperymentalna sugestia tematu; niezweryfikowana etykieta i nie dowód przyczyny.",
+      "status": "manual_identity_review_required",
+      "suggestions": [
+        {
+          "score": 0.45555757384560785,
+          "topic": "Przepływ, ciśnienie i pomiar"
+        }
+      ],
+      "title": "da Vinci SP retroperitoneal access for type II endoleak surgical repair-preclinical feasibility.",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43213871/",
+      "vocabulary_coverage": 0.25,
+      "work_id": "doi:10.3389/fsurg.2026.1973632"
     },
     {
       "aliases": [
@@ -3176,7 +3599,7 @@
       "status": "manual_identity_review_required",
       "suggestions": [
         {
-          "score": 0.3972884151806546,
+          "score": 0.39728841518065466,
           "topic": "Uszczelnienie i kontakt"
         }
       ],
@@ -3223,6 +3646,43 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43086047/",
       "vocabulary_coverage": 0.26666666666666666,
       "work_id": "doi:10.3760/cma.j.cn112139-20260802-00331"
+    },
+    {
+      "aliases": [
+        "doi:10.4174/astr.2026.111.6.354",
+        "pmid:43195235",
+        "title:primary and secondary endoanchor deployment for proximal stabilization during endovascular aneurysm repair in patients with hostile neck anatomy a retrospective single center cohort study"
+      ],
+      "calibration_allowed": false,
+      "clinical_cause_confirmed": false,
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "input_kind": "title_only",
+      "labels": [],
+      "provenance": [
+        {
+          "access": "metadata_only_unless_separately_reviewed",
+          "file": "pubmed_20261222T235243442136Z.json",
+          "row": 10
+        }
+      ],
+      "publication_date": "2026 Dec",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "reason": "Pełna tożsamość nierozstrzygnięta; nie uznano rekordu za nową publikację. Eksperymentalna sugestia tematu; niezweryfikowana etykieta i nie dowód przyczyny.",
+      "status": "manual_identity_review_required",
+      "suggestions": [
+        {
+          "score": 0.4396594285864428,
+          "topic": "Uszczelnienie i kontakt"
+        }
+      ],
+      "title": "Primary and secondary endoanchor deployment for proximal stabilization during endovascular aneurysm repair in patients with hostile neck anatomy: a retrospective single-center cohort study.",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43195235/",
+      "vocabulary_coverage": 0.5,
+      "work_id": "doi:10.4174/astr.2026.111.6.354"
     },
     {
       "aliases": [
@@ -3339,7 +3799,7 @@
     }
   ],
   "removed_files": [],
-  "run_id": "20261216T175637118555Z",
+  "run_id": "20261223T055653440241Z",
   "schema_version": 1,
-  "updated_at_utc": "2026-12-16T17:56:37.118706+00:00"
+  "updated_at_utc": "2026-12-23T05:56:53.440406+00:00"
 }
