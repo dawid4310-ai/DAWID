@@ -18,6 +18,7 @@ import sys
 import tempfile
 
 CORE_STATE = frozenset({'latest.json', 'health.json', 'worker.json', 'metadata_monitor.json', 'deployment.json'})
+SAC_MONITOR_STATE = 'sac_growth_monitor.json'
 RECEIPTS = frozenset({'PLAN.json', 'esearch_response.json', 'esummary_request.json', 'esummary_response.json',
                       'pmid_duplicate_check.json', 'duplicate_check.json', 'result.json', 'error.json'})
 RUN_PATTERN = re.compile(r'[0-9]{8}T[0-9]{12}Z\Z')
@@ -36,7 +37,7 @@ def state_path_allowed(relative):
         return False
     parts = p.parts
     if len(parts)==1:
-        return parts[0] in ('cloud_event_state.json', 'public_summary.json', 'cycle_receipt.json', 'checkpoint_receipt.json', 'STATUS_PL.md')
+        return parts[0] in ('cloud_event_state.json', 'public_summary.json', 'cycle_receipt.json', 'checkpoint_receipt.json', 'STATUS_PL.md', SAC_MONITOR_STATE)
     if len(parts)==2 and parts[0]=='state':
         return parts[1] in CORE_STATE
     if len(parts)==2 and parts[0]=='incoming':
@@ -91,7 +92,7 @@ def restore_state(persisted,data_dir):
         contents=state_bytes(source);total+=len(contents)
         if total>MAX_TOTAL:raise ValueError('State exceeds the explicit size budget')
         # Operational summaries are not worker inputs.
-        if relative.parts[0] in ('public_summary.json','cycle_receipt.json','checkpoint_receipt.json','STATUS_PL.md'):continue
+        if relative.parts[0] in ('public_summary.json','cycle_receipt.json','checkpoint_receipt.json','STATUS_PL.md',SAC_MONITOR_STATE):continue
         destination=data_dir/relative
         if destination.is_symlink():raise ValueError('Runtime state must not be a symbolic link')
         if not destination.exists():write_bytes(destination,contents)
@@ -104,6 +105,7 @@ def persist_state(data_dir,persisted):
         if source.is_symlink():raise ValueError('Runtime state contains a symbolic link')
         if not source.is_file():continue
         relative=source.relative_to(data_dir)
+        if relative.parts == (SAC_MONITOR_STATE,):continue
         if not state_path_allowed(relative):continue
         contents=json_bytes(source)
         # Operational errors may contain runner paths or helper stderr. Preserve
