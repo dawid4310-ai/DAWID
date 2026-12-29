@@ -1,0 +1,208 @@
+{
+  "origin": "prospective_pubmed_metadata",
+  "records": [
+    {
+      "access": "metadata_only",
+      "doi": "10.1016/j.jvscit.2026.102598",
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "pmid": "43225595",
+      "pubdate": "2027 Feb",
+      "publication_types": [
+        "Case Reports",
+        "Journal Article"
+      ],
+      "title": "Rapidly expanding infected distal aortic arch aneurysm secondary to cervical pyogenic spondylitis treated with hybrid arch repair.",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43225595/"
+    },
+    {
+      "access": "metadata_only",
+      "doi": "10.1016/j.jvscit.2026.102611",
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "pmid": "43225480",
+      "pubdate": "2027 Feb",
+      "publication_types": [
+        "Case Reports",
+        "Journal Article"
+      ],
+      "title": "Transvenous approach to type II endoleak after internal iliac artery aneurysm repair.",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43225480/"
+    },
+    {
+      "access": "metadata_only",
+      "doi": "10.1016/j.ijcard.2026.135192",
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "pmid": "43243268",
+      "pubdate": "2026 Dec 26",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "title": "Longitudinal evaluation of circulating inflammatory biomarkers and their association with post-EVAR outcomes in patients with abdominal aortic aneurysm.",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43243268/"
+    },
+    {
+      "access": "metadata_only",
+      "doi": "10.1016/j.avsg.2026.12.091",
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "pmid": "43243114",
+      "pubdate": "2026 Dec 26",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "title": "Outcomes of fenestrated endografting for complex aortic pathologies outside aortic centres.",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43243114/"
+    },
+    {
+      "access": "metadata_only",
+      "doi": "10.1016/j.jvs.2026.12.088",
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "pmid": "43240808",
+      "pubdate": "2026 Dec 24",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "title": "Automated Preoperative Imaging Assessment for Long-Term Risk Stratification After Endovascular Aortic Repair.",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43240808/"
+    },
+    {
+      "access": "metadata_only",
+      "doi": "10.1177/15385744261519604",
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "pmid": "43237648",
+      "pubdate": "2026 Dec 24",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "title": "Fenestrated Endovascular Aortic Repair for Ruptured Tuberculous Pseudoaneurysm of the Abdominal Aorta Involving the Celiac Trunk: A Case Report.",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43237648/"
+    },
+    {
+      "access": "metadata_only",
+      "doi": "10.1186/s42155-026-00803-7",
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "pmid": "43235014",
+      "pubdate": "2026 Dec 24",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "title": "Zone 3 thoracic endovascular aortic repair for retrograde type A aortic dissection with a primary entry tear in the descending thoracic aorta: a case series.",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43235014/"
+    },
+    {
+      "access": "metadata_only",
+      "doi": "10.1016/j.avsg.2026.12.088",
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "pmid": "43234300",
+      "pubdate": "2026 Dec 23",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "title": "Association between aneurysm sac regression and all-cause mortality after fenestrated and branched endovascular aortic repair: A systematic review and meta-analysis.",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43234300/"
+    },
+    {
+      "access": "metadata_only",
+      "doi": "10.1016/j.avsg.2026.12.087",
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "pmid": "43234299",
+      "pubdate": "2026 Dec 23",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "title": "Outcomes following Palmaz Stent Placement for the Treatment of Type 1a Endoleaks.",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43234299/"
+    },
+    {
+      "access": "metadata_only",
+      "doi": "10.1177/15385744261520558",
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "pmid": "43230828",
+      "pubdate": "2026 Dec 23",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "title": "Temporally Associated Type 3b Endoleak After Direct Oral Anticoagulant Initiation in a Long-Standing Endologix AFX Endograft: A Case Report.",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43230828/"
+    },
+    {
+      "access": "metadata_only",
+      "doi": "10.1017/S1047951126125670",
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "pmid": "43229367",
+      "pubdate": "2026 Dec 23",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "title": "Surgical management of a giant left atrial appendage aneurysm in a child.",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43229367/"
+    },
+    {
+      "access": "metadata_only",
+      "doi": "10.1016/j.xjon.2026.102128",
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "pmid": "43236626",
+      "pubdate": "2026 Dec",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "title": "Total endovascular aortic repair with supra-arch branch revascularization for aortic arch aneurysm: A single-center 5-year experience.",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43236626/"
+    },
+    {
+      "access": "metadata_only",
+      "doi": "10.3390/jpm16120614",
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "pmid": "43238857",
+      "pubdate": "2026 Nov 30",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "title": "The Duodenal Side of Secondary Aortoduodenal Fistula: A Review of the Repair Technique and Outcome.",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43238857/"
+    },
+    {
+      "access": "metadata_only",
+      "doi": "10.1186/s13256-026-06634-3",
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "pmid": "43224480",
+      "pubdate": "2026 Oct 2",
+      "publication_types": [
+        "Journal Article",
+        "Case Reports",
+        "Review"
+      ],
+      "title": "Coxiella burnetii aortitis-associated leading to post-EVAR vascular graft infection complicated by aorto-colic fistula: a case report with literature review.",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43224480/"
+    }
+  ],
+  "schema_version": 1
+}

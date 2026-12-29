@@ -1,0 +1,411 @@
+{
+  "database": "pubmed",
+  "endpoint": "esummary",
+  "ok": true,
+  "source": "ncbi-pubmed-bibliographic-metadata",
+  "sources": [
+    {
+      "kind": "metadata_lookup",
+      "supports_claim": false,
+      "title": "NCBI PubMed bibliographic metadata",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&id=43225595%2C43225480%2C43243268%2C43243114%2C43240808%2C43237648%2C43235014%2C43234300%2C43234299%2C43230828%2C43229367%2C43236626%2C43238857%2C43224480&retmode=json"
+    }
+  ],
+  "summary": {
+    "43224480": {
+      "articleids": [
+        {
+          "idtype": "pubmed",
+          "idtypen": 1,
+          "value": "43224480"
+        },
+        {
+          "idtype": "pmc",
+          "idtypen": 8,
+          "value": "PMC13894788"
+        },
+        {
+          "idtype": "pmcid",
+          "idtypen": 5,
+          "value": "pmc-id: PMC13894788;"
+        },
+        {
+          "idtype": "doi",
+          "idtypen": 3,
+          "value": "10.1186/s13256-026-06634-3"
+        },
+        {
+          "idtype": "pii",
+          "idtypen": 4,
+          "value": "10.1186/s13256-026-06634-3"
+        }
+      ],
+      "pubdate": "2026 Oct 2",
+      "pubtype": [
+        "Journal Article",
+        "Case Reports",
+        "Review"
+      ],
+      "title": "Coxiella burnetii aortitis-associated leading to post-EVAR vascular graft infection complicated by aorto-colic fistula: a case report with literature review."
+    },
+    "43225480": {
+      "articleids": [
+        {
+          "idtype": "pubmed",
+          "idtypen": 1,
+          "value": "43225480"
+        },
+        {
+          "idtype": "pmc",
+          "idtypen": 8,
+          "value": "PMC13890522"
+        },
+        {
+          "idtype": "pmcid",
+          "idtypen": 5,
+          "value": "pmc-id: PMC13890522;"
+        },
+        {
+          "idtype": "doi",
+          "idtypen": 3,
+          "value": "10.1016/j.jvscit.2026.102611"
+        },
+        {
+          "idtype": "pii",
+          "idtypen": 4,
+          "value": "S2468-4287(26)00495-8"
+        }
+      ],
+      "pubdate": "2027 Feb",
+      "pubtype": [
+        "Case Reports",
+        "Journal Article"
+      ],
+      "title": "Transvenous approach to type II endoleak after internal iliac artery aneurysm repair."
+    },
+    "43225595": {
+      "articleids": [
+        {
+          "idtype": "pubmed",
+          "idtypen": 1,
+          "value": "43225595"
+        },
+        {
+          "idtype": "pmc",
+          "idtypen": 8,
+          "value": "PMC13890670"
+        },
+        {
+          "idtype": "pmcid",
+          "idtypen": 5,
+          "value": "pmc-id: PMC13890670;"
+        },
+        {
+          "idtype": "doi",
+          "idtypen": 3,
+          "value": "10.1016/j.jvscit.2026.102598"
+        },
+        {
+          "idtype": "pii",
+          "idtypen": 4,
+          "value": "S2468-4287(26)00482-X"
+        }
+      ],
+      "pubdate": "2027 Feb",
+      "pubtype": [
+        "Case Reports",
+        "Journal Article"
+      ],
+      "title": "Rapidly expanding infected distal aortic arch aneurysm secondary to cervical pyogenic spondylitis treated with hybrid arch repair."
+    },
+    "43229367": {
+      "articleids": [
+        {
+          "idtype": "pubmed",
+          "idtypen": 1,
+          "value": "43229367"
+        },
+        {
+          "idtype": "doi",
+          "idtypen": 3,
+          "value": "10.1017/S1047951126125670"
+        },
+        {
+          "idtype": "pii",
+          "idtypen": 4,
+          "value": "S1047951126125670"
+        }
+      ],
+      "pubdate": "2026 Dec 23",
+      "pubtype": [
+        "Journal Article"
+      ],
+      "title": "Surgical management of a giant left atrial appendage aneurysm in a child."
+    },
+    "43230828": {
+      "articleids": [
+        {
+          "idtype": "pubmed",
+          "idtypen": 1,
+          "value": "43230828"
+        },
+        {
+          "idtype": "doi",
+          "idtypen": 3,
+          "value": "10.1177/15385744261520558"
+        }
+      ],
+      "pubdate": "2026 Dec 23",
+      "pubtype": [
+        "Journal Article"
+      ],
+      "title": "Temporally Associated Type 3b Endoleak After Direct Oral Anticoagulant Initiation in a Long-Standing Endologix AFX Endograft: A Case Report."
+    },
+    "43234299": {
+      "articleids": [
+        {
+          "idtype": "pubmed",
+          "idtypen": 1,
+          "value": "43234299"
+        },
+        {
+          "idtype": "doi",
+          "idtypen": 3,
+          "value": "10.1016/j.avsg.2026.12.087"
+        },
+        {
+          "idtype": "pii",
+          "idtypen": 4,
+          "value": "S0890-5096(26)00963-5"
+        }
+      ],
+      "pubdate": "2026 Dec 23",
+      "pubtype": [
+        "Journal Article"
+      ],
+      "title": "Outcomes following Palmaz Stent Placement for the Treatment of Type 1a Endoleaks."
+    },
+    "43234300": {
+      "articleids": [
+        {
+          "idtype": "pubmed",
+          "idtypen": 1,
+          "value": "43234300"
+        },
+        {
+          "idtype": "doi",
+          "idtypen": 3,
+          "value": "10.1016/j.avsg.2026.12.088"
+        },
+        {
+          "idtype": "pii",
+          "idtypen": 4,
+          "value": "S0890-5096(26)00964-7"
+        }
+      ],
+      "pubdate": "2026 Dec 23",
+      "pubtype": [
+        "Journal Article",
+        "Review"
+      ],
+      "title": "Association between aneurysm sac regression and all-cause mortality after fenestrated and branched endovascular aortic repair: A systematic review and meta-analysis."
+    },
+    "43235014": {
+      "articleids": [
+        {
+          "idtype": "pubmed",
+          "idtypen": 1,
+          "value": "43235014"
+        },
+        {
+          "idtype": "pmc",
+          "idtypen": 8,
+          "value": "PMC13899605"
+        },
+        {
+          "idtype": "pmcid",
+          "idtypen": 5,
+          "value": "pmc-id: PMC13899605;"
+        },
+        {
+          "idtype": "doi",
+          "idtypen": 3,
+          "value": "10.1186/s42155-026-00803-7"
+        },
+        {
+          "idtype": "pii",
+          "idtypen": 4,
+          "value": "10.1186/s42155-026-00803-7"
+        }
+      ],
+      "pubdate": "2026 Dec 24",
+      "pubtype": [
+        "Journal Article"
+      ],
+      "title": "Zone 3 thoracic endovascular aortic repair for retrograde type A aortic dissection with a primary entry tear in the descending thoracic aorta: a case series."
+    },
+    "43236626": {
+      "articleids": [
+        {
+          "idtype": "pubmed",
+          "idtypen": 1,
+          "value": "43236626"
+        },
+        {
+          "idtype": "pmc",
+          "idtypen": 8,
+          "value": "PMC13898036"
+        },
+        {
+          "idtype": "pmcid",
+          "idtypen": 5,
+          "value": "pmc-id: PMC13898036;"
+        },
+        {
+          "idtype": "doi",
+          "idtypen": 3,
+          "value": "10.1016/j.xjon.2026.102128"
+        },
+        {
+          "idtype": "pii",
+          "idtypen": 4,
+          "value": "S2666-2736(26)00551-6"
+        }
+      ],
+      "pubdate": "2026 Dec",
+      "pubtype": [
+        "Journal Article"
+      ],
+      "title": "Total endovascular aortic repair with supra-arch branch revascularization for aortic arch aneurysm: A single-center 5-year experience."
+    },
+    "43237648": {
+      "articleids": [
+        {
+          "idtype": "pubmed",
+          "idtypen": 1,
+          "value": "43237648"
+        },
+        {
+          "idtype": "doi",
+          "idtypen": 3,
+          "value": "10.1177/15385744261519604"
+        }
+      ],
+      "pubdate": "2026 Dec 24",
+      "pubtype": [
+        "Journal Article"
+      ],
+      "title": "Fenestrated Endovascular Aortic Repair for Ruptured Tuberculous Pseudoaneurysm of the Abdominal Aorta Involving the Celiac Trunk: A Case Report."
+    },
+    "43238857": {
+      "articleids": [
+        {
+          "idtype": "pubmed",
+          "idtypen": 1,
+          "value": "43238857"
+        },
+        {
+          "idtype": "pmc",
+          "idtypen": 8,
+          "value": "PMC13907065"
+        },
+        {
+          "idtype": "pmcid",
+          "idtypen": 5,
+          "value": "pmc-id: PMC13907065;"
+        },
+        {
+          "idtype": "doi",
+          "idtypen": 3,
+          "value": "10.3390/jpm16120614"
+        },
+        {
+          "idtype": "pii",
+          "idtypen": 4,
+          "value": "jpm16120614"
+        }
+      ],
+      "pubdate": "2026 Nov 30",
+      "pubtype": [
+        "Journal Article",
+        "Review"
+      ],
+      "title": "The Duodenal Side of Secondary Aortoduodenal Fistula: A Review of the Repair Technique and Outcome."
+    },
+    "43240808": {
+      "articleids": [
+        {
+          "idtype": "pubmed",
+          "idtypen": 1,
+          "value": "43240808"
+        },
+        {
+          "idtype": "doi",
+          "idtypen": 3,
+          "value": "10.1016/j.jvs.2026.12.088"
+        },
+        {
+          "idtype": "pii",
+          "idtypen": 4,
+          "value": "S0741-5214(26)02025-2"
+        }
+      ],
+      "pubdate": "2026 Dec 24",
+      "pubtype": [
+        "Journal Article"
+      ],
+      "title": "Automated Preoperative Imaging Assessment for Long-Term Risk Stratification After Endovascular Aortic Repair."
+    },
+    "43243114": {
+      "articleids": [
+        {
+          "idtype": "pubmed",
+          "idtypen": 1,
+          "value": "43243114"
+        },
+        {
+          "idtype": "doi",
+          "idtypen": 3,
+          "value": "10.1016/j.avsg.2026.12.091"
+        },
+        {
+          "idtype": "pii",
+          "idtypen": 4,
+          "value": "S0890-5096(26)00967-2"
+        }
+      ],
+      "pubdate": "2026 Dec 26",
+      "pubtype": [
+        "Journal Article"
+      ],
+      "title": "Outcomes of fenestrated endografting for complex aortic pathologies outside aortic centres."
+    },
+    "43243268": {
+      "articleids": [
+        {
+          "idtype": "pubmed",
+          "idtypen": 1,
+          "value": "43243268"
+        },
+        {
+          "idtype": "doi",
+          "idtypen": 3,
+          "value": "10.1016/j.ijcard.2026.135192"
+        },
+        {
+          "idtype": "pii",
+          "idtypen": 4,
+          "value": "S0167-5273(26)01042-9"
+        }
+      ],
+      "pubdate": "2026 Dec 26",
+      "pubtype": [
+        "Journal Article"
+      ],
+      "title": "Longitudinal evaluation of circulating inflammatory biomarkers and their association with post-EVAR outcomes in patients with abdominal aortic aneurysm."
+    }
+  },
+  "warnings": [
+    "Titles and identifiers only; no article review or causal evidence."
+  ]
+}
