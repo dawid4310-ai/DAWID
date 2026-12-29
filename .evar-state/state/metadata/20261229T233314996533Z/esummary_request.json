@@ -1,0 +1,13 @@
+{
+  "endpoint": "esummary",
+  "max_depth": 8,
+  "max_items": 31,
+  "params": {
+    "db": "pubmed",
+    "id": "43225595,43225480,43243268,43243114,43240808,43237648,43235014,43234300,43234299,43230828,43229367,43236626,43238857,43224480",
+    "retmode": "json"
+  },
+  "record_path": "result",
+  "save_raw": false,
+  "timeout_sec": 30
+}
