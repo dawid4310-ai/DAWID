@@ -4,7 +4,7 @@ To publiczna mapa roboczych hipotez i kolejka bibliografii. Sugestie tematów ni
 
 | Pole | Wartość |
 |---|---|
-| Zapis UTC | 2026\-12\-29T23:33:19\.099483\+00:00 |
+| Zapis UTC | 2026\-12\-30T06:16:06\.725332\+00:00 |
 | Kod zakończenia cyklu | 0 |
 | Wersja modelu | m20261129T184212276133Z |
 | Hipotezy | 18 |
@@ -13,8 +13,8 @@ To publiczna mapa roboczych hipotez i kolejka bibliografii. Sugestie tematów ni
 | Następny dopuszczalny dzień | 2027\-01\-06 |
 | Macro F1 reguły sugestii | 0\.49007936507936506 |
 | Coverage | 0\.8571428571428571 |
-| Kolejka | 89 |
-| Nierozstrzygnięte w kolejce | 89 |
+| Kolejka | 103 |
+| Nierozstrzygnięte w kolejce | 103 |
 | Oczekujące kontrole PMID | 103 |
 
 Terminy GitHub mogą być opóźnione lub pominięte. Wiek tego zapisu nie potwierdza bieżącej dostępności. Liczniki pending i kolejki mogą opisywać te same rekordy.
@@ -77,7 +77,7 @@ Terminy GitHub mogą być opóźnione lub pominięte. Wiek tego zapisu nie potwi
 - Identyfikator: doi:10\.1016/j\.avsg\.2026\.11\.045
 - Status: manual\_identity\_review\_required
 - Tożsamość wymaga oceny: tak
-- Sugestie tematów: Uszczelnienie i kontakt — 0\.3953239620244714
+- Sugestie tematów: Uszczelnienie i kontakt — 0\.39532396202447145
 
 ### Impact of door\-to\-intervention time in patients with a ruptured abdominal aortic aneurysm\.
 
@@ -92,6 +92,27 @@ Terminy GitHub mogą być opóźnione lub pominięte. Wiek tego zapisu nie potwi
 - Status: manual\_identity\_review\_required
 - Tożsamość wymaga oceny: tak
 - Sugestie tematów: Uszczelnienie i kontakt — 0\.3918013505318076
+
+### Outcomes following Palmaz Stent Placement for the Treatment of Type 1a Endoleaks\.
+
+- Identyfikator: doi:10\.1016/j\.avsg\.2026\.12\.087
+- Status: manual\_identity\_review\_required
+- Tożsamość wymaga oceny: tak
+- Sugestie tematów: brak; temat pozostaje nieustalony
+
+### Association between aneurysm sac regression and all\-cause mortality after fenestrated and branched endovascular aortic repair: A systematic review and meta\-analysis\.
+
+- Identyfikator: doi:10\.1016/j\.avsg\.2026\.12\.088
+- Status: manual\_identity\_review\_required
+- Tożsamość wymaga oceny: tak
+- Sugestie tematów: Uszczelnienie i kontakt — 0\.444034271781498
+
+### Outcomes of fenestrated endografting for complex aortic pathologies outside aortic centres\.
+
+- Identyfikator: doi:10\.1016/j\.avsg\.2026\.12\.091
+- Status: manual\_identity\_review\_required
+- Tożsamość wymaga oceny: tak
+- Sugestie tematów: brak; temat pozostaje nieustalony
 
 ### Outcomes for Open, Endovascular, and Hybrid Treatment for Non\-A Non\-B Aortic Dissections: A Systematic Review and Meta\-Analysis\.
 
@@ -113,6 +134,13 @@ Terminy GitHub mogą być opóźnione lub pominięte. Wiek tego zapisu nie potwi
 - Status: manual\_identity\_review\_required
 - Tożsamość wymaga oceny: tak
 - Sugestie tematów: Uszczelnienie i kontakt — 0\.43449994720387414
+
+### Longitudinal evaluation of circulating inflammatory biomarkers and their association with post\-EVAR outcomes in patients with abdominal aortic aneurysm\.
+
+- Identyfikator: doi:10\.1016/j\.ijcard\.2026\.135192
+- Status: manual\_identity\_review\_required
+- Tożsamość wymaga oceny: tak
+- Sugestie tematów: brak; temat pozostaje nieustalony
 
 ### Loop\-Assisted Parallel Wiring for Renal Artery Aneurysm Exclusion in an Adolescent With Fibromuscular Dysplasia\.
 
@@ -147,7 +175,7 @@ Terminy GitHub mogą być opóźnione lub pominięte. Wiek tego zapisu nie potwi
 - Identyfikator: doi:10\.1016/j\.jvs\.2026\.10\.069
 - Status: manual\_identity\_review\_required
 - Tożsamość wymaga oceny: tak
-- Sugestie tematów: Przepływ, ciśnienie i pomiar — 0\.4898029592055633
+- Sugestie tematów: Przepływ, ciśnienie i pomiar — 0\.48980295920556327
 
 ### Volumetric Aortic Sac Surveillance Improves Prediction of Reintervention After Endovascular Aneurysm Repair\.
 
@@ -161,7 +189,14 @@ Terminy GitHub mogą być opóźnione lub pominięte. Wiek tego zapisu nie potwi
 - Identyfikator: doi:10\.1016/j\.jvs\.2026\.11\.054
 - Status: manual\_identity\_review\_required
 - Tożsamość wymaga oceny: tak
-- Sugestie tematów: Przepływ, ciśnienie i pomiar — 0\.6923494596508271
+- Sugestie tematów: Przepływ, ciśnienie i pomiar — 0\.692349459650827
+
+### Automated Preoperative Imaging Assessment for Long\-Term Risk Stratification After Endovascular Aortic Repair\.
+
+- Identyfikator: doi:10\.1016/j\.jvs\.2026\.12\.088
+- Status: manual\_identity\_review\_required
+- Tożsamość wymaga oceny: tak
+- Sugestie tematów: Przepływ, ciśnienie i pomiar — 0\.35068956747552793
 
 ### A novel ipsilateral approach for secondary iliac branch endoprosthesis implantation after previous endovascular aneurysm repair\.
 
@@ -182,7 +217,7 @@ Terminy GitHub mogą być opóźnione lub pominięte. Wiek tego zapisu nie potwi
 - Identyfikator: doi:10\.1016/j\.jvscit\.2026\.102561
 - Status: manual\_identity\_review\_required
 - Tożsamość wymaga oceny: tak
-- Sugestie tematów: Pokrycie i konstrukcja — 0\.35819799481461156
+- Sugestie tematów: Pokrycie i konstrukcja — 0\.3581979948146116
 
 ### Extensive false\-lumen embolization using a novel large\-diameter shape\-memory polymer during endovascular repair of a dissected abdominal aortic aneurysm\.
 
@@ -212,6 +247,13 @@ Terminy GitHub mogą być opóźnione lub pominięte. Wiek tego zapisu nie potwi
 - Tożsamość wymaga oceny: tak
 - Sugestie tematów: brak; temat pozostaje nieustalony
 
+### Rapidly expanding infected distal aortic arch aneurysm secondary to cervical pyogenic spondylitis treated with hybrid arch repair\.
+
+- Identyfikator: doi:10\.1016/j\.jvscit\.2026\.102598
+- Status: manual\_identity\_review\_required
+- Tożsamość wymaga oceny: tak
+- Sugestie tematów: Uszczelnienie i kontakt — 0\.47107502998623346
+
 ### Overlay\-grid technique improves physician\-modified endograft fenestration marking efficiency and prevents strut interference compared with conventional coordinate transfer\.
 
 - Identyfikator: doi:10\.1016/j\.jvscit\.2026\.102604
@@ -225,6 +267,13 @@ Terminy GitHub mogą być opóźnione lub pominięte. Wiek tego zapisu nie potwi
 - Status: manual\_identity\_review\_required
 - Tożsamość wymaga oceny: tak
 - Sugestie tematów: Uszczelnienie i kontakt — 0\.5330699857601997
+
+### Transvenous approach to type II endoleak after internal iliac artery aneurysm repair\.
+
+- Identyfikator: doi:10\.1016/j\.jvscit\.2026\.102611
+- Status: manual\_identity\_review\_required
+- Tożsamość wymaga oceny: tak
+- Sugestie tematów: Przepływ, ciśnienie i pomiar — 0\.4521697317635372
 
 ### Efficacy and safety of fenestrated endovascular abdominal aortic aneurysm repair without celiac artery fenestration stenting\.
 
@@ -252,7 +301,21 @@ Terminy GitHub mogą być opóźnione lub pominięte. Wiek tego zapisu nie potwi
 - Identyfikator: doi:10\.1016/j\.jvscit\.2026\.102628
 - Status: manual\_identity\_review\_required
 - Tożsamość wymaga oceny: tak
-- Sugestie tematów: Uszczelnienie i kontakt — 0\.3678952774662073
+- Sugestie tematów: Uszczelnienie i kontakt — 0\.36789527746620726
+
+### Total endovascular aortic repair with supra\-arch branch revascularization for aortic arch aneurysm: A single\-center 5\-year experience\.
+
+- Identyfikator: doi:10\.1016/j\.xjon\.2026\.102128
+- Status: manual\_identity\_review\_required
+- Tożsamość wymaga oceny: tak
+- Sugestie tematów: Uszczelnienie i kontakt — 0\.5830591975147597
+
+### Surgical management of a giant left atrial appendage aneurysm in a child\.
+
+- Identyfikator: doi:10\.1017/s1047951126125670
+- Status: manual\_identity\_review\_required
+- Tożsamość wymaga oceny: tak
+- Sugestie tematów: brak; temat pozostaje nieustalony
 
 ### Medicare claims data accurately identify reinterventions following endovascular AAA repair\.
 
@@ -273,7 +336,7 @@ Terminy GitHub mogą być opóźnione lub pominięte. Wiek tego zapisu nie potwi
 - Identyfikator: doi:10\.1053/j\.semvascsurg\.2026\.06\.006
 - Status: manual\_identity\_review\_required
 - Tożsamość wymaga oceny: tak
-- Sugestie tematów: Przepływ, ciśnienie i pomiar — 0\.5713694774842258
+- Sugestie tematów: Przepływ, ciśnienie i pomiar — 0\.5713694774842261
 
 ### Reintervention after endovascular infrarenal aortic aneurysm repair: Outcomes and implications for long\-term success\.
 
@@ -364,7 +427,7 @@ Terminy GitHub mogą być opóźnione lub pominięte. Wiek tego zapisu nie potwi
 - Identyfikator: doi:10\.1097/rc9\.0000000000001167
 - Status: manual\_identity\_review\_required
 - Tożsamość wymaga oceny: tak
-- Sugestie tematów: Przepływ, ciśnienie i pomiar — 0\.39335147541826865
+- Sugestie tematów: Przepływ, ciśnienie i pomiar — 0\.3933514754182686
 
 ### Expression of Circulating MicroRNA before and after Abdominal Aneurysm Repair\.
 
@@ -385,14 +448,14 @@ Terminy GitHub mogą być opóźnione lub pominięte. Wiek tego zapisu nie potwi
 - Identyfikator: doi:10\.1177/15266028261509054
 - Status: manual\_identity\_review\_required
 - Tożsamość wymaga oceny: tak
-- Sugestie tematów: Pokrycie i konstrukcja — 0\.45346670251573434
+- Sugestie tematów: Pokrycie i konstrukcja — 0\.4534667025157343
 
 ### Sandwich EVAR Technique for Endovascular Treatment of Aortic Pathology in Narrow Aortic Bifurcation: A Single\-Center Experience\.
 
 - Identyfikator: doi:10\.1177/15266028261509143
 - Status: manual\_identity\_review\_required
 - Tożsamość wymaga oceny: tak
-- Sugestie tematów: Przepływ, ciśnienie i pomiar — 0\.36429789081821806
+- Sugestie tematów: Przepływ, ciśnienie i pomiar — 0\.364297890818218
 
 ### Prognostic Value of Sealing Length and Stent Migration for Secondary Type 1 Endoleak After TEVAR for Descending Thoracic Aortic Aneurysms\.
 
@@ -413,7 +476,7 @@ Terminy GitHub mogą być opóźnione lub pominięte. Wiek tego zapisu nie potwi
 - Identyfikator: doi:10\.1177/15266028261514425
 - Status: manual\_identity\_review\_required
 - Tożsamość wymaga oceny: tak
-- Sugestie tematów: Przepływ, ciśnienie i pomiar — 0\.6995818761967557
+- Sugestie tematów: Przepływ, ciśnienie i pomiar — 0\.6995818761967556
 
 ### Elegant Endovascular Treatment of the Giant Splenic Aneurysm\.
 
@@ -434,7 +497,7 @@ Terminy GitHub mogą być opóźnione lub pominięte. Wiek tego zapisu nie potwi
 - Identyfikator: doi:10\.1177/15385744261516736
 - Status: manual\_identity\_review\_required
 - Tożsamość wymaga oceny: tak
-- Sugestie tematów: Uszczelnienie i kontakt — 0\.4600862251675984
+- Sugestie tematów: Uszczelnienie i kontakt — 0\.4600862251675985
 
 ### Branched Endovascular Repair of Abdominal Aortic Aneurysm in a Patient With a Congenital Pelvic Kidney \- A Case Report\.
 
@@ -450,12 +513,26 @@ Terminy GitHub mogą być opóźnione lub pominięte. Wiek tego zapisu nie potwi
 - Tożsamość wymaga oceny: tak
 - Sugestie tematów: Przepływ, ciśnienie i pomiar — 0\.41139181860323715
 
+### Fenestrated Endovascular Aortic Repair for Ruptured Tuberculous Pseudoaneurysm of the Abdominal Aorta Involving the Celiac Trunk: A Case Report\.
+
+- Identyfikator: doi:10\.1177/15385744261519604
+- Status: manual\_identity\_review\_required
+- Tożsamość wymaga oceny: tak
+- Sugestie tematów: Uszczelnienie i kontakt — 0\.5630209067481966
+
 ### Reconstruction of The Aortic Arch With Two Off\-The\-Shelf Thoracic Branched Endoprostheses: A Case Report\.
 
 - Identyfikator: doi:10\.1177/15385744261520428
 - Status: manual\_identity\_review\_required
 - Tożsamość wymaga oceny: tak
 - Sugestie tematów: brak; temat pozostaje nieustalony
+
+### Temporally Associated Type 3b Endoleak After Direct Oral Anticoagulant Initiation in a Long\-Standing Endologix AFX Endograft: A Case Report\.
+
+- Identyfikator: doi:10\.1177/15385744261520558
+- Status: manual\_identity\_review\_required
+- Tożsamość wymaga oceny: tak
+- Sugestie tematów: Przepływ, ciśnienie i pomiar — 0\.5238536523739676
 
 ### Outcomes and computational analysis of visceral branches in thoracoabdominal aortic aneurysm endovascular repair: a single\-center study\.
 
@@ -469,7 +546,21 @@ Terminy GitHub mogą być opóźnione lub pominięte. Wiek tego zapisu nie potwi
 - Identyfikator: doi:10\.1186/s13019\-026\-04676\-8
 - Status: manual\_identity\_review\_required
 - Tożsamość wymaga oceny: tak
-- Sugestie tematów: Przepływ, ciśnienie i pomiar — 0\.664193345991274
+- Sugestie tematów: Przepływ, ciśnienie i pomiar — 0\.6641933459912738
+
+### Coxiella burnetii aortitis\-associated leading to post\-EVAR vascular graft infection complicated by aorto\-colic fistula: a case report with literature review\.
+
+- Identyfikator: doi:10\.1186/s13256\-026\-06634\-3
+- Status: manual\_identity\_review\_required
+- Tożsamość wymaga oceny: tak
+- Sugestie tematów: brak; temat pozostaje nieustalony
+
+### Zone 3 thoracic endovascular aortic repair for retrograde type A aortic dissection with a primary entry tear in the descending thoracic aorta: a case series\.
+
+- Identyfikator: doi:10\.1186/s42155\-026\-00803\-7
+- Status: manual\_identity\_review\_required
+- Tożsamość wymaga oceny: tak
+- Sugestie tematów: Uszczelnienie i kontakt — 0\.7492488942075642
 
 ### Intraoperative aneurysm sac embolization using an N\-butyl\-2\-cyanoacrylate\-Lipiodol\-ethanol mixture during emergency endovascular repair of ruptured abdominal aortic aneurysm: initial clinical experience\.
 
@@ -483,7 +574,7 @@ Terminy GitHub mogą być opóźnione lub pominięte. Wiek tego zapisu nie potwi
 - Identyfikator: doi:10\.1186/s42155\-026\-00810\-8
 - Status: manual\_identity\_review\_required
 - Tożsamość wymaga oceny: tak
-- Sugestie tematów: Przepływ, ciśnienie i pomiar — 0\.36571155960807833
+- Sugestie tematów: Przepływ, ciśnienie i pomiar — 0\.3657115596080782
 
 ### Thoracoabdominal repair after fenestrated graft failure with superior mesenteric stent dislocation\.
 
@@ -546,7 +637,7 @@ Terminy GitHub mogą być opóźnione lub pominięte. Wiek tego zapisu nie potwi
 - Identyfikator: doi:10\.3389/fcvm\.2026\.1884080
 - Status: manual\_identity\_review\_required
 - Tożsamość wymaga oceny: tak
-- Sugestie tematów: Uszczelnienie i kontakt — 0\.5204080000894228
+- Sugestie tematów: Uszczelnienie i kontakt — 0\.5204080000894227
 
 ### A calcification\-modified Stanford classification for type B aortic dissection: anatomical features, post\-TEVAR outcomes and prognostic associations\.
 
@@ -604,12 +695,19 @@ Terminy GitHub mogą być opóźnione lub pominięte. Wiek tego zapisu nie potwi
 - Tożsamość wymaga oceny: tak
 - Sugestie tematów: Uszczelnienie i kontakt — 0\.4471246399203314
 
+### The Duodenal Side of Secondary Aortoduodenal Fistula: A Review of the Repair Technique and Outcome\.
+
+- Identyfikator: doi:10\.3390/jpm16120614
+- Status: manual\_identity\_review\_required
+- Tożsamość wymaga oceny: tak
+- Sugestie tematów: brak; temat pozostaje nieustalony
+
 ### \[Mid\-term outcomes and prognostic factors after endovascular abdominal aortic aneurysm repair in patients aged 80 years or older\]\.
 
 - Identyfikator: doi:10\.3760/cma\.j\.cn112139\-20260721\-00318
 - Status: manual\_identity\_review\_required
 - Tożsamość wymaga oceny: tak
-- Sugestie tematów: Uszczelnienie i kontakt — 0\.39728841518065466
+- Sugestie tematów: Uszczelnienie i kontakt — 0\.3972884151806546
 
 ### \[Interpretation of updates to the 2026 edition of the European Society for Vascular Surgery guidelines on descending thoracic and thoraco\-abdominal aortic diseases\]\.
 

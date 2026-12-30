@@ -1,7 +1,7 @@
 {
   "calibration_allowed": false,
   "changed_files": [
-    "continuous_evidence/incoming/pubmed_20261222T235243442136Z.json"
+    "continuous_evidence/incoming/pubmed_20261229T233314996533Z.json"
   ],
   "clinical_cause_confirmed": false,
   "hypotheses": [
@@ -941,7 +941,7 @@
       "status": "manual_identity_review_required",
       "suggestions": [
         {
-          "score": 0.3953239620244714,
+          "score": 0.39532396202447145,
           "topic": "Uszczelnienie i kontakt"
         }
       ],
@@ -1020,6 +1020,108 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43166863/",
       "vocabulary_coverage": 0.5,
       "work_id": "doi:10.1016/j.avsg.2026.11.049"
+    },
+    {
+      "aliases": [
+        "doi:10.1016/j.avsg.2026.12.087",
+        "pmid:43234299",
+        "title:outcomes following palmaz stent placement for the treatment of type 1a endoleaks"
+      ],
+      "calibration_allowed": false,
+      "clinical_cause_confirmed": false,
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "input_kind": "title_only",
+      "labels": [],
+      "provenance": [
+        {
+          "access": "metadata_only_unless_separately_reviewed",
+          "file": "pubmed_20261229T233314996533Z.json",
+          "row": 8
+        }
+      ],
+      "publication_date": "2026 Dec 23",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "reason": "Pełna tożsamość nierozstrzygnięta; nie uznano rekordu za nową publikację. Sieć nie wskazała dostatecznie wyraźnego tematu; przegląd ręczny.",
+      "status": "manual_identity_review_required",
+      "suggestions": [],
+      "title": "Outcomes following Palmaz Stent Placement for the Treatment of Type 1a Endoleaks.",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43234299/",
+      "vocabulary_coverage": 0.3333333333333333,
+      "work_id": "doi:10.1016/j.avsg.2026.12.087"
+    },
+    {
+      "aliases": [
+        "doi:10.1016/j.avsg.2026.12.088",
+        "pmid:43234300",
+        "title:association between aneurysm sac regression and all cause mortality after fenestrated and branched endovascular aortic repair a systematic review and meta analysis"
+      ],
+      "calibration_allowed": false,
+      "clinical_cause_confirmed": false,
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "input_kind": "title_only",
+      "labels": [],
+      "provenance": [
+        {
+          "access": "metadata_only_unless_separately_reviewed",
+          "file": "pubmed_20261229T233314996533Z.json",
+          "row": 7
+        }
+      ],
+      "publication_date": "2026 Dec 23",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "reason": "Pełna tożsamość nierozstrzygnięta; nie uznano rekordu za nową publikację. Eksperymentalna sugestia tematu; niezweryfikowana etykieta i nie dowód przyczyny.",
+      "status": "manual_identity_review_required",
+      "suggestions": [
+        {
+          "score": 0.444034271781498,
+          "topic": "Uszczelnienie i kontakt"
+        }
+      ],
+      "title": "Association between aneurysm sac regression and all-cause mortality after fenestrated and branched endovascular aortic repair: A systematic review and meta-analysis.",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43234300/",
+      "vocabulary_coverage": 0.3888888888888889,
+      "work_id": "doi:10.1016/j.avsg.2026.12.088"
+    },
+    {
+      "aliases": [
+        "doi:10.1016/j.avsg.2026.12.091",
+        "pmid:43243114",
+        "title:outcomes of fenestrated endografting for complex aortic pathologies outside aortic centres"
+      ],
+      "calibration_allowed": false,
+      "clinical_cause_confirmed": false,
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "input_kind": "title_only",
+      "labels": [],
+      "provenance": [
+        {
+          "access": "metadata_only_unless_separately_reviewed",
+          "file": "pubmed_20261229T233314996533Z.json",
+          "row": 3
+        }
+      ],
+      "publication_date": "2026 Dec 26",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "reason": "Pełna tożsamość nierozstrzygnięta; nie uznano rekordu za nową publikację. Sieć nie wskazała dostatecznie wyraźnego tematu; przegląd ręczny.",
+      "status": "manual_identity_review_required",
+      "suggestions": [],
+      "title": "Outcomes of fenestrated endografting for complex aortic pathologies outside aortic centres.",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43243114/",
+      "vocabulary_coverage": 0.25,
+      "work_id": "doi:10.1016/j.avsg.2026.12.091"
     },
     {
       "aliases": [
@@ -1122,6 +1224,38 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43186961/",
       "vocabulary_coverage": 0.5,
       "work_id": "doi:10.1016/j.ejvs.2026.12.026"
+    },
+    {
+      "aliases": [
+        "doi:10.1016/j.ijcard.2026.135192",
+        "pmid:43243268",
+        "title:longitudinal evaluation of circulating inflammatory biomarkers and their association with post evar outcomes in patients with abdominal aortic aneurysm"
+      ],
+      "calibration_allowed": false,
+      "clinical_cause_confirmed": false,
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "input_kind": "title_only",
+      "labels": [],
+      "provenance": [
+        {
+          "access": "metadata_only_unless_separately_reviewed",
+          "file": "pubmed_20261229T233314996533Z.json",
+          "row": 2
+        }
+      ],
+      "publication_date": "2026 Dec 26",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "reason": "Pełna tożsamość nierozstrzygnięta; nie uznano rekordu za nową publikację. Sieć nie wskazała dostatecznie wyraźnego tematu; przegląd ręczny.",
+      "status": "manual_identity_review_required",
+      "suggestions": [],
+      "title": "Longitudinal evaluation of circulating inflammatory biomarkers and their association with post-EVAR outcomes in patients with abdominal aortic aneurysm.",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43243268/",
+      "vocabulary_coverage": 0.42857142857142855,
+      "work_id": "doi:10.1016/j.ijcard.2026.135192"
     },
     {
       "aliases": [
@@ -1290,7 +1424,7 @@
       "status": "manual_identity_review_required",
       "suggestions": [
         {
-          "score": 0.4898029592055633,
+          "score": 0.48980295920556327,
           "topic": "Przepływ, ciśnienie i pomiar"
         }
       ],
@@ -1359,7 +1493,7 @@
       "status": "manual_identity_review_required",
       "suggestions": [
         {
-          "score": 0.6923494596508271,
+          "score": 0.692349459650827,
           "topic": "Przepływ, ciśnienie i pomiar"
         }
       ],
@@ -1368,6 +1502,43 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43166840/",
       "vocabulary_coverage": 0.7142857142857143,
       "work_id": "doi:10.1016/j.jvs.2026.11.054"
+    },
+    {
+      "aliases": [
+        "doi:10.1016/j.jvs.2026.12.088",
+        "pmid:43240808",
+        "title:automated preoperative imaging assessment for long term risk stratification after endovascular aortic repair"
+      ],
+      "calibration_allowed": false,
+      "clinical_cause_confirmed": false,
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "input_kind": "title_only",
+      "labels": [],
+      "provenance": [
+        {
+          "access": "metadata_only_unless_separately_reviewed",
+          "file": "pubmed_20261229T233314996533Z.json",
+          "row": 4
+        }
+      ],
+      "publication_date": "2026 Dec 24",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "reason": "Pełna tożsamość nierozstrzygnięta; nie uznano rekordu za nową publikację. Eksperymentalna sugestia tematu; niezweryfikowana etykieta i nie dowód przyczyny.",
+      "status": "manual_identity_review_required",
+      "suggestions": [
+        {
+          "score": 0.35068956747552793,
+          "topic": "Przepływ, ciśnienie i pomiar"
+        }
+      ],
+      "title": "Automated Preoperative Imaging Assessment for Long-Term Risk Stratification After Endovascular Aortic Repair.",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43240808/",
+      "vocabulary_coverage": 0.6666666666666666,
+      "work_id": "doi:10.1016/j.jvs.2026.12.088"
     },
     {
       "aliases": [
@@ -1462,7 +1633,7 @@
       "status": "manual_identity_review_required",
       "suggestions": [
         {
-          "score": 0.35819799481461156,
+          "score": 0.3581979948146116,
           "topic": "Pokrycie i konstrukcja"
         }
       ],
@@ -1620,6 +1791,44 @@
     },
     {
       "aliases": [
+        "doi:10.1016/j.jvscit.2026.102598",
+        "pmid:43225595",
+        "title:rapidly expanding infected distal aortic arch aneurysm secondary to cervical pyogenic spondylitis treated with hybrid arch repair"
+      ],
+      "calibration_allowed": false,
+      "clinical_cause_confirmed": false,
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "input_kind": "title_only",
+      "labels": [],
+      "provenance": [
+        {
+          "access": "metadata_only_unless_separately_reviewed",
+          "file": "pubmed_20261229T233314996533Z.json",
+          "row": 0
+        }
+      ],
+      "publication_date": "2027 Feb",
+      "publication_types": [
+        "Case Reports",
+        "Journal Article"
+      ],
+      "reason": "Pełna tożsamość nierozstrzygnięta; nie uznano rekordu za nową publikację. Eksperymentalna sugestia tematu; niezweryfikowana etykieta i nie dowód przyczyny.",
+      "status": "manual_identity_review_required",
+      "suggestions": [
+        {
+          "score": 0.47107502998623346,
+          "topic": "Uszczelnienie i kontakt"
+        }
+      ],
+      "title": "Rapidly expanding infected distal aortic arch aneurysm secondary to cervical pyogenic spondylitis treated with hybrid arch repair.",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43225595/",
+      "vocabulary_coverage": 0.21428571428571427,
+      "work_id": "doi:10.1016/j.jvscit.2026.102598"
+    },
+    {
+      "aliases": [
         "doi:10.1016/j.jvscit.2026.102604",
         "pmid:43169151",
         "title:overlay grid technique improves physician modified endograft fenestration marking efficiency and prevents strut interference compared with conventional coordinate transfer"
@@ -1686,6 +1895,44 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43219440/",
       "vocabulary_coverage": 0.16666666666666666,
       "work_id": "doi:10.1016/j.jvscit.2026.102606"
+    },
+    {
+      "aliases": [
+        "doi:10.1016/j.jvscit.2026.102611",
+        "pmid:43225480",
+        "title:transvenous approach to type ii endoleak after internal iliac artery aneurysm repair"
+      ],
+      "calibration_allowed": false,
+      "clinical_cause_confirmed": false,
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "input_kind": "title_only",
+      "labels": [],
+      "provenance": [
+        {
+          "access": "metadata_only_unless_separately_reviewed",
+          "file": "pubmed_20261229T233314996533Z.json",
+          "row": 1
+        }
+      ],
+      "publication_date": "2027 Feb",
+      "publication_types": [
+        "Case Reports",
+        "Journal Article"
+      ],
+      "reason": "Pełna tożsamość nierozstrzygnięta; nie uznano rekordu za nową publikację. Eksperymentalna sugestia tematu; niezweryfikowana etykieta i nie dowód przyczyny.",
+      "status": "manual_identity_review_required",
+      "suggestions": [
+        {
+          "score": 0.4521697317635372,
+          "topic": "Przepływ, ciśnienie i pomiar"
+        }
+      ],
+      "title": "Transvenous approach to type II endoleak after internal iliac artery aneurysm repair.",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43225480/",
+      "vocabulary_coverage": 0.45454545454545453,
+      "work_id": "doi:10.1016/j.jvscit.2026.102611"
     },
     {
       "aliases": [
@@ -1826,7 +2073,7 @@
       "status": "manual_identity_review_required",
       "suggestions": [
         {
-          "score": 0.3678952774662073,
+          "score": 0.36789527746620726,
           "topic": "Uszczelnienie i kontakt"
         }
       ],
@@ -1835,6 +2082,75 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43219451/",
       "vocabulary_coverage": 0.5555555555555556,
       "work_id": "doi:10.1016/j.jvscit.2026.102628"
+    },
+    {
+      "aliases": [
+        "doi:10.1016/j.xjon.2026.102128",
+        "pmid:43236626",
+        "title:total endovascular aortic repair with supra arch branch revascularization for aortic arch aneurysm a single center 5 year experience"
+      ],
+      "calibration_allowed": false,
+      "clinical_cause_confirmed": false,
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "input_kind": "title_only",
+      "labels": [],
+      "provenance": [
+        {
+          "access": "metadata_only_unless_separately_reviewed",
+          "file": "pubmed_20261229T233314996533Z.json",
+          "row": 11
+        }
+      ],
+      "publication_date": "2026 Dec",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "reason": "Pełna tożsamość nierozstrzygnięta; nie uznano rekordu za nową publikację. Eksperymentalna sugestia tematu; niezweryfikowana etykieta i nie dowód przyczyny.",
+      "status": "manual_identity_review_required",
+      "suggestions": [
+        {
+          "score": 0.5830591975147597,
+          "topic": "Uszczelnienie i kontakt"
+        }
+      ],
+      "title": "Total endovascular aortic repair with supra-arch branch revascularization for aortic arch aneurysm: A single-center 5-year experience.",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43236626/",
+      "vocabulary_coverage": 0.38461538461538464,
+      "work_id": "doi:10.1016/j.xjon.2026.102128"
+    },
+    {
+      "aliases": [
+        "doi:10.1017/s1047951126125670",
+        "pmid:43229367",
+        "title:surgical management of a giant left atrial appendage aneurysm in a child"
+      ],
+      "calibration_allowed": false,
+      "clinical_cause_confirmed": false,
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "input_kind": "title_only",
+      "labels": [],
+      "provenance": [
+        {
+          "access": "metadata_only_unless_separately_reviewed",
+          "file": "pubmed_20261229T233314996533Z.json",
+          "row": 10
+        }
+      ],
+      "publication_date": "2026 Dec 23",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "reason": "Pełna tożsamość nierozstrzygnięta; nie uznano rekordu za nową publikację. Za mało znanych słów; przegląd ręczny.",
+      "status": "manual_identity_review_required",
+      "suggestions": [],
+      "title": "Surgical management of a giant left atrial appendage aneurysm in a child.",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43229367/",
+      "vocabulary_coverage": 0.125,
+      "work_id": "doi:10.1017/s1047951126125670"
     },
     {
       "aliases": [
@@ -1930,7 +2246,7 @@
       "status": "manual_identity_review_required",
       "suggestions": [
         {
-          "score": 0.5713694774842258,
+          "score": 0.5713694774842261,
           "topic": "Przepływ, ciśnienie i pomiar"
         }
       ],
@@ -2377,7 +2693,7 @@
       "status": "manual_identity_review_required",
       "suggestions": [
         {
-          "score": 0.39335147541826865,
+          "score": 0.3933514754182686,
           "topic": "Przepływ, ciśnienie i pomiar"
         }
       ],
@@ -2484,7 +2800,7 @@
       "status": "manual_identity_review_required",
       "suggestions": [
         {
-          "score": 0.45346670251573434,
+          "score": 0.4534667025157343,
           "topic": "Pokrycie i konstrukcja"
         }
       ],
@@ -2521,7 +2837,7 @@
       "status": "manual_identity_review_required",
       "suggestions": [
         {
-          "score": 0.36429789081821806,
+          "score": 0.364297890818218,
           "topic": "Przepływ, ciśnienie i pomiar"
         }
       ],
@@ -2627,7 +2943,7 @@
       "status": "manual_identity_review_required",
       "suggestions": [
         {
-          "score": 0.6995818761967557,
+          "score": 0.6995818761967556,
           "topic": "Przepływ, ciśnienie i pomiar"
         }
       ],
@@ -2728,7 +3044,7 @@
       "status": "manual_identity_review_required",
       "suggestions": [
         {
-          "score": 0.4600862251675984,
+          "score": 0.4600862251675985,
           "topic": "Uszczelnienie i kontakt"
         }
       ],
@@ -2814,6 +3130,43 @@
     },
     {
       "aliases": [
+        "doi:10.1177/15385744261519604",
+        "pmid:43237648",
+        "title:fenestrated endovascular aortic repair for ruptured tuberculous pseudoaneurysm of the abdominal aorta involving the celiac trunk a case report"
+      ],
+      "calibration_allowed": false,
+      "clinical_cause_confirmed": false,
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "input_kind": "title_only",
+      "labels": [],
+      "provenance": [
+        {
+          "access": "metadata_only_unless_separately_reviewed",
+          "file": "pubmed_20261229T233314996533Z.json",
+          "row": 5
+        }
+      ],
+      "publication_date": "2026 Dec 24",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "reason": "Pełna tożsamość nierozstrzygnięta; nie uznano rekordu za nową publikację. Eksperymentalna sugestia tematu; niezweryfikowana etykieta i nie dowód przyczyny.",
+      "status": "manual_identity_review_required",
+      "suggestions": [
+        {
+          "score": 0.5630209067481966,
+          "topic": "Uszczelnienie i kontakt"
+        }
+      ],
+      "title": "Fenestrated Endovascular Aortic Repair for Ruptured Tuberculous Pseudoaneurysm of the Abdominal Aorta Involving the Celiac Trunk: A Case Report.",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43237648/",
+      "vocabulary_coverage": 0.35714285714285715,
+      "work_id": "doi:10.1177/15385744261519604"
+    },
+    {
+      "aliases": [
         "doi:10.1177/15385744261520428",
         "pmid:43210561",
         "title:reconstruction of the aortic arch with two off the shelf thoracic branched endoprostheses a case report"
@@ -2843,6 +3196,43 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43210561/",
       "vocabulary_coverage": 0.45454545454545453,
       "work_id": "doi:10.1177/15385744261520428"
+    },
+    {
+      "aliases": [
+        "doi:10.1177/15385744261520558",
+        "pmid:43230828",
+        "title:temporally associated type 3b endoleak after direct oral anticoagulant initiation in a long standing endologix afx endograft a case report"
+      ],
+      "calibration_allowed": false,
+      "clinical_cause_confirmed": false,
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "input_kind": "title_only",
+      "labels": [],
+      "provenance": [
+        {
+          "access": "metadata_only_unless_separately_reviewed",
+          "file": "pubmed_20261229T233314996533Z.json",
+          "row": 9
+        }
+      ],
+      "publication_date": "2026 Dec 23",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "reason": "Pełna tożsamość nierozstrzygnięta; nie uznano rekordu za nową publikację. Eksperymentalna sugestia tematu; niezweryfikowana etykieta i nie dowód przyczyny.",
+      "status": "manual_identity_review_required",
+      "suggestions": [
+        {
+          "score": 0.5238536523739676,
+          "topic": "Przepływ, ciśnienie i pomiar"
+        }
+      ],
+      "title": "Temporally Associated Type 3b Endoleak After Direct Oral Anticoagulant Initiation in a Long-Standing Endologix AFX Endograft: A Case Report.",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43230828/",
+      "vocabulary_coverage": 0.35294117647058826,
+      "work_id": "doi:10.1177/15385744261520558"
     },
     {
       "aliases": [
@@ -2909,7 +3299,7 @@
       "status": "manual_identity_review_required",
       "suggestions": [
         {
-          "score": 0.664193345991274,
+          "score": 0.6641933459912738,
           "topic": "Przepływ, ciśnienie i pomiar"
         }
       ],
@@ -2918,6 +3308,77 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43114380/",
       "vocabulary_coverage": 0.5,
       "work_id": "doi:10.1186/s13019-026-04676-8"
+    },
+    {
+      "aliases": [
+        "doi:10.1186/s13256-026-06634-3",
+        "pmid:43224480",
+        "title:coxiella burnetii aortitis associated leading to post evar vascular graft infection complicated by aorto colic fistula a case report with literature review"
+      ],
+      "calibration_allowed": false,
+      "clinical_cause_confirmed": false,
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "input_kind": "title_only",
+      "labels": [],
+      "provenance": [
+        {
+          "access": "metadata_only_unless_separately_reviewed",
+          "file": "pubmed_20261229T233314996533Z.json",
+          "row": 13
+        }
+      ],
+      "publication_date": "2026 Oct 2",
+      "publication_types": [
+        "Journal Article",
+        "Case Reports",
+        "Review"
+      ],
+      "reason": "Pełna tożsamość nierozstrzygnięta; nie uznano rekordu za nową publikację. Sieć nie wskazała dostatecznie wyraźnego tematu; przegląd ręczny.",
+      "status": "manual_identity_review_required",
+      "suggestions": [],
+      "title": "Coxiella burnetii aortitis-associated leading to post-EVAR vascular graft infection complicated by aorto-colic fistula: a case report with literature review.",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43224480/",
+      "vocabulary_coverage": 0.2777777777777778,
+      "work_id": "doi:10.1186/s13256-026-06634-3"
+    },
+    {
+      "aliases": [
+        "doi:10.1186/s42155-026-00803-7",
+        "pmid:43235014",
+        "title:zone 3 thoracic endovascular aortic repair for retrograde type a aortic dissection with a primary entry tear in the descending thoracic aorta a case series"
+      ],
+      "calibration_allowed": false,
+      "clinical_cause_confirmed": false,
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "input_kind": "title_only",
+      "labels": [],
+      "provenance": [
+        {
+          "access": "metadata_only_unless_separately_reviewed",
+          "file": "pubmed_20261229T233314996533Z.json",
+          "row": 6
+        }
+      ],
+      "publication_date": "2026 Dec 24",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "reason": "Pełna tożsamość nierozstrzygnięta; nie uznano rekordu za nową publikację. Eksperymentalna sugestia tematu; niezweryfikowana etykieta i nie dowód przyczyny.",
+      "status": "manual_identity_review_required",
+      "suggestions": [
+        {
+          "score": 0.7492488942075642,
+          "topic": "Uszczelnienie i kontakt"
+        }
+      ],
+      "title": "Zone 3 thoracic endovascular aortic repair for retrograde type A aortic dissection with a primary entry tear in the descending thoracic aorta: a case series.",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43235014/",
+      "vocabulary_coverage": 0.4666666666666667,
+      "work_id": "doi:10.1186/s42155-026-00803-7"
     },
     {
       "aliases": [
@@ -2983,7 +3444,7 @@
       "status": "manual_identity_review_required",
       "suggestions": [
         {
-          "score": 0.36571155960807833,
+          "score": 0.3657115596080782,
           "topic": "Przepływ, ciśnienie i pomiar"
         }
       ],
@@ -3290,7 +3751,7 @@
       "status": "manual_identity_review_required",
       "suggestions": [
         {
-          "score": 0.5204080000894228,
+          "score": 0.5204080000894227,
           "topic": "Uszczelnienie i kontakt"
         }
       ],
@@ -3573,6 +4034,39 @@
     },
     {
       "aliases": [
+        "doi:10.3390/jpm16120614",
+        "pmid:43238857",
+        "title:the duodenal side of secondary aortoduodenal fistula a review of the repair technique and outcome"
+      ],
+      "calibration_allowed": false,
+      "clinical_cause_confirmed": false,
+      "gate_status": "not_assessed",
+      "identity_review_required": true,
+      "input_kind": "title_only",
+      "labels": [],
+      "provenance": [
+        {
+          "access": "metadata_only_unless_separately_reviewed",
+          "file": "pubmed_20261229T233314996533Z.json",
+          "row": 12
+        }
+      ],
+      "publication_date": "2026 Nov 30",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "reason": "Pełna tożsamość nierozstrzygnięta; nie uznano rekordu za nową publikację. Za mało znanych słów; przegląd ręczny.",
+      "status": "manual_identity_review_required",
+      "suggestions": [],
+      "title": "The Duodenal Side of Secondary Aortoduodenal Fistula: A Review of the Repair Technique and Outcome.",
+      "title_may_be_truncated_by_helper": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43238857/",
+      "vocabulary_coverage": 0.1111111111111111,
+      "work_id": "doi:10.3390/jpm16120614"
+    },
+    {
+      "aliases": [
         "doi:10.3760/cma.j.cn112139-20260721-00318",
         "pmid:43086048",
         "title:mid term outcomes and prognostic factors after endovascular abdominal aortic aneurysm repair in patients aged 80 years or older"
@@ -3599,7 +4093,7 @@
       "status": "manual_identity_review_required",
       "suggestions": [
         {
-          "score": 0.39728841518065466,
+          "score": 0.3972884151806546,
           "topic": "Uszczelnienie i kontakt"
         }
       ],
@@ -3799,7 +4293,7 @@
     }
   ],
   "removed_files": [],
-  "run_id": "20261223T055653440241Z",
+  "run_id": "20261230T061606620432Z",
   "schema_version": 1,
-  "updated_at_utc": "2026-12-23T05:56:53.440406+00:00"
+  "updated_at_utc": "2026-12-30T06:16:06.620599+00:00"
 }
