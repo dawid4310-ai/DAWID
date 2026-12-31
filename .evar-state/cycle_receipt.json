@@ -3,7 +3,7 @@
   "clinical_cause_confirmed": false,
   "exit_code": 0,
   "failure_kind": null,
-  "finished_at_utc": "2026-12-31T10:48:08.615381+00:00",
+  "finished_at_utc": "2026-12-31T18:41:58.714896+00:00",
   "no_network": false,
   "persisted_files": [
     "cloud_event_state.json",
@@ -54,5 +54,5 @@
     "state/worker.json"
   ],
   "schema_version": 1,
-  "started_at_utc": "2026-12-31T10:48:08.300302+00:00"
+  "started_at_utc": "2026-12-31T18:41:58.449665+00:00"
 }
