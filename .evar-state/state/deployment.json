@@ -10,5 +10,5 @@
   "platform": "local",
   "poll_interval_seconds": 60,
   "scope": "Process status only; not proof of completed literature review or clinical validation.",
-  "worker_last_cycle_utc": "2027-01-01T00:30:10.496523+00:00"
+  "worker_last_cycle_utc": "2027-01-01T08:13:27.638896+00:00"
 }
