@@ -56,6 +56,9 @@ jobs:
       - name: One bounded cycle; preserve state on an ordinary failure
         id: cycle
         run: python actions/run_cycle.py --repo . --data-dir "$RUNNER_TEMP/evar-data" --context "$RUNNER_TEMP/evar-state-context.json" --summary "$GITHUB_STEP_SUMMARY"
+      - name: Check weekly Europe PMC window for sac enlargement after EVAR
+        if: ${{ !cancelled() && steps.prepare.outcome == 'success' }}
+        run: python actions/sac_growth_monitor.py --context "$RUNNER_TEMP/evar-state-context.json"
       - name: Commit only public state, including reserved failed attempts
         if: always() && steps.prepare.outcome == 'success'
         run: python actions/state_git.py persist --repo . --context "$RUNNER_TEMP/evar-state-context.json"
